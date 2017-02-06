@@ -25,7 +25,7 @@ This is the relevant code that runs when these state &amp; mode conditions are m
 
 The camera adder starts at $10 and increases by $10's until $100. Since it's being multiplied by $30, this causes an increase of 3 each frame to the camera value, hence $7000A0 shall look like this (frame-by-frame):
 
-&lt;pre&gt;
+<pre>
 $FFDB
 $FFDE
 $FFE1
@@ -42,7 +42,7 @@ $FFFF
 $0002
 $0005
 $0008
-&lt;/pre&gt;
+</pre>
 This means there are '''13 frames '''of negative-value BG3 camera Y. Any of these frames may cause corruption. Once it reaches positive values, the corruption stops occurring.
 ==='''SRAM Corruption'''===
 Once the boss key has corrupted BG3 camera Y to be negative and if the level conditions are met so that $7E0D3D flag is on, this code shows how $7000A0 is put into r2 of Super FX:
