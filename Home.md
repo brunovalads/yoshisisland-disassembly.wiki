@@ -1,1 +1,1 @@
-Welcome! This wiki contains technical information about Super Mario World 2: Yoshi's Island (SNES( that was gleaned using the disassembly along with other tools and debuggers.
+Welcome! This wiki contains technical information about Super Mario World 2: Yoshi's Island (SNES) that was gleaned using the disassembly along with other tools and debuggers.

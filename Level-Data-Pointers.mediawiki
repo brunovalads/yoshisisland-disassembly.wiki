@@ -1,0 +1,1119 @@
+Note: Golden Egg re-points levels to freespace when you save them. These are the pointers in a clean ROM.
+
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Level #&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Level #
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Level Name&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Level Name
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Data&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Data
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Data&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Data
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;00&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|00
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-1 Make Eggs, Throw Eggs&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-1 Make Eggs, Throw Eggs
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1681C7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1681C7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$168583&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$168583
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;01&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-2 Watch Out Below!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-2 Watch Out Below!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19E0A2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19E0A2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19E976&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19E976
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;02&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|02
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-3 The Cave Of Chomp Rock&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-3 The Cave Of Chomp Rock
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$168671&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$168671
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1690B5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1690B5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;03&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|03
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-4 Burt The Bashful's Fort&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-4 Burt The Bashful's Fort
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$148000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$148000
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14869D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14869D
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;04&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|04
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-5 Hop! Hop! Donut Lifts!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-5 Hop! Hop! Donut Lifts!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10F262&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10F262
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10F4FA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10F4FA
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;05&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|05
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-6 Shy-Guys On Stilts&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-6 Shy-Guys On Stilts
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11CA15&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11CA15
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11D2BB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11D2BB
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;06&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|06
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-7 Touch Fuzzy, Get Dizzy&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-7 Touch Fuzzy, Get Dizzy
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12C709&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12C709
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12CF07&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12CF07
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;07&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|07
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-8 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-8 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$158000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$158000
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15866B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15866B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;08&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|08
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-E Poochy Ain't Stupid&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-E Poochy Ain't Stupid
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1691D5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1691D5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1694A5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1694A5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;09&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|09
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-1 Visit Koopa And Para-Koopa&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-1 Visit Koopa And Para-Koopa
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D00A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D00A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D8E2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D8E2
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|0A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-2 The Baseball Boys&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-2 The Baseball Boys
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1487D4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1487D4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1493BF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1493BF
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|0B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-3 What's Gusty Taste Like?&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-3 What's Gusty Taste Like?
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15876C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15876C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159245&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159245
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|0C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-4 Bigger Boo's Fort&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-4 Bigger Boo's Fort
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1593F5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1593F5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159D95&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159D95
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|0D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-5 Watch Out For Lakitu&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-5 Watch Out For Lakitu
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159F1A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159F1A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15AB8E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15AB8E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|0E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-6 The Cave Of The Mystery Maze&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-6 The Cave Of The Mystery Maze
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15AD93&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15AD93
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15B8F5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15B8F5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|0F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-7 Lakitu's Wall&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-7 Lakitu's Wall
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14960E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14960E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14A39B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14A39B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;10&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|10
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-8 The Potted Ghost's Castle&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-8 The Potted Ghost's Castle
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00EBD4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00EBD4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F614&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F614
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;11&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|11
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-E Hit That Switch!!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-E Hit That Switch!!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DA6C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DA6C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DD4A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DD4A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;12&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|12
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-1 Welcome To Monkey World!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-1 Welcome To Monkey World!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14A5BC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14A5BC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14AD4A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14AD4A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;13&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|13
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-2 Jungle Rhythm...&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-2 Jungle Rhythm...
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14AEA8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14AEA8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14B123&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14B123
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;14&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|14
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-3 Nep-Enuts' Domain&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-3 Nep-Enuts' Domain
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14B23B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14B23B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14BAE3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14BAE3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-4 Prince Froggy's Fort&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-4 Prince Froggy's Fort
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11D3EF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11D3EF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DE77&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DE77
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-5 Jammin' Through The Trees&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-5 Jammin' Through The Trees
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15BA64&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15BA64
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C19A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C19A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;17&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|17
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-6 The Cave Of Harry Hedgehog&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-6 The Cave Of Harry Hedgehog
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16953D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16953D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$169E75&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$169E75
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;18&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|18
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-7 Monkeys' Favorite Lake&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-7 Monkeys' Favorite Lake
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$169F7F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$169F7F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A7C0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A7C0
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;19&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|19
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-8 Naval Piranha's Castle&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-8 Naval Piranha's Castle
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14BD23&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14BD23
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14C6C6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14C6C6
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-E More Monkey Madness&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-E More Monkey Madness
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C307&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C307
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C4E2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C4E2
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-1 GO! GO! MARIO!!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-1 GO! GO! MARIO!!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14C711&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14C711
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D2C1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D2C1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-2 The Cave Of The Lakitus&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-2 The Cave Of The Lakitus
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D488&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D488
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14DE8F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14DE8F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-3 Don't Look Back!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-3 Don't Look Back!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C59E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C59E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15CA77&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15CA77
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-4 Marching Milde's Fort&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-4 Marching Milde's Fort
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DDE1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DDE1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12E8A7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12E8A7
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-5 Chomp Rock Zone&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-5 Chomp Rock Zone
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E035&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E035
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E794&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E794
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;20&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|20
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-6 Lake Shore Paradise&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-6 Lake Shore Paradise
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A998&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A998
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16B3C1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16B3C1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;21&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|21
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-7 Ride Like The Wind&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-7 Ride Like The Wind
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11E01E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11E01E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11E767&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11E767
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;22&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|22
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-8 Hookbill The Koopa's Castle&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-8 Hookbill The Koopa's Castle
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16B582&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16B582
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16C01C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16C01C
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;23&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|23
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-E 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-E 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19EACA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19EACA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19F3D9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19F3D9
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;24&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|24
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-1 BLIZZARD!!!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-1 BLIZZARD!!!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15CC16&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15CC16
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D759&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D759
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;25&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|25
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-2 Ride The Ski Lifts&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-2 Ride The Ski Lifts
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E920&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E920
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14EFF2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14EFF2
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;26&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|26
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-3 Danger - Icy Conditions Ahead&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-3 Danger - Icy Conditions Ahead
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D90D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D90D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E689&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E689
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;27&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|27
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-4 Sluggy The Unshaven's Fort&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-4 Sluggy The Unshaven's Fort
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16C17D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16C17D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16CBDA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16CBDA
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;28&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|28
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-5 Goonie Rides!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-5 Goonie Rides!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16CDF5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16CDF5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16DD21&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16DD21
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;29&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|29
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-6 Welcome To Cloud World&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-6 Welcome To Cloud World
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12EB8A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12EB8A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12EEC2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12EEC2
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-7 Shifting Platforms Ahead&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-7 Shifting Platforms Ahead
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19F4D9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19F4D9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19FD2F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19FD2F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-8 Raphael The Raven's Castle&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-8 Raphael The Raven's Castle
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16DF78&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16DF78
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16EF27&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16EF27
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-E Kamek's Revenge&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-E Kamek's Revenge
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F04E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F04E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F77D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F77D
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-1 Scary Skeleton Goonies!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-1 Scary Skeleton Goonies!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11E8B1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11E8B1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F1E1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F1E1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-2 The Cave Of The Bandits&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-2 The Cave Of The Bandits
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E8E3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E8E3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F013&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F013
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-3 Beware The Spinning Logs&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-3 Beware The Spinning Logs
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F8B1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F8B1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12FE33&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12FE33
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;30&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-4 Tap-Tap The Red Nose's Fort&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-4 Tap-Tap The Red Nose's Fort
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10F595&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10F595
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FCE5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FCE5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;31&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|31
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-5 The Very Loooooong Cave&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-5 The Very Loooooong Cave
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16F0FE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16F0FE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16FEC6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16FEC6
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;32&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-6 The Deep, Underground Maze&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-6 The Deep, Underground Maze
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$228000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$228000
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$228EEC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$228EEC
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;33&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|33
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-7 KEEP MOVING!!!!&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-7 KEEP MOVING!!!!
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14F13E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14F13E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FCB8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FCB8
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;34&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|34
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 King Bowser's Castle&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 King Bowser's Castle
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F196&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F196
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FD47&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FD47
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;35&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|35
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-E Castles - Masterpiece Set&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-E Castles - Masterpiece Set
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F3DE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F3DE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11FB9F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11FB9F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;36&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|36
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Shy Guy Pipe&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Shy Guy Pipe
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FEC4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FEC4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FF83&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FF83
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;37&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|37
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Lantern Ghost Pipe&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Lantern Ghost Pipe
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FF1F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FF1F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FF91&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FF91
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;38&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|38
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Intro Scene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Intro Scene
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$168000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$168000
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16855E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16855E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;39&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|39
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Welcome To Yoshi's Island&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Welcome To Yoshi's Island
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$168042&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$168042
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$168560&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$168560
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-1 Bonus Cave Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-1 Bonus Cave Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1684C5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1684C5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$168642&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$168642
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-2 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-2 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19E25E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19E25E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19EA17&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19EA17
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-3 Cave Part&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-3 Cave Part
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16873E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16873E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1690D5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1690D5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Burt the Bashful&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Burt the Bashful
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1484B6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1484B6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14878F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14878F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-6 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-6 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11CC89&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11CC89
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11D34D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11D34D
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-7 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-7 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12CE48&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12CE48
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12CFBD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12CFBD
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;40&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|40
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-8 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-8 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$158250&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$158250
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1586C7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1586C7
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;41&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|41
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-1 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-1 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D150&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D150
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D91D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D91D
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;42&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|42
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-2 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-2 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$148D0D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$148D0D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1494B7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1494B7
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;43&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|43
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-3 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-3 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1589F7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1589F7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1592B0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1592B0
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;44&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|44
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-4 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-4 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159527&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159527
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159DC4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159DC4
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;45&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|45
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-5 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-5 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15A301&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15A301
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15AC4A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15AC4A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;46&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|46
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-6 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-6 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15AFDD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15AFDD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15B981&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15B981
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;47&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|47
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-7 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-7 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$149D38&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$149D38
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14A4C3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14A4C3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;48&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|48
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-8 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-8 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00ECA1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00ECA1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F625&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F625
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;49&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|49
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-E Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-E Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DC3F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DC3F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DDCA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DDCA
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-1 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-1 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14A716&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14A716
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14AD7C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14AD7C
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-2 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-2 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14B0CA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14B0CA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14B233&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14B233
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-3 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-3 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14B56B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14B56B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14BB57&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14BB57
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-4 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-4 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11D547&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11D547
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DEB5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DEB5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-5 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-5 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15BBE8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15BBE8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C1F0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C1F0
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-6 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-6 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1695D4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1695D4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$169E92&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$169E92
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;50&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|50
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-7 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-7 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A148&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A148
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A80A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A80A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;51&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|51
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-8 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-8 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14BD91&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14BD91
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14C5D9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14C5D9
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;52&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|52
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-1 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-1 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14CA56&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14CA56
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D377&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D377
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;53&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|53
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-2 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-2 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D4CA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D4CA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14DEA0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14DEA0
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;54&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|54
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-3 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-3 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C7F8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C7F8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15CB51&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15CB51
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;55&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|55
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-4 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-4 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DF5D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DF5D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12E915&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12E915
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;56&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|56
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-5 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-5 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E5E9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E5E9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E88F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E88F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;57&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|57
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-6 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-6 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16AD52&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16AD52
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16B480&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16B480
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;58&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|58
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-7 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-7 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11E511&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11E511
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11E802&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11E802
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;59&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|59
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-8 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-8 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16BAE9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16BAE9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16C0BD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16C0BD
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-E The Impossible? Maze&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-E The Impossible? Maze
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19F046&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19F046
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19F43B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19F43B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-1 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-1 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D16B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D16B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D7D6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D7D6
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-2 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-2 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14EA82&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14EA82
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14F030&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14F030
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-3 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-3 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15DAEC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15DAEC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E6FA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E6FA
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-4 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-4 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16C6CD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16C6CD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16CCD5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16CCD5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-5 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-5 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16D3C7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16D3C7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16DDA7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16DDA7
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;60&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|60
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-6 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-6 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12ED05&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12ED05
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12EF99&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12EF99
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;61&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|61
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-7 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-7 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19F9FC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19F9FC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19FE27&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19FE27
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;62&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|62
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-8 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-8 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16E0B6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16E0B6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16EF62&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16EF62
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;63&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|63
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-E 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-E 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F1CB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F1CB
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F7E8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F7E8
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;64&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|64
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-1 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-1 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11EA84&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11EA84
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F288&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F288
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;65&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|65
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-2 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-2 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15EB1B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15EB1B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F096&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F096
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;66&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|66
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-3 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-3 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12FAD5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12FAD5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12FEC2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12FEC2
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;67&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|67
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-4 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-4 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10F6EF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10F6EF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FD92&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FD92
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;68&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|68
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-5 2nd Goal&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-5 2nd Goal
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16F93D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16F93D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16FF4C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16FF4C
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;69&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|69
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-6 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-6 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$228691&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$228691
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$228FDB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$228FDB
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-7 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-7 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14F40E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14F40E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FD17&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FD17
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F222&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F222
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FDA0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FDA0
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-E 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-E 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F774&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F774
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11FC22&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11FC22
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-3 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-3 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$168F5C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$168F5C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1691B5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1691B5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-4 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-4 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14856D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14856D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14879A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14879A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-6 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-6 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11CE64&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11CE64
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11D39A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11D39A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;70&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|70
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Salvo the Slime&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Salvo the Slime
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1582E6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1582E6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1586DE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1586DE
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;71&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|71
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-1 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-1 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D53C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D53C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D9E8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D9E8
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;72&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|72
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-2 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-2 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$148FF0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$148FF0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14951C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14951C
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;73&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|73
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-3 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-3 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159182&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159182
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1593C9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1593C9
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;74&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|74
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Bigger Boo&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Bigger Boo
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1598BE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1598BE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159E3E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159E3E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;75&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|75
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-5 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-5 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15A51B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15A51B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15ACD3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15ACD3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;76&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|76
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-6 5th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-6 5th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15B666&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15B666
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15BA16&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15BA16
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;77&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|77
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-7 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-7 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$149F1F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$149F1F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14A52E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14A52E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;78&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|78
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-8 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-8 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00EE40&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00EE40
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F678&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F678
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;79&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|79
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-1 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-1 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14AB69&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14AB69
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14AE44&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14AE44
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;7A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|7A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-3 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-3 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14B9A1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14B9A1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14BC5E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14BC5E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;7B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|7B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-4 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-4 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11D8B1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11D8B1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DF32&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DF32
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;7C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|7C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-5 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-5 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15BEA6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15BEA6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C258&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C258
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;7D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|7D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-6 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-6 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$169D23&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$169D23
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$169F63&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$169F63
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;7E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|7E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-7 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-7 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A400&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A400
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A8A2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A8A2
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;7F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|7F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Naval Piranha&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Naval Piranha
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14C445&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14C445
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14C6C8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14C6C8
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;80&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|80
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-1 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-1 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14CD2E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14CD2E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D3B8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D3B8
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;81&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-2 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-2 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D9A0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D9A0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14DF5C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14DF5C
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;82&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|82
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Marching Milde&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Marching Milde
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12E347&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12E347
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12EA22&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12EA22
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;83&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|83
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-5 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-5 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E743&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E743
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E909&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E909
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;84&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|84
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-6 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-6 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16AF66&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16AF66
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16B4F1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16B4F1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;85&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|85
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-7 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-7 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11E6F7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11E6F7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11E876&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11E876
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;86&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|86
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Hookbill the Koopa&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Hookbill the Koopa
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16BE15&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16BE15
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16C167&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16C167
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;87&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|87
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-1 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-1 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D4BA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D4BA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D868&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D868
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;88&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|88
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-2 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-2 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14EBEC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14EBEC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14F095&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14F095
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;89&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|89
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-3 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-3 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15DD93&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15DD93
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E7A4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E7A4
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;8A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|8A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Sluggy the Unshaven&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Sluggy the Unshaven
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16CAA6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16CAA6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16CD9D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16CD9D
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;8B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|8B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-5 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-5 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16D8B4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16D8B4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16DEAE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16DEAE
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;8C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|8C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-6 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-6 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12EE6E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12EE6E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F043&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F043
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;8D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|8D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-7 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-7 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19FA82&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19FA82
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19FE3B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19FE3B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;8E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|8E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-8 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-8 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16E763&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16E763
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16EFF4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16EFF4
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;8F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|8F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-E 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-E 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F3EF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F3EF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F80B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F80B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;90&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|90
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-1 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-1 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11ED0B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11ED0B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F2F9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F2F9
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;91&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|91
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-2 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-2 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15EE89&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15EE89
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F137&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F137
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;92&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|92
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-3 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-3 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12FC74&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12FC74
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12FF39&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12FF39
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;93&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|93
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-4 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-4 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10F8DF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10F8DF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FDA3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FDA3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;94&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|94
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-5 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-5 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16FC58&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16FC58
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16FF96&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16FF96
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;95&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|95
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-6 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-6 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$228B51&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$228B51
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$22906A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$22906A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;96&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|96
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-7 3rd Goal&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-7 3rd Goal
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14F9E1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14F9E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FDF7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FDF7
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;97&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|97
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F2E7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F2E7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FDC3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FDC3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;98&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|98
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-E 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-E 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F92E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F92E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11FC93&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11FC93
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;99&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|99
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-4 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-4 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14861B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14861B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1487C3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1487C3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;9A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|9A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-6 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-6 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11CF8C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11CF8C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11D3B4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11D3B4
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;9B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|9B
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1-8 Salvo The Slime's Castle&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1-8 Salvo The Slime's Castle
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15839D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15839D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1586E6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1586E6
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;9C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|9C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-1 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-1 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D623&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D623
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DA1A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DA1A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;9D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|9D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-4 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-4 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159917&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159917
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159E43&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159E43
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;9E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|9E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-5 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-5 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15A7E4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15A7E4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15AD50&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15AD50
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;9F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|9F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-6 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-6 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15B7EC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15B7EC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15BA30&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15BA30
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-7 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-7 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14A318&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14A318
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14A5A5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14A5A5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-8 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-8 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00EFFE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00EFFE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F6B3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F6B3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-1 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-1 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14ACFD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14ACFD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14AE76&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14AE76
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-4 5th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-4 5th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DB2E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DB2E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DFA3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DFA3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-5 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-5 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C0FA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C0FA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15C2C9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15C2C9
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-6 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-6 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$169E04&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$169E04
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$169F74&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$169F74
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-7 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-7 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A5DE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A5DE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A916&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A916
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-8 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-8 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14C528&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14C528
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14C6CD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14C6CD
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-1 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-1 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D10A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D10A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14D45F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14D45F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;A9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|A9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-2 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-2 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14DD7D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14DD7D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14E015&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14E015
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;AA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|AA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-4 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-4 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12E3E1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12E3E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12EA2A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12EA2A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;AB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|AB
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-6 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-6 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16B272&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16B272
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16B559&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16B559
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;AC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|AC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-8 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-8 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16BFAA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16BFAA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16C172&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16C172
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;AD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|AD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-1 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-1 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D6BD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D6BD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D8D6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D8D6
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;AE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|AE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-2 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-2 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14EEAB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14EEAB
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14F127&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14F127
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;AF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|AF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-3 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-3 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15DFDF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15DFDF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E83C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E83C
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-4 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-4 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16CB5D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16CB5D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16CDA8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16CDA8
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-7 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-7 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16DCF4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16DCF4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16DF61&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16DF61
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-8 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-8 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19FC7A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19FC7A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$19FE9A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$19FE9A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-8 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-8 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16E842&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16E842
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16F017&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16F017
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-E 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-E 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F4D1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F4D1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12F81F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12F81F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-1 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-1 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F048&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F048
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11F373&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11F373
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-4 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-4 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10F9D3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10F9D3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FE9E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FE9E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-7 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-7 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FBC0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FBC0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$14FE86&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$14FE86
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 Door 1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 Door 1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F3A1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F3A1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FDCE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FDCE
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;B9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|B9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-E 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-E 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11FAA9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11FAA9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11FD6A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11FD6A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;BA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|BA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-1 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-1 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12D89C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12D89C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12DA55&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12DA55
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;BB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|BB
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-4 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-4 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159BF5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159BF5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159EBD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159EBD
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;BC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|BC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-5 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-5 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15AA78&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15AA78
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15AD64&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15AD64
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;BD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|BD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-6 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-6 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15B881&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15B881
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15BA4A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15BA4A
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;BE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|BE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-8 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-8 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F2C3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F2C3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F71E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F71E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;BF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|BF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Prince Froggy&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Prince Froggy
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DC0F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DC0F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DFBA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DFBA
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-7 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-7 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A6D9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A6D9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16A963&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16A963
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;4-4 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|4-4 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12E7C7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12E7C7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$12EB37&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$12EB37
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-1 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-1 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D6DF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D6DF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15D8E7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15D8E7
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-3 5th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-3 5th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E2C8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E2C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E886&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E886
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Raphael the Raven&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Raphael the Raven
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16EBC4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16EBC4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16F091&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16F091
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-4 5th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-4 5th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FB77&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FB77
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FF39&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FF39
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 Door 2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 Door 2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F51C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F51C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FE39&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FE39
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-4 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-4 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159C5F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159C5F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159ED1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159ED1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-8 5th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-8 5th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F40A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F40A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F750&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F750
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;C9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|C9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Prince Froggy (Stomach)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Prince Froggy (Stomach)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DC87&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DC87
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DFBF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DFBF
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|CA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-3 6th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-3 6th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E43D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E43D
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E8A6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E8A6
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|CB
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Raphael the Raven (Moon)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Raphael the Raven (Moon)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16EC2C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16EC2C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16F097&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16F097
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|CC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Tap-Tap the Red Nose&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Tap-Tap the Red Nose
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FBF2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FBF2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$10FF8F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$10FF8F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|CD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 Door 3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 Door 3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F83A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F83A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FEF3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FEF3
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|CE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-4 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-4 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159CFA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159CFA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$159F06&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$159F06
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|CF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Roger the Potted Ghost&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Roger the Potted Ghost
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F4EF&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F4EF
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F773&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F773
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Prince Froggy (Defeated)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Prince Froggy (Defeated)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DC0F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DC0F
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DFC4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DFC4
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-3 7th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-3 7th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E663&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E663
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15E8DE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15E8DE
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;5-8 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|5-8 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16EC55&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16EC55
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$16F099&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$16F099
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 Door 4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 Door 4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F8F7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F8F7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FF28&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FF28
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2-8 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2-8 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F50A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F50A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00F77B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$00F77B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-4 4th Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-4 4th Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DC9C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DC9C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DFC9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DFC9
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 Door 3 Tap-Tap Chase&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 Door 3 Tap-Tap Chase
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F9B2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F9B2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FF69&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FF69
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;3-4 Bonus Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|3-4 Bonus Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DDF6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DDF6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11DFF2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$11DFF2
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 Door 2, 2nd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 Door 2, 2nd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F6BC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F6BC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FE9E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FE9E
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;D9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|D9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;6-8 Door 2, 3rd Room&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|6-8 Door 2, 3rd Room
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15F7F4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15F7F4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FEE8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FEE8
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;DA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|DA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Watermelon Seed Spitting Contest (-1)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Watermelon Seed Spitting Contest (-1)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FCEA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FCEA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FFD5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FFD5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;DB&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|DB
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Watermelon Seed Spitting Contest (-1)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Watermelon Seed Spitting Contest (-1)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FCEA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FCEA
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FFD5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FFD5
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;DC&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|DC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Unused Level&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Unused Level
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FBA2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FBA2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FF7D&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FF7D
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;DD&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|DD
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Boss: Baby Bowser&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Boss: Baby Bowser
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FCBE&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FCBE
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$15FFD0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$15FFD0
+|}

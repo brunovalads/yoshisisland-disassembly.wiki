@@ -1,0 +1,365 @@
+Palette (or CGRAM) data is stored in ROM at $3FA000-$3FFFFF. The CGRAM mirror table is in SRAM at $702000-$7021FF.
+==Loading==
+The routine at $00BA7A handles copying from ROM to CGRAM mirror table. The screen palette tables starting at $00B78A (one per screen) contain information about which parts of ROM, sizes, and destinations in CGRAM. Each entry in these tables is 2 words:
+ RRRRRRRR RRRRRRRR dddddddd LLLLssss
+ R = ROM (source) offset from $3FA000: if R is negative, lop off sign bit and use as index into $7E0010 (dynamic loading)
+ d = starting destination offset into CGRAM mirror table (word address, so * 2)
+ L = # of loops separated by $20 destination, source just keeps counting upward
+ s = size, # of words to copy per loop
+These 2 words represent a single chunk of palette data in ROM.
+
+Loading is separated into loops (L is the number of these loops). Each loop copies a single piece of ROM to CGRAM; s is the size of this piece (up to 15 as it's only 4 bits). d will start out the destination, and each loop will add $20 to the destination. The source (ROM) starts off at R, and simply counts upward each loop, making it all contiguous. It's worth noting that this chunk is contiguous in ROM but not necessarily in CGRAM; destination, as already pointed out, adds $20 each loop regardless of s.
+
+As a scenario, let's say we have $34 $20 $35 $46. This would give us the following variables: R = $2034, d = $35, L = $4, s = $6. Our destination starts at $35, which is really $6A (word addressing) and source starts at $2034, we begin looping. First loop, we copy 6 words from $3FC034 (that's $3FA000+$2034) into $70206A-$702075. Our source becomes $2041, and it stays here for the next loop. However, on the next loop, destination increments to $8A. Next loop: 6 words from $3FC041 -&gt; $70208A-$702095. Source becomes $204D. Next loop, 6 words from $3FC04D -&gt; $7020AA-$7020B5. Final loop, 6 words from $3FC059 -&gt; $7020CA-$7020D5.
+
+Dynamic palette loading is done via R; if R is negative, we lop off the sign bit and index into $7E0010. These give us &quot;slots&quot; to load with whatever values we wish. As an example, $8002 indicates slot $12, because we take off sign bit to get $0002, then add $10 as the index -&gt; $7E0012. Whatever is at this RAM location shall be used as the ROM offset into $3FA000.
+==Palette Screen Tables==
+'''In Level:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;R (ROM offset/RAM slot)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|'''R (ROM offset/RAM slot)'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CGRAM destination (word)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|'''CGRAM destination (word)'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;# of pieces&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|'''# of pieces'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Size of pieces (words)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|'''Size of pieces (words)'''
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$027C&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$027C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$11
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$B&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01C8&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$81&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $10&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $10
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$00
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $16&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $16
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $12&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $12
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$41&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$41
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $1A&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $1A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1C&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$1C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$4
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $14&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $14
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$61&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$61
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $18&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $18
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$E1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $1C&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $1C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$D1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$D1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|}
+'''Yoshi's Island (file selection screen &amp; end world cutscenes):'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; R (ROM offset/RAM slot)&quot;]&quot; |'''R (ROM offset/RAM slot)'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; CGRAM destination (word)&quot;]&quot; |'''CGRAM destination (word)'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; # of pieces&quot;]&quot; |'''# of pieces'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; Size of pieces (words)&quot;]&quot; |'''Size of pieces (words)'''
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $2860&quot;]&quot; |$2860
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $31&quot;]&quot; |$31
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; $4&quot;]&quot; |$4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $F&quot;]&quot; |$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $28D8&quot;]&quot; |$28D8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $21&quot;]&quot; |$21
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; $1&quot;]&quot; |$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot; $F&quot;]&quot; |$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $2860&quot;]&quot; |$2860
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $B1&quot;]&quot; |$B1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; $4&quot;]&quot; |$4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot; $F&quot;]&quot; |$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; Slot $10&quot;]&quot; |Slot $10
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $00&quot;]&quot; |$00
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; $1&quot;]&quot; |$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot; $1&quot;]&quot; |$1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; Slot $12&quot;]&quot; |Slot $12
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $01&quot;]&quot; |$01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; $2&quot;]&quot; |$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot; $F&quot;]&quot; |$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; Slot $14&quot;]&quot; |Slot $14
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $F1&quot;]&quot; |$F1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; $1&quot;]&quot; |$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot; $F&quot;]&quot; |$F
+|}
+
+'''Nintendo Presents:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; R (ROM offset/RAM slot)&quot;]&quot; |'''R (ROM offset/RAM slot)'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; CGRAM destination (word)&quot;]&quot; |'''CGRAM destination (word)'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot; # of pieces&quot;]&quot; |'''# of pieces'''
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; Size of pieces (words)&quot;]&quot; |'''Size of pieces (words)'''
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0130&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|0130
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$00
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;01C8&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|01C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$81&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|}
+
+'''Toadies death cinematic:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;R (ROM offset/RAM slot)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|R (ROM offset/RAM slot)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CGRAM destination (word)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|CGRAM destination (word)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;# of pieces&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|# of pieces
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Size of pieces (words)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|Size of pieces (words)
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$28F6&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$28F6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$E1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$F
+|}
+
+'''Intro cinematic:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;R (ROM offset/RAM slot)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|R (ROM offset/RAM slot)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CGRAM destination (word)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|CGRAM destination (word)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;# of pieces&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|# of pieces
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Size of pieces (words)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|Size of pieces (words)
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2DDC&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$2DDC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$00
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$30AC&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$30AC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$21&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$21
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2E18&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$2E18
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$41&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$41
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2ECC&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$2ECC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$91&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$91
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$7
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2DDC&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$2DDC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$328C&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$328C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$31&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$31
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$346C&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$346C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$81&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|}
+
+'''Map Screen:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;R (ROM offset/RAM slot)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|R (ROM offset/RAM slot)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CGRAM destination (word)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|CGRAM destination (word)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;# of pieces&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|# of pieces
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Size of pieces (words)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|Size of pieces (words)
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $8000&quot;]&quot; |Slot $10
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$00&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$00
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $8004&quot;]&quot; |Slot $14
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$11
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $8008&quot;]&quot; |Slot $18
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$71&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$71
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2860&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$2860
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$81&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3DC6&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$3DC6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$E1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $8002&quot;]&quot; |Slot $12
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; $8006&quot;]&quot; |Slot $16
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$21&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$21
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2860&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$2860
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$31&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$31
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3F4C&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$3F4C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$C1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$C1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|}
+
+'''Bonus Games:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;R (ROM offset/RAM slot)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|R (ROM offset/RAM slot)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CGRAM destination (word)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|CGRAM destination (word)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;# of pieces&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|# of pieces
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Size of pieces (words)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|Size of pieces (words)
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$401A&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$401A
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; 00&quot;]&quot; |$00
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $10&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $10
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; 01&quot;]&quot; |$01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $12&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $12
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; 71&quot;]&quot; |$71
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01C8&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; E1&quot;]&quot; |$E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $14&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $14
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; 31&quot;]&quot; |$31
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $16&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $16
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; 91&quot;]&quot; |$91
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FFC&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$3FFC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; 51&quot;]&quot; |$51
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FFC&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$3FFC
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; B1&quot;]&quot; |$B1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $18&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $18
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; D1&quot;]&quot; |$D1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01C8&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; 81&quot;]&quot; |$81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0222&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$0222
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot; E1&quot;]&quot; |$E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|}
+
+'''Minigames:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;R (ROM offset/RAM slot)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|R (ROM offset/RAM slot)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CGRAM destination (word)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|CGRAM destination (word)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;# of pieces&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|# of pieces
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Size of pieces (words)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|Size of pieces (words)
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2148&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$2148
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$027C&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$027C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$11&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$11
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$B&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$B
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$4354&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$4354
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$41&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$41
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01C8&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$81&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$6
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $10&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $10
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$D1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$D1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|}
+
+'''6-8 Kamek Autoscroll Section:'''
+{| border=&quot;1&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; dir=&quot;ltr&quot; style=&quot;table-layout:fixed;font-size:13px;font-family:arial,sans,sans-serif;border-collapse:collapse;border:1pxsolid#ccc&quot;
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;R (ROM offset/RAM slot)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|R (ROM offset/RAM slot)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;CGRAM destination (word)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|CGRAM destination (word)
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;# of pieces&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|# of pieces
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Size of pieces (words)&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;font-weight:bold;&quot;|Size of pieces (words)
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$586E&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$586E
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$01C8&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$01C8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$81&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$81
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$5
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $10&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $10
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$D1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$D1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Slot $12&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Slot $12
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$E1&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|$E1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;font-size:100%;&quot;|$2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$F&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$F
+|}
