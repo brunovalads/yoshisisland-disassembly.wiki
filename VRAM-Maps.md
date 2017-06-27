@@ -12,6 +12,7 @@ Yoshi's Island VRAM layout depends on the screen. Graphics are copied in on scre
 | $2000 | $0800 | BG2 Tileset Slot $F4 | LC_LZ16 |
 | $2800 | $0400 | BG3 Tileset Slot $F5 | LC_LZ1 |
 | $2C00 | $0400 | BG3 Tileset Slot $F6 | LC_LZ1 |
+| $3400 | $0400 | BG3 Tilemap | None |
 | $3800 | $0800 | BG2 Tilemap | None |
 | $4000 | $1000 | File $72 (global sprites) | LC_LZ16 |
 | $5000 | $0200 | Spriteset Slot $F7 | LC_LZ16 |
