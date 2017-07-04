@@ -1126,7 +1126,7 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0CCE83&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0CCE83
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;0E0&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|0E0
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Perying Mantas&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Perying Mantas
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Preying Mantas&quot;]&quot; style=&quot;padding:2px3px;vertical-align:bottom;font-size:100%;&quot;|Preying Mantas
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0CD064&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0CD064
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0CD093&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0CD093
 |- style=&quot;height:21px;&quot;
