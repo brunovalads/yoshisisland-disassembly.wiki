@@ -4,17 +4,17 @@
   0x02    cache           set cache base register
   0x03    lsr             arithmetic shift left
   0x04    rol             rotate left through carry
-  0x05    bra &lt;bytes&gt;     branch always
-  0x06    bge &lt;bytes&gt;     branch on greater than
-  0x07    blt &lt;bytes&gt;     branch on less than
-  0x08    bne &lt;bytes&gt;     branch on not equal
-  0x09    beq &lt;bytes&gt;     branch on equal
-  0x0a    bpl &lt;bytes&gt;     branch on plus
-  0x0b    bmi &lt;bytes&gt;     branch on minus
-  0x0c    bcc &lt;bytes&gt;     branch on carry clear
-  0x0d    bcs &lt;bytes&gt;     branch on carry set
-  0x0e    bvc &lt;bytes&gt;     branch on overflow clear
-  0x0f    bvs &lt;bytes&gt;     branch on overflow set
+  0x05    bra <bytes>     branch always
+  0x06    bge <bytes>     branch on greater than
+  0x07    blt <bytes>     branch on less than
+  0x08    bne <bytes>     branch on not equal
+  0x09    beq <bytes>     branch on equal
+  0x0a    bpl <bytes>     branch on plus
+  0x0b    bmi <bytes>     branch on minus
+  0x0c    bcc <bytes>     branch on carry clear
+  0x0d    bcs <bytes>     branch on carry set
+  0x0e    bvc <bytes>     branch on overflow clear
+  0x0f    bvs <bytes>     branch on overflow set
   0x1n    to Rn           set Dreg
   0x2n    with Rn         set Sreg and Dreg
   0x3n    stw Rn          store word data to RAM
