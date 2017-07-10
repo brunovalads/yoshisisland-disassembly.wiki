@@ -1,5 +1,5 @@
 MAP16 objects are foreground entities displayed in BG1. They comprise the graphics of static objects, e.g. the walls, floors, ceilings and even certain objects that Yoshi interacts with. They are split up into 8x8 tiles (as almost everything is in SNES VRAM).
-==TIle Graphics==
+==Tile Graphics==
 
 The actual pixels shown in the tiles are governed by which [[Level Graphics#BG1 Tileset|BG1 tileset]] is loaded in VRAM for the given level. These get loaded in on level load and don't change as you are scrolling through a level (unless you spawn a tileset changer sprite); instead, the tilemaps change (i.e. which of those tiles are displayed where).
 ==MAP16 Index==
