@@ -1,7 +1,7 @@
 MAP16 objects are foreground entities displayed in BG1. They comprise the graphics of static objects, e.g. the walls, floors, ceilings and even certain objects that Yoshi interacts with. They are split up into 8x8 tiles (as almost everything is in SNES VRAM).
 # Tile Graphics
 
-The actual pixels shown in the tiles are governed by which [[BG1 tileset|Level Graphics#BG1 Tileset]] is loaded in VRAM for the given level. These get loaded in on level load and don't change as you are scrolling through a level (unless you spawn a tileset changer sprite); instead, the tilemaps change (i.e. which of those tiles are displayed where).
+The actual pixels shown in the tiles are governed by which [[BG1 tileset|Level Graphics#BG1_Tileset]] is loaded in VRAM for the given level. These get loaded in on level load and don't change as you are scrolling through a level (unless you spawn a tileset changer sprite); instead, the tilemaps change (i.e. which of those tiles are displayed where).
 # MAP16 Index
 
 There is a huge table in ROM spanning from $18B3F2 up to $19D619 which holds a ton of word-sized entries. Each entry is a raw native SNES VRAM 16-bit tilemap format *(todo: add page describing this)*, and therefore is the data that ultimately gets submitted to VRAM BG1 tilemap sections. The table is split up into "pages" which vary in size - from 8 to 2048 bytes. The pages are further split up into 8-byte (4-word) chunks, each representing a full 16x16 tile (four 8x8 entries together).
