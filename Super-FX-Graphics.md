@@ -34,7 +34,8 @@ The method Yoshi's Island employs for designating which bitmap to use when drawi
 0008:8518 0C 04        bcc   851E        ;
 0008:851A 50           add   r0          ; << 1: clear bit 0 and put back
 0008:851B 21 3E C4     or    #04         ; bit 0 is flag for high nibble of color data
-0008:851E B1 3D 4E     cmode             ;```
+0008:851E B1 3D 4E     cmode             ;
+```
 
 The game checks bit 0 of the address of the graphic, then resets bit 0 to 0 either way. More accurately, the word passed into r12 is laid out like:
 
