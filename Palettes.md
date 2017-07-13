@@ -1,5 +1,6 @@
 Palette (or CGRAM) data is stored in ROM at $3FA000-$3FFFFF. The CGRAM mirror table is in SRAM at $702000-$7021FF.
-==Loading==
+
+# Loading
 The routine at $00BA7A handles copying from ROM to CGRAM mirror table. The screen palette tables starting at $00B78A (one per screen) contain information about which parts of ROM, sizes, and destinations in CGRAM. Each entry in these tables is 2 words:
 ```
  RRRRRRRR RRRRRRRR dddddddd LLLLssss
