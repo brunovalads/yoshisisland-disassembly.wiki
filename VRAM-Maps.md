@@ -1,4 +1,4 @@
-Yoshi's Island VRAM layout depends on the screen. Graphics are copied in on screen loading, and the tables beginning at $00AD6D are used to govern what gets loaded in where, at least initially. This static loading during screen init is the bulk of what's in VRAM at any given time, and most of it never changes during a given screen. There are however some dynamically changing parts of VRAM and some exceptions to the rule.
+Yoshi's Island VRAM layout depends on the scene. Graphics are copied in on scene loading, and the tables beginning at $00AD6D are used to govern what gets loaded in where, at least initially. This static loading during scene init is the bulk of what's in VRAM at any given time, and most of it never changes during a given scene. There are however some dynamically changing parts of VRAM and some exceptions to the rule.
 
 # Gamemode 0F (In Level)
 

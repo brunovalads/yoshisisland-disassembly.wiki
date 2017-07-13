@@ -1,4 +1,5 @@
-==Frog Pirate==
+# Frog Pirate
+```
   on ground sequence:
   00: close eyes, pause
   01: opening &amp; closing mouth
@@ -31,3 +32,4 @@
   12: yoshi's eggs disappear
   13: burp
   14: intro over
+```

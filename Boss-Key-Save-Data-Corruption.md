@@ -1,15 +1,17 @@
 When a boss key is in your inventory due to null egg glitch, its main routine gets run every frame, just as any egg's would. Of course, this has unintended consequences in any part of the game that is not an actual post-bossfight. Under the right conditions, the game's save data can be corrupted by a particular bug that shall be explained in full detail here.
-==='''Level Conditions'''===
+# Level Conditions
 In order to activate this bug, some conditions about the sublevel must be met. These are so that the $7E0D3D flag gets turned on; if this flag is on, the $08DC4D Super FX routine gets called every frame, which is where the corruption actually occurs. Only the level loading routine can turn this flag on, and this is based on the data in the $01E90A table. This table gets indexed with the BG3 tileset # from the level header ($7E013E). It contains two entries per BG3 tileset: one is a graphics file (word length) and the third byte is an index. This index is what matters for the $7E0D3D flag. It must meet the following conditions:
 *May not be $FF
 *Must be negative (sign bit on)
 *May not be $80 or $85 (these point to routines that do NOT turn the flag on; the rest do)
 This narrows it down to $81, $82, $83, $84, $86, and $87. If you inspect the $01E90A table, only a few BG3 tileset #'s meet these conditions, namely $13, $1E, $20, $22, $23, $2A, $2C. The sublevels in the game that use these BG3 tilesets are: $02, $12, $19, $20, $2D, $34, $4D, $57, $64, $76, $79, $7B, $7E, $84, $90, $97, $AB, $AE.
 
-==='''BG3 Camera Value Corruption'''===
-This bug is a bit of a recipe of different things affecting each other in a chain. The first part involves corruption of the BG3 camera Y value (address $7000A0), specifically making it negative. This is something that happens eventually if a boss key exists at all no matter what. In fact, it is ''intended'' to happen, but of course only in a boss key cinematic, not in a regular stage!  It only happens once a particular state &amp; mode of the boss key is reached. The state it uses is in sprite table $701978, and the mode is in sprite table $7019D8. Specifically, when the state is $03 and mode is between [$0B, $10), the camera will be written to. Once again this is all &quot;normal&quot; behavior for the boss key, and it works fine when the cinematic is playing, but outside of that context it can cause corruption to occur.
+# BG3 Camera Value Corruption
+This bug is a bit of a recipe of different things affecting each other in a chain. The first part involves corruption of the BG3 camera Y value (address $7000A0), specifically making it negative. This is something that happens eventually if a boss key exists at all no matter what. In fact, it is *intended* to happen, but of course only in a boss key cinematic, not in a regular stage!  It only happens once a particular state & mode of the boss key is reached. The state it uses is in sprite table $701978, and the mode is in sprite table $7019D8. Specifically, when the state is $03 and mode is between [$0B, $10), the camera will be written to. Once again this is all "normal" behavior for the boss key, and it works fine when the cinematic is playing, but outside of that context it can cause corruption to occur.
 
-This is the relevant code that runs when these state &amp; mode conditions are met:
+This is the relevant code that runs when these state & mode conditions are met:
+
+```
     LDA #$0030          ; $02DDE4   |
     STA $3000           ; $02DDE7   |
     LDA $76,x           ; $02DDEA   | camera adder
@@ -21,10 +23,11 @@ This is the relevant code that runs when these state &amp; mode conditions are m
     CLC                 ; $02DDFB   |
     ADC $3000           ; $02DDFC   |
     STA $60A0           ; $02DDFF   |
-
+```
 
 The camera adder starts at $10 and increases by $10's until $100. Since it's being multiplied by $30, this causes an increase of 3 each frame to the camera value, hence $7000A0 shall look like this (frame-by-frame):
 
+```
   $FFDB
   $FFDE
   $FFE1
@@ -41,11 +44,13 @@ The camera adder starts at $10 and increases by $10's until $100. Since it's bei
   $0002
   $0005
   $0008
+```
 
-This means there are '''13 frames '''of negative-value BG3 camera Y. Any of these frames may cause corruption. Once it reaches positive values, the corruption stops occurring.
-==='''SRAM Corruption'''===
+This means there are **13 frames **of negative-value BG3 camera Y. Any of these frames may cause corruption. Once it reaches positive values, the corruption stops occurring.
+# SRAM Corruption
 Once the boss key has corrupted BG3 camera Y to be negative and if the level conditions are met so that $7E0D3D flag is on, this code shows how $7000A0 is put into r2 of Super FX:
 
+```
     REP #$20            ; $01D86D   |
     LDA $0D3D           ; $01D86F   |
     AND #$0002          ; $01D872   |
@@ -66,11 +71,13 @@ Once the boss key has corrupted BG3 camera Y to be negative and if the level con
     LDX #$08            ; $01D89F   |
     LDA #$DC4D          ; $01D8A1   |
     JSL $7EDE44         ; $01D8A4   | GSU init
+```
 
-This Super FX routine is designed to walk through a table at $01EBFC; this table contains, among other information, different &quot;tiers&quot; of camera Y value. The code will ''loop and keep walking until the tier value in the table reaches your current camera Y.'' It also happens to do an ''unsigned'' comparison, meaning negative values just became super large values. This effectively means: '''your negative (or in this scope, super large positive) value will never be reached.''' The tier values in the table don't quite go that high; the very highest they contain is $0800. So even something like $1000 would cause the same corruption. But certainly a negative value such as the ones listed above (that the boss key writes) also works.
+This Super FX routine is designed to walk through a table at $01EBFC; this table contains, among other information, different "tiers" of camera Y value. The code will *loop and keep walking until the tier value in the table reaches your current camera Y.* It also happens to do an *unsigned* comparison, meaning negative values just became super large values. This effectively means: **your negative (or in this scope, super large positive) value will never be reached.** The tier values in the table don't quite go that high; the very highest they contain is $0800. So even something like $1000 would cause the same corruption. But certainly a negative value such as the ones listed above (that the boss key writes) also works.
 
-What is the effect of this then? The code blows through every tier and then starts walking ''outside the bounds of the table''. It starts pulling in values from a table after it, one that contains pointer values. These differ based on whether it is a J or U cartridge. Here is part of an actual GSU trace taken from a J 1.0 cartridge:
+What is the effect of this then? The code blows through every tier and then starts walking *outside the bounds of the table*. It starts pulling in values from a table after it, one that contains pointer values. These differ based on whether it is a J or U cartridge. Here is part of an actual GSU trace taken from a J 1.0 cartridge:
 
+```
   08:dcc5 1e       move r14,r3     r14=$fd8c B=0
   08:dcc6 3f       alt3            ALT1=1 ALT2=1
   08:dcc7 ef       getbs           r0=$ff9f ROM=01:FD8C ALT1=0 ALT2=0
@@ -94,81 +101,36 @@ What is the effect of this then? The code blows through every tier and then star
   08:dc70 1f       to r15
   08:dc71 3d       alt1            ALT1=1
   08:dc72 ef       getbh           r15=$0ab0 ROM=08:DC84 ALT1=0
+```
 
 The first line shows $01FD8C, an address that is outside the bounds of the table. The getbs instruction will pull in a value from there; it pulls in $9F. This then produces an index of $F, which should never happen (only 0 and 2 are valid indices). This index gets added onto $08DC74, which is a pointer table, producing $08DC83, which is outside the bounds of the table. This address contains $0AB0, so the Super FX jumps to $0AB0!
 
 This address region ($0000-$7FFF) is simply a mirror of $8000-$FFFF, so this is effectively $088AB0. This happens to be in the middle of a Super FX drawing routine!
 
-Right at this point, various Super FX registers &amp; SRAM addresses affect various aspects of the drawing. Because we are simply waltzing from one '''completely unrelated''' Super FX routine to the ''middle of'' another, the values in the registers &amp; memory are not as the drawing routine would expect. Instead, they are affected by game state in the following manners:
-{|
-|'''Register/Memory'''
-|'''Drawing Purpose'''
-|'''Value At This Point'''
-|-
-|r0
-|Nothing Significant
-|$00B0 (constant)
-|-
-|r2
-|SRAM Destination Y Coordinate Start
-|($7000A0) : BG3 Camera Y
-|-
-|r3
-|SRAM Destination X Coordinate Start
-|$FD8D (constant)
-|-
-|r4
-|ROM Source Column Y Step Value
-|($700094) &lt;&lt; 8: Camera X * $100
-|-
-|r5
-|Rotational Angle
-|$0001 (constant)
-|-
-|r6
-|1 / y scale
-|$0100 (constant)
-|-
-|r7
-|1 / x scale
-|($701FE4) + ($7000A0) * 2
-|-
-|r9
-|Offset used for source ROM Y coordinate
-|$0800 (constant)
-|-
-|r12
-|ROM Source Graphics Address * 2
-|$00D2 (constant)
-|-
-|r13
-|ROM Source Graphics Bank
-|$DCFC (constant, ROM bank will be $FC)
-|-
-|($700004)
-|ROM Source Row X Step Value (Low Byte)
-|If sprite $50's state is $12 (burning), $05&lt;br /&gt;
-If sprite $50's state is $10 (active), $03&lt;br /&gt;
-Otherwise $00
-|-
-|($700005)
-|ROM Source Row X Step Value (High Byte)
-|If sprite $4C's state is $12 (burning), $05&lt;br /&gt;
-If sprite $4C's state is $10 (active), $03&lt;br /&gt;
-Otherwise $00
-|-
-|SCBR
-|Screen Base Register for SRAM destination
-|$16 (constant)
-|-
-|SCMR
-|Screen Mode Register
-|$3D (constant, implies 16-color, OBJ mode
-|}
-Hence, as you can see from this table, various aspects of game state affect various aspects of drawing. Namely, BG3 Camera Y (although this will always be set to a certain value as governed by the boss key sprite as explained above), Camera X, and the existence/states of sprites $50 and $4C. The table makes it clear what affects what, but as an overall summary, the destination addresses in SRAM cannot be affected by player control in any way, as BG3 camera Y is set by the boss key to fixed values. What the player ''can'' affect is ''what source ROM addresses'' the drawing routine pulls from to populate the SRAM addresses. The goal is to get the right values from ROM to corrupt the save data area ($707C00-$707E08) in a way that unlocks later stages.
+Right at this point, various Super FX registers & SRAM addresses affect various aspects of the drawing. Because we are simply waltzing from one **completely unrelated** Super FX routine to the *middle of* another, the values in the registers & memory are not as the drawing routine would expect. Instead, they are affected by game state in the following manners:
 
-Here is (a small part of) a trace to show the &quot;drawing&quot; in action:
+| Register/Memory | Drawing Purpose | Value At This Point |
+| --------------- | --------------- | ------------------- |
+| r0 | Nothing Significant | $00B0 (constant) |
+| r2 | SRAM Destination Y Coordinate Start | ($7000A0) : BG3 Camera Y |
+| r3 | SRAM Destination X Coordinate Start | $FD8D (constant) |
+| r4 | ROM Source Column Y Step Value | ($700094) &lt;&lt; 8: Camera X * $100 |
+| r5 | Rotational Angle | $0001 (constant) |
+| r6 | 1 / y scale | $0100 (constant) |
+| r7 | 1 / x scale | ($701FE4) + ($7000A0) * 2 |
+| r9 | Offset used for source ROM Y coordinate | $0800 (constant) |
+| r12 | ROM Source Graphics Address * 2 | $00D2 (constant) |
+| r13 | ROM Source Graphics Bank | $DCFC (constant, ROM bank will be $FC) |
+| ($700004) | ROM Source Row X Step Value (Low Byte) | If sprite $50's state is $12 (burning), $05<br/> If sprite $50's state is $10 (active), $03<br/> Otherwise $00 |
+| ($700005) | ROM Source Row X Step Value (High Byte) | If sprite $4C's state is $12 (burning), $05<br/> If sprite $4C's state is $10 (active), $03<br/> Otherwise $00 |
+| SCBR | Screen Base Register for SRAM destination | $16 (constant) |
+| SCMR | Screen Mode Register | $3D (constant, implies 16-color, OBJ mode |
 
+Hence, as you can see from this table, various aspects of game state affect various aspects of drawing. Namely, BG3 Camera Y (although this will always be set to a certain value as governed by the boss key sprite as explained above), Camera X, and the existence/states of sprites $50 and $4C. The table makes it clear what affects what, but as an overall summary, the destination addresses in SRAM cannot be affected by player control in any way, as BG3 camera Y is set by the boss key to fixed values. What the player *can* affect is *what source ROM addresses* the drawing routine pulls from to populate the SRAM addresses. The goal is to get the right values from ROM to corrupt the save data area ($707C00-$707E08) in a way that unlocks later stages.
+
+Here is (a small part of) a trace to show the "drawing" in action:
+
+```
   080ab0 hib               S:0028 zcNv
   080ab1 lob               S:0022 Zcnv R0 :0000 R13:dcfc
   080ab2 swap              S:0022 Zcnv R0 :0000
@@ -336,12 +298,14 @@ Here is (a small part of) a trace to show the &quot;drawing&quot; in action:
   088b32 color             S:0026 ZCnv R0 :0000
   088b33 loop              S:0026 ZCnv R0 :0000 R12:003a R13:8b1c
   ...
+```
 
-This loops on for quite a bit, but shows how it thinks it is &quot;drawing&quot;.
+This loops on for quite a bit, but shows how it thinks it is "drawing".
 
-==='''U 1.0 Cartridge'''===
+# U 1.0 Cartridge
 On a U cart, the addresses are a tad different, so we get different results (simply from luck of the draw). Here is part of a trace:
 
+```
   08:dcc5 1e       move r14,r3     r14=$ec70 B=0
   08:dcc6 3f       alt3            ALT1=1 ALT2=1
   08:dcc7 ef       getbs           r0=$fffc ROM=01:EC70 ALT1=0 ALT2=0
@@ -367,10 +331,11 @@ On a U cart, the addresses are a tad different, so we get different results (sim
   08:dc72 ef       getbh           r15=$ef3f ROM=08:DC81 ALT1=0
   08:ef3e 01       nop
   08:ef3f 1c       to r12
+```
 
+As you can see, the same general principle applies; this time the table is located at $01EBFC and it walks outside of it all the way into $EC70 (first line). When it pulls in this value, instead of $9F like on J, it pulls in $FC. This gives us an index of $C, which adds onto the same $08DC74 table, giving us $08DC80 instead of $08DC83 on J. This address happens to contain a different Super FX address than J, $08EF3F, so the code jumps there and we get a **very very large loop**:
 
-As you can see, the same general principle applies; this time the table is located at $01EBFC and it walks outside of it all the way into $EC70 (first line). When it pulls in this value, instead of $9F like on J, it pulls in $FC. This gives us an index of $C, which adds onto the same $08DC74 table, giving us $08DC80 instead of $08DC83 on J. This address happens to contain a different Super FX address than J, $08EF3F, so the code jumps there and we get a '''very very large loop''':
-
+```
   08:ef3f 1c       to r12
   08:ef40 68       sub r8          r12=$ff54
   08:ef41 f8 00 01 iwt r8,#$0100   r8=$0100
@@ -409,9 +374,11 @@ As you can see, the same general principle applies; this time the table is locat
   08:ef6a 56       add r6          r5=$b9ec CY=0 S=1 B=0
   08:ef6b 3c       loop            r12=$ff53 r15=$ef47
   08:ef46 01       nop
+```
 
-This happens because r12 is subtracted by r8 which wraps around to a negative number, $FF54 (normally it wouldn't). But the loop counting will of course treat r12 as positive, so we are actually looping here ''65364'' times. But it ''actually does eventually finish the loop'':
+This happens because r12 is subtracted by r8 which wraps around to a negative number, $FF54 (normally it wouldn't). But the loop counting will of course treat r12 as positive, so we are actually looping here *65364* times. But it *actually does eventually finish the loop*:
 
+```
   08:ef6a 56       add r6          r5=$161d B=0
   08:ef6b 3c       loop            r12=$0000 Z=1
   08:ef6c 01       nop
@@ -419,9 +386,11 @@ This happens because r12 is subtracted by r8 which wraps around to a negative nu
   08:ef70 16       to r6
   08:ef71 48       ldw (r8)        r6=$4872 SRAM=00:44A2
   ...
+```
 
 So it will exit back to the SNES, but somewhere along the way, $7001CA has been corrupted, leading to yet another table out of bounds, this time on the SNES side. $01D915 gets indexed with $8F which points to a BPL $10 instruction (as data this is $0310):
 
+```
   $01/C1FA AE CA 61    LDX $61CA  [$01:61CA]   A:858F X:0009 Y:0000 P:eNvMXdizC
   $01/C1FD F0 03       BEQ $03    [$C202]      A:858F X:008F Y:0000 P:eNvMXdizC
   $01/C1FF FC 15 D9    JSR ($D915,x)[$01:0310] A:858F X:008F Y:0000 P:eNvMXdizC
@@ -432,9 +401,12 @@ So it will exit back to the SNES, but somewhere along the way, $7001CA has been 
   $01/0316 08          PHP                     A:858F X:008F Y:0000 P:envMXdiZc
   $01/0317 F0 F0       BEQ $F0    [$0309]      A:858F X:008F Y:0000 P:envMXdiZc
   ...
+```
 
 Now we are executing RAM, it gets all the way to $7E088E before jumping into an unmapped register:
 
+```
   $01/088E 20 FD 20    JSR $20FD  [$01:20FD]
+```
 
 This part may vary depending on what is in this region of RAM at the current moment; this is going off of one particular trace. This is jumping into an unmapped register; at this point it's open bus on the SNES which likely leads to a crash of some kind.
