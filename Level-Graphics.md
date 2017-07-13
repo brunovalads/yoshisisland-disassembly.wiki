@@ -16,7 +16,7 @@ A level's particular graphics (tilesets & spriteset) are loaded into graphics sl
 | $FB       | Sprite tiles |
 | $FC       | Sprite tiles |
 
-This implies that BG1 tilesets are sets of 3 compressed files, BG2 tilesets are 2 files, BG3 tilesets 2 files, and spritesets 6 files. The specific tileset/spriteset # comes from the [[level header|Level Data Format#Header]] and what gets loaded into these slots is the [[compressed file index|Compressed-Data]]. There are tables linking tileset/spriteset #'s to the compressed file indices that are loaded in.
+This implies that BG1 tilesets are sets of 3 compressed files, BG2 tilesets are 2 files, BG3 tilesets 2 files, and spritesets 6 files. The specific tileset/spriteset # comes from the [[level header|Level Data Format#header]] and what gets loaded into these slots is the [[compressed file index|Compressed-Data]]. There are tables linking tileset/spriteset #'s to the compressed file indices that are loaded in.
 
 # BG1 Tileset
 The BG1 tileset table begins at $00AF39 and holds 16 entries. There is a completely separate table just for world 6 at $00AF69, but the only tileset # that differs is $01. All BG1 tileset graphics are LC_LZ1 compressed.
