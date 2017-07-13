@@ -36,6 +36,6 @@ The game checks for new column & row spawning in routine $109058 by testing whe
 ```
 As you see above, load_partial_column is called twice, and that routine simply loops over the piece of the column for that particular screen within $7F8000 and loads the data into $70409E.
 
-After $70409E is all set, there are two more steps to the full picture. First is to convert this new column into raw tilemap data, ready to be DMA'd into VRAM. This part is done on the Super FX at $09F9E8, and the destination buffers of the column conversions are $700DAA (left half) and $70DEA (right half), and for rows, $700E2A (top half) and $700E6E (bottom half). The conversion process is explained above in [[MAP16 Index|MAP16 Objects#MAP16_Index]] section.
+After $70409E is all set, there are two more steps to the full picture. First is to convert this new column into raw tilemap data, ready to be DMA'd into VRAM. This part is done on the Super FX at $09F9E8, and the destination buffers of the column conversions are $700DAA (left half) and $70DEA (right half), and for rows, $700E2A (top half) and $700E6E (bottom half). The conversion process is explained above in [[MAP16 Index|MAP16 Objects#MAP16-Index]] section.
 
 Finally, these buffers that hold only the newest column/row spawned in are DMA'd into VRAM at the proper place within $6800-$6FFF. Note that it *only does that one column/row,* and does not fully change the entire tilemap; instead, it just scrolls to align the screen properly, and the scrolling wraps around to make it look just fine.
