@@ -1,4 +1,4 @@
-MAP16 pages are groups of tiles that share similar functionality. Because the [[tile index|MAP16 Objects#MAP16 Index]] is one byte, there could be one up to 256 tiles per page.
+MAP16 pages are groups of tiles that share similar functionality. Because the [[tile index|MAP16 Objects#MAP16 Index]] is one byte, there are 1-256 tiles per page.
 
 | Page # | Description                             |
 |:------:|-----------------------------------------|
