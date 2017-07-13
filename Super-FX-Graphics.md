@@ -40,6 +40,7 @@ The game checks bit 0 of the address of the graphic, then resets bit 0 to 0 eith
 
 ```aaaaaaaa aaaaaaab
 a = address of graphic
-b = 1 for high, 0 for low```
+b = 1 for high, 0 for low
+```
 
 So, bit 0 is the key. 1 means it is the high bitmap, and 0 is low. From our aforementioned scenario, using $E0C0 in code would result in the Yoshi block graphic, whereas $E0C1 would result in Hookbill's head. It's important to note that the 1 is acting as "I am the high bitmap", NOT as part of the address, i.e. the graphic does not actually start at $E0C1, but $E0C0 instead either way.
