@@ -430,11 +430,6 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Number&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Number
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Affects what a Wall Lakitu throws&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Affects what a Wall Lakitu throws
 |- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$088000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$088000
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;32768 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32768 bytes
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Super FX&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Super FX
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;FX Bank 0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|FX Bank 0
-|- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$08A980&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$08A980
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Unknown&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Unknown
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Super FX&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Super FX
@@ -444,16 +439,6 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;193 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|193 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Super FX&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Super FX
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Generate OAM data&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Generate OAM data
-|- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$098000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$098000
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;32768 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32768 bytes
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Super FX&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Super FX
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;FX Bank 1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|FX Bank 1
-|- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0A8000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0A8000
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;32768 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32768 bytes
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Super FX&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Super FX
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;FX Bank 2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|FX Bank 2
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0A8000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0A8000
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Unknown&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Unknown
@@ -479,11 +464,6 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Physics&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Physics
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;How far an egg will fall away after its last ricochet (vertically)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|How far an egg will fall away after its last ricochet (vertically)
-|- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0B8000&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0B8000
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;32768 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32768 bytes
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Super FX&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Super FX
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;FX Bank 3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|FX Bank 3
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0BE3C8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0BE3C8
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
