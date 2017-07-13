@@ -1,7 +1,7 @@
 Palette (or CGRAM) data is stored in ROM at $3FA000-$3FFFFF. The CGRAM mirror table is in SRAM at $702000-$7021FF.
 
 # Loading
-The routine at $00BA7A handles copying from ROM to CGRAM mirror table. The screen palette tables starting at $00B78A (one per screen) contain information about which parts of ROM, sizes, and destinations in CGRAM. Each entry in these tables is 2 words:
+The routine at $00BA7A handles copying from ROM to CGRAM mirror table. The scene palette tables starting at $00B78A (one per scene) contain information about which parts of ROM, sizes, and destinations in CGRAM. Each entry in these tables is 2 words:
 ```
  RRRRRRRR RRRRRRRR dddddddd LLLLssss
  R = ROM (source) offset from $3FA000: if R is negative, lop off sign bit and use as index into $7E0010 (dynamic loading)
@@ -16,7 +16,7 @@ Loading is separated into loops (L is the number of these loops). Each loop copi
 As a scenario, let's say we have `$34 $20 $35 $46`. This would give us the following variables: R = $2034, d = $35, L = $4, s = $6. Our destination starts at $35, which is really $6A (word addressing) and source starts at $2034, we begin looping. First loop, we copy 6 words from $3FC034 (that's $3FA000+$2034) into $70206A-$702075. Our source becomes $2041, and it stays here for the next loop. However, on the next loop, destination increments to $8A. Next loop: 6 words from $3FC041 -> $70208A-$702095. Source becomes $204D. Next loop, 6 words from $3FC04D -> $7020AA-$7020B5. Final loop, 6 words from $3FC059 -> $7020CA-$7020D5.
 
 Dynamic palette loading is done via R; if R is negative, we lop off the sign bit and index into $7E0010. These give us "slots" to load with whatever values we wish. As an example, $8002 indicates slot $12, because we take off sign bit to get $0002, then add $10 as the index -> $7E0012. Whatever is at this RAM location shall be used as the ROM offset into $3FA000.
-# Palette Screen Tables
+# Palette Scene Tables
 ### In Level
 
 | R (ROM offset/RAM slot) | CGRAM destination (word) | # of pieces | Size of pieces (words) |
@@ -31,7 +31,7 @@ Dynamic palette loading is done via R; if R is negative, we lop off the sign bit
 | Slot $18 | $E1 | $2 | $F |
 | Slot $1C | $D1 | $1 | $F |
 
-### Yoshi's Island (file selection screen & end world cutscenes)
+### Yoshi's Island (file selection scene & end world cutscenes)
 
 | R (ROM offset/RAM slot) | CGRAM destination (word) | # of pieces | Size of pieces (words) |
 | ----------------------- | ------------------------ | ----------- | ---------------------- |
@@ -67,7 +67,7 @@ Dynamic palette loading is done via R; if R is negative, we lop off the sign bit
 | $328C | $31 | $1 | $F |
 | $346C | $81 | $1 | $F |
 
-### Map Screen
+### Map Scene
 
 | R (ROM offset/RAM slot) | CGRAM destination (word) | # of pieces | Size of pieces (words) |
 | ----------------------- | ------------------------ | ----------- | ---------------------- |
