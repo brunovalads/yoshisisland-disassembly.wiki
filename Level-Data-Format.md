@@ -88,8 +88,10 @@ Minibattle:
   XXXXXXXX       Return X-Coordinate
   YYYYYYYY       Return Y-Coordinate
   LLLLLLLL       Return Level (between 00 and E9)
+```
 
-== Sprite Data ==
+# Sprite Data
+```
   iiiiiiii       Low ID
   YYYYYYYI       High ID and Y Tile Coordinate
   XXXXXXXX       X Tile Coordinate
