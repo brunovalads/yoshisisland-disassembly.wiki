@@ -46,7 +46,7 @@ The camera adder starts at $10 and increases by $10's until $100. Since it's bei
   $0008
 ```
 
-This means there are **13 frames **of negative-value BG3 camera Y. Any of these frames may cause corruption. Once it reaches positive values, the corruption stops occurring.
+This means there are **13 frames** of negative-value BG3 camera Y. Any of these frames may cause corruption. Once it reaches positive values, the corruption stops occurring.
 # SRAM Corruption
 Once the boss key has corrupted BG3 camera Y to be negative and if the level conditions are met so that $7E0D3D flag is on, this code shows how $7000A0 is put into r2 of Super FX:
 

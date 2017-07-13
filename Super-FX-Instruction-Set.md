@@ -53,6 +53,8 @@
 | 0xfn   | iwt Rn,#xx   | load immediate word data |
 
 ### alt1
+| Opcode | Name         | Description                                  |
+| ------ | ------------ | -------------------------------------------- |
 | 0x3n   | stb Rn       | store byte data to RAM |
 | 0x4n   | ldb Rn       | load byte data from RAM |
 | 0x4c   | rpix         | read pixel color |
@@ -70,6 +72,8 @@
 | 0xfn   | lm Rn,(xx)   | load word data from RAM using 16 bits |
 
 ### alt2
+| Opcode | Name         | Description                                  |
+| ------ | ------------ | -------------------------------------------- |
 | 0x5n   | add #n       | add |
 | 0x6n   | sub #n       | subtract |
 | 0x7n   | and #n       | logical AND |
@@ -81,10 +85,12 @@
 | 0xfn   | sm (xx),Rn   | store word data to RAM using 16 bits |
 
 ### alt3
+| Opcode | Name         | Description                                  |
+| ------ | ------------ | -------------------------------------------- |
 | 0x5n   | adc #n       | add with carry |
 | 0x6n   | cmp Rn       | compare |
 | 0x7n   | bic #n       | bit clear mask |
 | 0x8n   | umult #n     | unsigned multiply |
 | 0xcn   | xor #n       | logical exclusive OR |
 | 0xdf   | romb         | set ROM data bank |
-| 0xef   | getbs        | get signed byte from ROM buffer|
+| 0xef   | getbs        | get signed byte from ROM buffer |

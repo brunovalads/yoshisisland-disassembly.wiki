@@ -1,4 +1,4 @@
-==Health/Damage==
+# Health/Damage
 Prince Froggy's health is stored as damage so it starts at 0 and gets added to each hit instead of subtracted from a max health value. He dies when it goes above $FFFF. The memory address for it is $7A38,x and because his uvula sprite should always be at slot $5C, this expands out to $701A94.
 
 Damage is computed on each egg hit to the uvula. The formula for damage can be summarized as follows:
