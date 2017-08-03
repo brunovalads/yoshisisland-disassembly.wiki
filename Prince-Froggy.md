@@ -2,7 +2,9 @@
 Prince Froggy's health is stored as damage so it starts at 0 and gets added to each hit instead of subtracted from a max health value. He dies when it goes above $FFFF. The memory address for it is $7A38,x and because his uvula sprite should always be at slot $5C, this expands out to $701A94.
 
 Damage is computed on each egg hit to the uvula. The formula for damage can be summarized as follows:
- -(X Distance between egg and uvula)/2 + (either 0 or X velocity of egg) + (positive or negative Y velocity of egg)
+
+```-(X Distance between egg and uvula)/2 + (either 0 or X velocity of egg) + (positive or negative Y velocity of egg)```
+
 The X distance between egg and uvula may be negative; it is simply egg X coordinate minus uvula X coordinate. The game first takes the negative of that value, then takes only the low byte of that and shifts it up to the high byte (using XBA) then sign-extend shifts it once to the right , **effectively negating, dividing by 2 & preserving sign**.
 
 "Either 0 or X velocity of egg": well, which one? Based on what? The sign bits of both the egg X velocity and the distance value computed from just above are compared; if they're the same sign value, we add X velocity of egg. If the sign values differ, we add nothing (0). In plainer terms: **If egg X is moving in the same direction as which side the egg is on compared to uvula, we add 0, otherwise add egg X velocity.** For example, if egg is moving right and it is on the right side of the uvula, nothing is added. Whereas if the egg is moving left and it is on the right side, we do add the egg X velocity. The velocity in any case is added directly; not tampered with as the distance is.
