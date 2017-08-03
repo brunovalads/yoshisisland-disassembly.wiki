@@ -3,7 +3,9 @@ Prince Froggy's health is stored as damage so it starts at 0 and gets added to e
 
 Damage is computed on each egg hit to the uvula. The formula for damage can be summarized as follows:
 
-```-(X Distance between egg and uvula)/2 + (either 0 or X velocity of egg) + (positive or negative Y velocity of egg)```
+```
+-(X Distance between egg and uvula)/2 + (either 0 or X velocity of egg) + (positive or negative Y velocity of egg)
+```
 
 The X distance between egg and uvula may be negative; it is simply egg X coordinate minus uvula X coordinate. The game first takes the negative of that value, then takes only the low byte of that and shifts it up to the high byte (using XBA) then sign-extend shifts it once to the right , **effectively negating, dividing by 2 & preserving sign**.
 
