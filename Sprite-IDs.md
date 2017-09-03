@@ -41,7 +41,7 @@
 |  026 |  Giant Egg, for battle with Bowser |  $0DF8EA |  $0DF8FB |
 |  027 |  Key |  $029FE4 |  $02A04A |
 |  028 |  Huffin' Puffin, running away |  $0EA77F |  $0EA792 |
-|  029 |  Giant Egg, for battle with Prince Froggy? |  $03B759 |  $03B7B4 |
+|  029 |  Giant Egg, Yoshi while Super Baby Mario |  $03B759 |  $03B7B4 |
 |  02A |  Red Giant Egg |  $03B759 |  $03B872 |
 |  02B |  Green Giant Egg |  $03B759 |  $03B872 |
 |  02C |  Lunge Fish |  $0496CC |  $0496FA |
