@@ -52,8 +52,8 @@
 |  031 |  Potted Spiked Fun Guy |  $049BAA |  $049C0A |
 |  032 |  Little Mouser, looking around, in nest / behind stuff |  $0CA087 |  $0CA0B4 |
 |  033 |  Little Mouser, from nest |  $0CA918 |  $0CA98E |
-|  034 |  Rogger the Potted Ghost |  $02848C |  $0284F6 |
-|  035 |  Falling down Rogger the Potted Ghost? |  $0285EA |  $0285EB |
+|  034 |  Pot for Rogger the Potted Ghost |  $02848C |  $0284F6 |
+|  035 |  Rogger the Potted Ghost |  $0285EA |  $0285EB |
 |  036 |  (BG3) Falling down wall |  $02812D |  $028209 |
 |  037 |  Grim Leecher |  $049E15 |  $049E30 |
 |  038 |  Flame spat by Rogger the Potted Ghost |  $02908D |  $0290E6 |
