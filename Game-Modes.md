@@ -1,6 +1,6 @@
 
-| pointer | gamemode number | description |
-| ---- | - | --- |
+| Pointer | Number | Description |
+| ------- | :----: | ----------- |
 | $10838B | $00 |  Prepare Nintendo Presents |
 | $10891E | $01 |  Load Nintendo Presents |
 | $0083F0 | $02 |  Fade into Nintendo Presents  |
