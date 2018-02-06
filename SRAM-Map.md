@@ -1,4 +1,4 @@
-# SRAM Map
+Yoshi's Island has 32KB of Save RAM, spanning from $700000~$707FFF. This map explains what each address represents in standard gameplay gamemode $0F. Note that other gamemodes may use these addresses for completely different purposes, but as of now it is only $0F being documented (possible future plans to include more gamemode maps).
 
 | Address |  Length |       Type      |     Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |:-------:|-------------|-----------------|--------------------|
