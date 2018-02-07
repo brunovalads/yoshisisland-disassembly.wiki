@@ -4,9 +4,9 @@ For both methods, compressed data is split up into files, which are just individ
 
 Table $06F95E holds all the pointers to each LC_LZ1 file; in total there are 265 LC_LZ1 files. Immediately following this table is another table beginning at $06FC79, which holds all the LC_LZ16 file pointers; there are 187. The term "compressed file index" shall refer to an index into either of these tables: the game multiplies it by 3 and then indexes into the long pointer tables to retrieve which file to decompress.
 
-The compression algorithms used are general-purpose data compression, so in theory could be used to compress just about anything, but in practice Yoshi's Island uses them strictly for VRAM data, namely 4bpp tiles, 2bpp tiles, and tilemaps.
+The compression algorithms used are general-purpose data compression, so in theory could be used to compress just about anything, but in practice Yoshi's Island uses them strictly for [VRAM](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/VRAM-Maps) data, namely 4bpp tiles, 2bpp tiles, and tilemaps.
 
-When a file is being decompressed, the data must of course be put somewhere. The most common destination for decompressed file data is $705800; others include $706800 and $7000.
+When a file is being decompressed, the data must of course be put somewhere. The most common destination for decompressed file data is [$705800](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map); others include $706800 and $7000.
 
 # LC_LZ1 Files
 
