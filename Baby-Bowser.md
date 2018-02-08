@@ -52,7 +52,7 @@
 ```
 
 # Baron von Zeppelin w/ Egg Spawning
-Balloons with eggs spawn in during the Final Bowser fight to allow Yoshi to harm Bowser. The first balloon immediately spawns once Bowser's state (address $701A2E) reaches $1B and $7E1070 &gt;= $08, so after the initial intro sequence. Each time a new balloon spawns, the timer at address $701AF0 restarts to $0100 (256 frames, roughly 4.2 seconds). A new balloon shall not spawn until this timer hits $0000. Upon hitting $0000, there are some extra conditions checked before the next balloon spawns:
+Balloons with eggs spawn in during the Final Bowser fight to allow Yoshi to harm Bowser. The first balloon immediately spawns once Bowser's state (address [$701A2E](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map)) reaches $1B and [$7E1070](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map) &gt;= $08, so after the initial intro sequence. Each time a new balloon spawns, the timer at address [$701AF0](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map) restarts to $0100 (256 frames, roughly 4.2 seconds). A new balloon shall not spawn until this timer hits $0000. Upon hitting $0000, there are some extra conditions checked before the next balloon spawns:
 
 ```asm
    cache                                     ; $09F757 |\
