@@ -1,13 +1,13 @@
 When a boss key is in your inventory due to null egg glitch, its main routine gets run every frame, just as any egg's would. Of course, this has unintended consequences in any part of the game that is not an actual post-bossfight. Under the right conditions, the game's save data can be corrupted by a particular bug that shall be explained in full detail here.
 # Level Conditions
-In order to activate this bug, some conditions about the sublevel must be met. These are so that the $7E0D3D flag gets turned on; if this flag is on, the $08DC4D Super FX routine gets called every frame, which is where the corruption actually occurs. Only the level loading routine can turn this flag on, and this is based on the data in the $01E90A table. This table gets indexed with the BG3 tileset # from the level header ($7E013E). It contains two entries per BG3 tileset: one is a graphics file (word length) and the third byte is an index. This index is what matters for the $7E0D3D flag. It must meet the following conditions:
+In order to activate this bug, some conditions about the sublevel must be met. These are so that the [$7E0D3D](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map) flag gets turned on; if this flag is on, the [$08DC4D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank08.asm) Super FX routine gets called every frame, which is where the corruption actually occurs. Only the level loading routine can turn this flag on, and this is based on the data in the [$01E90A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm) table. This table gets indexed with the BG3 tileset # from the level header ([$7E013E](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map)). It contains two entries per BG3 tileset: one is a graphics file (word length) and the third byte is an index. This index is what matters for the [$7E0D3D](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map) flag. It must meet the following conditions:
 *May not be $FF
 *Must be negative (sign bit on)
 *May not be $80 or $85 (these point to routines that do NOT turn the flag on; the rest do)
-This narrows it down to $81, $82, $83, $84, $86, and $87. If you inspect the $01E90A table, only a few BG3 tileset #'s meet these conditions, namely $13, $1E, $20, $22, $23, $2A, $2C. The sublevels in the game that use these BG3 tilesets are: $02, $12, $19, $20, $2D, $34, $4D, $57, $64, $76, $79, $7B, $7E, $84, $90, $97, $AB, $AE.
+This narrows it down to $81, $82, $83, $84, $86, and $87. If you inspect the [$01E90A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm) table, only a few BG3 tileset #'s meet these conditions, namely $13, $1E, $20, $22, $23, $2A, $2C. The sublevels in the game that use these BG3 tilesets are: $02, $12, $19, $20, $2D, $34, $4D, $57, $64, $76, $79, $7B, $7E, $84, $90, $97, $AB, $AE.
 
 # BG3 Camera Value Corruption
-This bug is a bit of a recipe of different things affecting each other in a chain. The first part involves corruption of the BG3 camera Y value (address $7000A0), specifically making it negative. This is something that happens eventually if a boss key exists at all no matter what. In fact, it is *intended* to happen, but of course only in a boss key cinematic, not in a regular stage!  It only happens once a particular state & mode of the boss key is reached. The state it uses is in sprite table $701978, and the mode is in sprite table $7019D8. Specifically, when the state is $03 and mode is between [$0B, $10), the camera will be written to. Once again this is all "normal" behavior for the boss key, and it works fine when the cinematic is playing, but outside of that context it can cause corruption to occur.
+This bug is a bit of a recipe of different things affecting each other in a chain. The first part involves corruption of the BG3 camera Y value (address [$7000A0](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map)), specifically making it negative. This is something that happens eventually if a boss key exists at all no matter what. In fact, it is *intended* to happen, but of course only in a boss key cinematic, not in a regular stage!  It only happens once a particular state & mode of the boss key is reached. The state it uses is in sprite table [$701978](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map), and the mode is in sprite table [$7019D8](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map). Specifically, when the state is $03 and mode is between [$0B, $10), the camera will be written to. Once again this is all "normal" behavior for the boss key, and it works fine when the cinematic is playing, but outside of that context it can cause corruption to occur.
 
 This is the relevant code that runs when these state & mode conditions are met:
 
@@ -25,7 +25,7 @@ This is the relevant code that runs when these state & mode conditions are met:
     STA $60A0           ; $02DDFF   |
 ```
 
-The camera adder starts at $10 and increases by $10's until $100. Since it's being multiplied by $30, this causes an increase of 3 each frame to the camera value, hence $7000A0 shall look like this (frame-by-frame):
+The camera adder starts at $10 and increases by $10's until $100. Since it's being multiplied by $30, this causes an increase of 3 each frame to the camera value, hence [$7000A0](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map) shall look like this (frame-by-frame):
 
 ```
   $FFDB
@@ -48,7 +48,7 @@ The camera adder starts at $10 and increases by $10's until $100. Since it's bei
 
 This means there are **13 frames** of negative-value BG3 camera Y. Any of these frames may cause corruption. Once it reaches positive values, the corruption stops occurring.
 # SRAM Corruption
-Once the boss key has corrupted BG3 camera Y to be negative and if the level conditions are met so that $7E0D3D flag is on, this code shows how $7000A0 is put into r2 of Super FX:
+Once the boss key has corrupted BG3 camera Y to be negative and if the level conditions are met so that [$7E0D3D](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map) flag is on, this code shows how [$7000A0](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map) is put into r2 of Super FX:
 
 ```asm
     REP #$20            ; $01D86D   |
@@ -73,7 +73,7 @@ Once the boss key has corrupted BG3 camera Y to be negative and if the level con
     JSL $7EDE44         ; $01D8A4   | GSU init
 ```
 
-This Super FX routine is designed to walk through a table at $01EBFC; this table contains, among other information, different "tiers" of camera Y value. The code will *loop and keep walking until the tier value in the table reaches your current camera Y.* It also happens to do an *unsigned* comparison, meaning negative values just became super large values. This effectively means: **your negative (or in this scope, super large positive) value will never be reached.** The tier values in the table don't quite go that high; the very highest they contain is $0800. So even something like $1000 would cause the same corruption. But certainly a negative value such as the ones listed above (that the boss key writes) also works.
+This Super FX routine is designed to walk through a table at [$01EBFC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm); this table contains, among other information, different "tiers" of camera Y value. The code will *loop and keep walking until the tier value in the table reaches your current camera Y.* It also happens to do an *unsigned* comparison, meaning negative values just became super large values. This effectively means: **your negative (or in this scope, super large positive) value will never be reached.** The tier values in the table don't quite go that high; the very highest they contain is $0800. So even something like $1000 would cause the same corruption. But certainly a negative value such as the ones listed above (that the boss key writes) also works.
 
 What is the effect of this then? The code blows through every tier and then starts walking *outside the bounds of the table*. It starts pulling in values from a table after it, one that contains pointer values. These differ based on whether it is a J or U cartridge. Here is part of an actual GSU trace taken from a J 1.0 cartridge:
 
@@ -103,17 +103,17 @@ What is the effect of this then? The code blows through every tier and then star
   08:dc72 ef       getbh           r15=$0ab0 ROM=08:DC84 ALT1=0
 ```
 
-The first line shows $01FD8C, an address that is outside the bounds of the table. The getbs instruction will pull in a value from there; it pulls in $9F. This then produces an index of $F, which should never happen (only 0 and 2 are valid indices). This index gets added onto $08DC74, which is a pointer table, producing $08DC83, which is outside the bounds of the table. This address contains $0AB0, so the Super FX jumps to $0AB0!
+The first line shows [$01FD8C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm), an address that is outside the bounds of the table. The getbs instruction will pull in a value from there; it pulls in $9F. This then produces an index of $F, which should never happen (only 0 and 2 are valid indices). This index gets added onto [$08DC74](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank08.asm), which is a pointer table, producing [$08DC83](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank08.asm), which is outside the bounds of the table. This address contains $0AB0, so the Super FX jumps to $0AB0!
 
-This address region ($0000-$7FFF) is simply a mirror of $8000-$FFFF, so this is effectively $088AB0. This happens to be in the middle of a Super FX drawing routine!
+This address region ($0000-$7FFF) is simply a mirror of $8000-$FFFF, so this is effectively [$088AB0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank08.asm). This happens to be in the middle of a Super FX drawing routine!
 
 Right at this point, various Super FX registers & SRAM addresses affect various aspects of the drawing. Because we are simply waltzing from one **completely unrelated** Super FX routine to the *middle of* another, the values in the registers & memory are not as the drawing routine would expect. Instead, they are affected by game state in the following manners:
 
 | Register/Memory | Drawing Purpose | Value At This Point |
 | --------------- | --------------- | ------------------- |
 | r0 | Nothing Significant | $00B0 (constant) |
-| r2 | SRAM Destination Y Coordinate Start | ($7000A0) : BG3 Camera Y |
-| r3 | SRAM Destination X Coordinate Start | $FD8D (constant) |
+| r2 | [SRAM](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map) Destination Y Coordinate Start | ($7000A0) : BG3 Camera Y |
+| r3 | [SRAM](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map) Destination X Coordinate Start | $FD8D (constant) |
 | r4 | ROM Source Column Y Step Value | ($700094) &lt;&lt; 8: Camera X * $100 |
 | r5 | Rotational Angle | $0001 (constant) |
 | r6 | 1 / y scale | $0100 (constant) |
@@ -126,7 +126,7 @@ Right at this point, various Super FX registers & SRAM addresses affect various 
 | SCBR | Screen Base Register for SRAM destination | $16 (constant) |
 | SCMR | Screen Mode Register | $3D (constant, implies 16-color, OBJ mode |
 
-Hence, as you can see from this table, various aspects of game state affect various aspects of drawing. Namely, BG3 Camera Y (although this will always be set to a certain value as governed by the boss key sprite as explained above), Camera X, and the existence/states of sprites $50 and $4C. The table makes it clear what affects what, but as an overall summary, the destination addresses in SRAM cannot be affected by player control in any way, as BG3 camera Y is set by the boss key to fixed values. What the player *can* affect is *what source ROM addresses* the drawing routine pulls from to populate the SRAM addresses. The goal is to get the right values from ROM to corrupt the save data area ($707C00-$707E08) in a way that unlocks later stages.
+Hence, as you can see from this table, various aspects of game state affect various aspects of drawing. Namely, BG3 Camera Y (although this will always be set to a certain value as governed by the boss key sprite as explained above), Camera X, and the existence/states of sprites $50 and $4C. The table makes it clear what affects what, but as an overall summary, the destination addresses in SRAM cannot be affected by player control in any way, as BG3 camera Y is set by the boss key to fixed values. What the player *can* affect is *what source ROM addresses* the drawing routine pulls from to populate the SRAM addresses. The goal is to get the right values from ROM to corrupt the save data area ([$707C00-$707E08](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map)) in a way that unlocks later stages.
 
 Here is (a small part of) a trace to show the "drawing" in action:
 
@@ -333,7 +333,7 @@ On a U cart, the addresses are a tad different, so we get different results (sim
   08:ef3f 1c       to r12
 ```
 
-As you can see, the same general principle applies; this time the table is located at $01EBFC and it walks outside of it all the way into $EC70 (first line). When it pulls in this value, instead of $9F like on J, it pulls in $FC. This gives us an index of $C, which adds onto the same $08DC74 table, giving us $08DC80 instead of $08DC83 on J. This address happens to contain a different Super FX address than J, $08EF3F, so the code jumps there and we get a **very very large loop**:
+As you can see, the same general principle applies; this time the table is located at [$01EBFC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm) and it walks outside of it all the way into $EC70 (first line). When it pulls in this value, instead of $9F like on J, it pulls in $FC. This gives us an index of $C, which adds onto the same [$08DC74](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank08.asm) table, giving us $08DC80 instead of $08DC83 on J. This address happens to contain a different Super FX address than J, [$08EF3F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank08.asm), so the code jumps there and we get a **very very large loop**:
 
 ```
   08:ef3f 1c       to r12
@@ -388,7 +388,7 @@ This happens because r12 is subtracted by r8 which wraps around to a negative nu
   ...
 ```
 
-So it will exit back to the SNES, but somewhere along the way, $7001CA has been corrupted, leading to yet another table out of bounds, this time on the SNES side. $01D915 gets indexed with $8F which points to a BPL $10 instruction (as data this is $0310):
+So it will exit back to the SNES, but somewhere along the way, [$7001CA](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map) has been corrupted, leading to yet another table out of bounds, this time on the SNES side. [$01D915](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm) gets indexed with $8F which points to a BPL $10 instruction (as data this is $0310):
 
 ```
   $01/C1FA AE CA 61    LDX $61CA  [$01:61CA]   A:858F X:0009 Y:0000 P:eNvMXdizC
@@ -403,7 +403,7 @@ So it will exit back to the SNES, but somewhere along the way, $7001CA has been 
   ...
 ```
 
-Now we are executing RAM, it gets all the way to $7E088E before jumping into an unmapped register:
+Now we are executing RAM, it gets all the way to [$7E088E](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map) before jumping into an unmapped register:
 
 ```
   $01/088E 20 FD 20    JSR $20FD  [$01:20FD]
