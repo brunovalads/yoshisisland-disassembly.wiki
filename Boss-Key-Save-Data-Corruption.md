@@ -11,7 +11,7 @@ This bug is a bit of a recipe of different things affecting each other in a chai
 
 This is the relevant code that runs when these state & mode conditions are met:
 
-```
+```asm
     LDA #$0030          ; $02DDE4   |
     STA $3000           ; $02DDE7   |
     LDA $76,x           ; $02DDEA   | camera adder
@@ -50,7 +50,7 @@ This means there are **13 frames** of negative-value BG3 camera Y. Any of these 
 # SRAM Corruption
 Once the boss key has corrupted BG3 camera Y to be negative and if the level conditions are met so that $7E0D3D flag is on, this code shows how $7000A0 is put into r2 of Super FX:
 
-```
+```asm
     REP #$20            ; $01D86D   |
     LDA $0D3D           ; $01D86F   |
     AND #$0002          ; $01D872   |
