@@ -1,3 +1,4 @@
+![Raphael](https://i.imgur.com/kYYOVzs.gif)
 # Memory Addresses
 * $7E105C: Y coordinate (relative to moon surface)
 * $7E105D: X coordinate (relative to wrapping around moon)
@@ -7,6 +8,8 @@
 * $7E105F: Raphael's AI state. Governs his behavior.
 * $7E1060: Raphael's personal "timer". Each state of his AI initializes this timer with a value, and it will count down to 0; once 0 is reached, he switches to a new state.
 * $701970: RNG address used by Raphael
+
+(See [SRAM](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map) and [WRAM](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map) maps)
 
 # AI States
 
