@@ -1,6 +1,6 @@
 # States
 
-```
+```asm
 ; baby bowser states
   dw $C7D5                                      ; $0DC50D | 00: prepare to jump attack / idle
   dw $C81A                                      ; $0DC50F | 01: jump attack
@@ -54,7 +54,7 @@
 # Baron von Zeppelin w/ Egg Spawning
 Balloons with eggs spawn in during the Final Bowser fight to allow Yoshi to harm Bowser. The first balloon immediately spawns once Bowser's state (address $701A2E) reaches $1B and $7E1070 &gt;= $08, so after the initial intro sequence. Each time a new balloon spawns, the timer at address $701AF0 restarts to $0100 (256 frames, roughly 4.2 seconds). A new balloon shall not spawn until this timer hits $0000. Upon hitting $0000, there are some extra conditions checked before the next balloon spawns:
 
-```
+```asm
    cache                                     ; $09F757 |\
    ibt   r12,#$0018                          ; $09F758 | | begin loop of all sprites
    move  r13,r15                             ; $09F75A |/
@@ -80,7 +80,7 @@ Balloons with eggs spawn in during the Final Bowser fight to allow Yoshi to harm
 
 To summarize, **if there is currently no balloon sprite or egg sprite (unless the egg is being thrown),** then we're good to spawn a new balloon. The return flag is r1, $0000 means we're good to spawn, anything else means do not spawn. This can be clearly seen after GSU returns:
 
-```
+```asm
  ; this routine checks to see if a new balloon w/ egg
  ; needs to be spawned and if so, spawns it
  spawn_balloon_egg:
@@ -99,7 +99,7 @@ To summarize, **if there is currently no balloon sprite or egg sprite (unless th
 
 Upon spawning, a 50/50 random dice roll is done to determine which side the balloon spawns on, left or right. If left, it spawns at camera X - 48 pixels, if right, camera X + 288 pixels, and Y is always $0770. The timer also restarts upon spawning:
 
-```
+```asm
    LDA $10                                   ; $0DD8F1 |\
    AND #$0002                                ; $0DD8F3 | | 50/50 random facing direction
    STA $7400,y                               ; $0DD8F6 | |
@@ -120,7 +120,7 @@ Upon spawning, a 50/50 random dice roll is done to determine which side the ball
 
 This timer also gets cleared to $0000 during the second falling rock near the beginning, explicitly:
 
-```
+```asm
    STZ $7A98,x                               ; $0DDAD0 | clear balloon timer
 ```
 
