@@ -12,7 +12,7 @@
 |  009 |  Fire watermelon |  $048002 |  $048031 |
 |  00A |  Kaboomba |  $03F2FE |  $03F331 |
 |  00B |  Cannonball of Kaboomba |  $0E8002 |  $0E8019 |
-|  00C |  Raphael the Raven |  $0FAD1F |  $0FAD27 |
+|  00C |  [Raphael the Raven](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Raphael-the-Raven) |  $0FAD1F |  $0FAD27 |
 |  00D |  Goal ring |  $02A52C |  $02A617 |
 |  00E |  G O A L ! |  $0F8000 |  $0F8019 |
 |  00F |  BONUS CHALLENGE |  $0F8135 |  $0F8174 |
@@ -20,7 +20,7 @@
 |  011 |  Item Card |  $11C8F0 |  $11C9A0 |
 |  012 |  Boss Door |  $02A125 |  $02A330 |
 |  013 |  Boss Explosion |  $02DF55 |  $02DF7A |
-|  014 |  Key from defeated boss |  $02D9B8 |  $02DA0E |
+|  014 |  [Key from defeated boss](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Boss-Key-Save-Data-Corruption) |  $02D9B8 |  $02DA0E |
 |  015 |  Torpedo of Yoshi Submarine |  $048140 |  $04816B |
 |  016 |  Bigger Boo |  $04B354 |  $04B4EA |
 |  017 |  Frog Pirate |  $0EDFDE |  $0EE023 |
@@ -45,8 +45,8 @@
 |  02A |  Red Giant Egg |  $03B759 |  $03B872 |
 |  02B |  Green Giant Egg |  $03B759 |  $03B872 |
 |  02C |  Lunge Fish |  $0496CC |  $0496FA |
-|  02D |  Salvo the Slime |  $0681EF |  $0683CA |
-|  02E |  Salve the Slime's eyes |  $0692E5 |  $0692E6 |
+|  02D |  [Salvo the Slime](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Salvo-the-Slime) |  $0681EF |  $0683CA |
+|  02E |  [Salvo the Slime](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Salvo-the-Slime)'s eyes |  $0692E5 |  $0692E6 |
 |  02F |  Little Mouser's Nest |  $0CA07E |  $0CA082 |
 |  030 |  Little Mouser |  $0CA21C |  $0CA2C7 |
 |  031 |  Potted Spiked Fun Guy |  $049BAA |  $049C0A |
@@ -69,7 +69,7 @@
 |  042 |  Vertical pipe entrance |  $02D8C8 |  $02D8E7 |
 |  043 |  Red Giant Shy Guy |  $02CF72 |  $02CFA6 |
 |  044 |  Green Giant Shy Guy |  $02CF72 |  $02CFA6 |
-|  045 |  Prince Froggy, throat / before fight / throat with uvula / after fight |  $02C7F4 |  $02C950 |
+|  045 |  [Prince Froggy](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Prince-Froggy), throat / before fight / throat with uvula / after fight |  $02C7F4 |  $02C950 |
 |  046 |  Burt the Bushful |  $069760 |  $0699DC |
 |  047 |  Shy Guy for Rogger the Potted Ghost |  $0CE5E9 |  $0CE658 |
 |  048 |  Kamek, for scenes before boss fights |  $0CDB06 |  $0CDB6C |
@@ -174,7 +174,7 @@
 |  0AB |  Fill Eggs |  $029A57 |  $029A58 |
 |  0AC |  Sign Arrow and Shadow |  $0DFBC1 |  $0DFBC2 |
 |  0AD |  Hint Block |  $05DA98 |  $05DAC3 |
-|  0AE |  Hookbill the Koopa |  $018002 |  $018A14 |
+|  0AE |  [Hookbill the Koopa](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Hookbill-the-Koopa) |  $018002 |  $018A14 |
 |  0AF |  Morph Bubble, Car |  $03C183 |  $03C2BF |
 |  0B0 |  Morph Bubble, Mole Tank |  $03C183 |  $03C2BF |
 |  0B1 |  Morph Bubble, Helicopter |  $03C183 |  $03C2BF |
@@ -308,7 +308,7 @@
 |  131 |  Locked door |  $02A0D4 |  $02A330 |
 |  132 |  Lemon Drop |  $0693E6 |  $069401 |
 |  133 |  Lantern Ghost |  $0489C0 |  $048A58 |
-|  134 |  Baby Bowser |  $0DC50C |  $0DC55B |
+|  134 |  [Baby Bowser](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Baby-Bowser) |  $0DC50C |  $0DC55B |
 |  135 |  Raven, always circling, anticlockwise / clockwise |  $0D983D |  $0D9879 |
 |  136 |  Raven, anticlockwise / clockwise initially |  $0D983D |  $0D9879 |
 |  137 |  3x6 Falling Rock |  $029E55 |  $029E8F |
