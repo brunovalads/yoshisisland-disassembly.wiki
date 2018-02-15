@@ -1,226 +1,228 @@
+Click on the pointers to see the level data (might need to open the .bin files in a text editor to see the bytes correctly).
+
 Note: Golden Egg re-points levels to freespace when you save them. These are the pointers in a clean ROM.
 
 | Level # | Level Name                              | Object Data | Sprite Data |
 |:-------:|-----------------------------------------|-------------|-------------|
-|   $00   | 1-1   Make Eggs, Throw Eggs             | $1681C7     | $168583     |
-|   $01   | 1-2   Watch Out Below!                  | $19E0A2     | $19E976     |
-|   $02   | 1-3 The   Cave Of Chomp Rock            | $168671     | $1690B5     |
-|   $03   | 1-4   Burt The Bashful's Fort           | $148000     | $14869D     |
-|   $04   | 1-5   Hop! Hop! Donut Lifts!            | $10F262     | $10F4FA     |
-|   $05   | 1-6   Shy-Guys On Stilts                | $11CA15     | $11D2BB     |
-|   $06   | 1-7   Touch Fuzzy, Get Dizzy            | $12C709     | $12CF07     |
-|   $07   | 1-8 3rd   Room                          | $158000     | $15866B     |
-|   $08   | 1-E   Poochy Ain't Stupid               | $1691D5     | $1694A5     |
-|   $09   | 2-1   Visit Koopa And Para-Koopa        | $12D00A     | $12D8E2     |
-|   $0A   | 2-2 The   Baseball Boys                 | $1487D4     | $1493BF     |
-|   $0B   | 2-3   What's Gusty Taste Like?          | $15876C     | $159245     |
-|   $0C   | 2-4   Bigger Boo's Fort                 | $1593F5     | $159D95     |
-|   $0D   | 2-5   Watch Out For Lakitu              | $159F1A     | $15AB8E     |
-|   $0E   | 2-6 The   Cave Of The Mystery Maze      | $15AD93     | $15B8F5     |
-|   $0F   | 2-7   Lakitu's Wall                     | $14960E     | $14A39B     |
-|   $10   | 2-8 The   Potted Ghost's Castle         | $00EBD4     | $00F614     |
-|   $11   | 2-E Hit   That Switch!!                 | $12DA6C     | $12DD4A     |
-|   $12   | 3-1   Welcome To Monkey World!          | $14A5BC     | $14AD4A     |
-|   $13   | 3-2   Jungle Rhythm...                  | $14AEA8     | $14B123     |
-|   $14   | 3-3   Nep-Enuts' Domain                 | $14B23B     | $14BAE3     |
-|   $15   | 3-4   Prince Froggy's Fort              | $11D3EF     | $11DE77     |
-|   $16   | 3-5   Jammin' Through The Trees         | $15BA64     | $15C19A     |
-|   $17   | 3-6 The   Cave Of Harry Hedgehog        | $16953D     | $169E75     |
-|   $18   | 3-7   Monkeys' Favorite Lake            | $169F7F     | $16A7C0     |
-|   $19   | 3-8   Naval Piranha's Castle            | $14BD23     | $14C6C6     |
-|   $1A   | 3-E   More Monkey Madness               | $15C307     | $15C4E2     |
-|   $1B   | 4-1 GO!   GO! MARIO!!                   | $14C711     | $14D2C1     |
-|   $1C   | 4-2 The   Cave Of The Lakitus           | $14D488     | $14DE8F     |
-|   $1D   | 4-3   Don't Look Back!                  | $15C59E     | $15CA77     |
-|   $1E   | 4-4   Marching Milde's Fort             | $12DDE1     | $12E8A7     |
-|   $1F   | 4-5   Chomp Rock Zone                   | $14E035     | $14E794     |
-|   $20   | 4-6   Lake Shore Paradise               | $16A998     | $16B3C1     |
-|   $21   | 4-7   Ride Like The Wind                | $11E01E     | $11E767     |
-|   $22   | 4-8   Hookbill The Koopa's Castle       | $16B582     | $16C01C     |
-|   $23   | 4-E 2nd   Room                          | $19EACA     | $19F3D9     |
-|   $24   | 5-1   BLIZZARD!!!                       | $15CC16     | $15D759     |
-|   $25   | 5-2   Ride The Ski Lifts                | $14E920     | $14EFF2     |
-|   $26   | 5-3   Danger - Icy Conditions Ahead     | $15D90D     | $15E689     |
-|   $27   | 5-4   Sluggy The Unshaven's Fort        | $16C17D     | $16CBDA     |
-|   $28   | 5-5   Goonie Rides!                     | $16CDF5     | $16DD21     |
-|   $29   | 5-6   Welcome To Cloud World            | $12EB8A     | $12EEC2     |
-|   $2A   | 5-7   Shifting Platforms Ahead          | $19F4D9     | $19FD2F     |
-|   $2B   | 5-8   Raphael The Raven's Castle        | $16DF78     | $16EF27     |
-|   $2C   | 5-E   Kamek's Revenge                   | $12F04E     | $12F77D     |
-|   $2D   | 6-1   Scary Skeleton Goonies!           | $11E8B1     | $11F1E1     |
-|   $2E   | 6-2 The   Cave Of The Bandits           | $15E8E3     | $15F013     |
-|   $2F   | 6-3   Beware The Spinning Logs          | $12F8B1     | $12FE33     |
-|   $30   | 6-4   Tap-Tap The Red Nose's Fort       | $10F595     | $10FCE5     |
-|   $31   | 6-5 The   Very Loooooong Cave           | $16F0FE     | $16FEC6     |
-|   $32   | 6-6 The   Deep, Underground Maze        | $228000     | $228EEC     |
-|   $33   | 6-7   KEEP MOVING!!!!                   | $14F13E     | $14FCB8     |
-|   $34   | 6-8   King Bowser's Castle              | $15F196     | $15FD47     |
-|   $35   | 6-E   Castles - Masterpiece Set         | $11F3DE     | $11FB9F     |
-|   $36   | Shy Guy   Pipe                          | $14FEC4     | $14FF83     |
-|   $37   | Lantern   Ghost Pipe                    | $14FF1F     | $14FF91     |
-|   $38   | Intro   Scene                           | $168000     | $16855E     |
-|   $39   | Welcome   To Yoshi's Island             | $168042     | $168560     |
-|   $3A   | 1-1   Bonus Cave Room                   | $1684C5     | $168642     |
-|   $3B   | 1-2 2nd   Room                          | $19E25E     | $19EA17     |
-|   $3C   | 1-3   Cave Part                         | $16873E     | $1690D5     |
-|   $3D   | Boss:   Burt the Bashful                | $1484B6     | $14878F     |
-|   $3E   | 1-6 3rd   Room                          | $11CC89     | $11D34D     |
-|   $3F   | 1-7   Bonus Room                        | $12CE48     | $12CFBD     |
-|   $40   | 1-8 2nd   Room                          | $158250     | $1586C7     |
-|   $41   | 2-1 3rd   Room                          | $12D150     | $12D91D     |
-|   $42   | 2-2 2nd   Room                          | $148D0D     | $1494B7     |
-|   $43   | 2-3 2nd   Room                          | $1589F7     | $1592B0     |
-|   $44   | 2-4 2nd   Room                          | $159527     | $159DC4     |
-|   $45   | 2-5 2nd   Room                          | $15A301     | $15AC4A     |
-|   $46   | 2-6 2nd   Room                          | $15AFDD     | $15B981     |
-|   $47   | 2-7   Bonus Room                        | $149D38     | $14A4C3     |
-|   $48   | 2-8 2nd   Room                          | $00ECA1     | $00F625     |
-|   $49   | 2-E   Bonus Room                        | $12DC3F     | $12DDCA     |
-|   $4A   | 3-1 2nd   Room                          | $14A716     | $14AD7C     |
-|   $4B   | 3-2   Bonus Room                        | $14B0CA     | $14B233     |
-|   $4C   | 3-3 2nd   Room                          | $14B56B     | $14BB57     |
-|   $4D   | 3-4 2nd   Room                          | $11D547     | $11DEB5     |
-|   $4E   | 3-5 2nd   Room                          | $15BBE8     | $15C1F0     |
-|   $4F   | 3-6 2nd   Room                          | $1695D4     | $169E92     |
-|   $50   | 3-7 2nd   Room                          | $16A148     | $16A80A     |
-|   $51   | 3-8 2nd   Room                          | $14BD91     | $14C5D9     |
-|   $52   | 4-1 2nd   Room                          | $14CA56     | $14D377     |
-|   $53   | 4-2 2nd   Room                          | $14D4CA     | $14DEA0     |
-|   $54   | 4-3 2nd   Room                          | $15C7F8     | $15CB51     |
-|   $55   | 4-4 2nd   Room                          | $12DF5D     | $12E915     |
-|   $56   | 4-5 2nd   Room                          | $14E5E9     | $14E88F     |
-|   $57   | 4-6 2nd   Room                          | $16AD52     | $16B480     |
-|   $58   | 4-7 2nd   Room                          | $11E511     | $11E802     |
-|   $59   | 4-8 2nd   Room                          | $16BAE9     | $16C0BD     |
-|   $5A   | 4-E The   Impossible? Maze              | $19F046     | $19F43B     |
-|   $5B   | 5-1 2nd   Room                          | $15D16B     | $15D7D6     |
-|   $5C   | 5-2 2nd   Room                          | $14EA82     | $14F030     |
-|   $5D   | 5-3 2nd   Room                          | $15DAEC     | $15E6FA     |
-|   $5E   | 5-4 2nd   Room                          | $16C6CD     | $16CCD5     |
-|   $5F   | 5-5 2nd   Room                          | $16D3C7     | $16DDA7     |
-|   $60   | 5-6 2nd   Room                          | $12ED05     | $12EF99     |
-|   $61   | 5-7 2nd   Room                          | $19F9FC     | $19FE27     |
-|   $62   | 5-8 2nd   Room                          | $16E0B6     | $16EF62     |
-|   $63   | 5-E 2nd   Room                          | $12F1CB     | $12F7E8     |
-|   $64   | 6-1 2nd   Room                          | $11EA84     | $11F288     |
-|   $65   | 6-2 2nd   Room                          | $15EB1B     | $15F096     |
-|   $66   | 6-3 2nd   Room                          | $12FAD5     | $12FEC2     |
-|   $67   | 6-4 3rd   Room                          | $10F6EF     | $10FD92     |
-|   $68   | 6-5 2nd   Goal                          | $16F93D     | $16FF4C     |
-|   $69   | 6-6 2nd   Room                          | $228691     | $228FDB     |
-|   $6A   | 6-7 2nd   Room                          | $14F40E     | $14FD17     |
-|   $6B   | 6-8 3rd   Room                          | $15F222     | $15FDA0     |
-|   $6C   | 6-E 2nd   Room                          | $11F774     | $11FC22     |
-|   $6D   | 1-3   Bonus Room                        | $168F5C     | $1691B5     |
-|   $6E   | 1-4 2nd   Room                          | $14856D     | $14879A     |
-|   $6F   | 1-6   Bonus Room                        | $11CE64     | $11D39A     |
-|   $70   | Boss:   Salvo the Slime                 | $1582E6     | $1586DE     |
-|   $71   | 2-1 2nd   Room                          | $12D53C     | $12D9E8     |
-|   $72   | 2-2 3rd   Room                          | $148FF0     | $14951C     |
-|   $73   | 2-3   Bonus Room                        | $159182     | $1593C9     |
-|   $74   | Boss:   Bigger Boo                      | $1598BE     | $159E3E     |
-|   $75   | 2-5   Bonus Room                        | $15A51B     | $15ACD3     |
-|   $76   | 2-6 5th   Room                          | $15B666     | $15BA16     |
-|   $77   | 2-7 3rd   Room                          | $149F1F     | $14A52E     |
-|   $78   | 2-8 3rd   Room                          | $00EE40     | $00F678     |
-|   $79   | 3-1 3rd   Room                          | $14AB69     | $14AE44     |
-|   $7A   | 3-3 3rd   Room                          | $14B9A1     | $14BC5E     |
-|   $7B   | 3-4 3rd   Room                          | $11D8B1     | $11DF32     |
-|   $7C   | 3-5 3rd   Room                          | $15BEA6     | $15C258     |
-|   $7D   | 3-6 3rd   Room                          | $169D23     | $169F63     |
-|   $7E   | 3-7 3rd   Room                          | $16A400     | $16A8A2     |
-|   $7F   | Boss:   Naval Piranha                   | $14C445     | $14C6C8     |
-|   $80   | 4-1 3rd   Room                          | $14CD2E     | $14D3B8     |
-|   $81   | 4-2 3rd   Room                          | $14D9A0     | $14DF5C     |
-|   $82   | Boss:   Marching Milde                  | $12E347     | $12EA22     |
-|   $83   | 4-5   Bonus Room                        | $14E743     | $14E909     |
-|   $84   | 4-6 3rd   Room                          | $16AF66     | $16B4F1     |
-|   $85   | 4-7   Bonus Room                        | $11E6F7     | $11E876     |
-|   $86   | Boss:   Hookbill the Koopa              | $16BE15     | $16C167     |
-|   $87   | 5-1 3rd   Room                          | $15D4BA     | $15D868     |
-|   $88   | 5-2 3rd   Room                          | $14EBEC     | $14F095     |
-|   $89   | 5-3 3rd   Room                          | $15DD93     | $15E7A4     |
-|   $8A   | Boss:   Sluggy the Unshaven             | $16CAA6     | $16CD9D     |
-|   $8B   | 5-5 3rd   Room                          | $16D8B4     | $16DEAE     |
-|   $8C   | 5-6   Bonus Room                        | $12EE6E     | $12F043     |
-|   $8D   | 5-7 3rd   Room                          | $19FA82     | $19FE3B     |
-|   $8E   | 5-8 3rd   Room                          | $16E763     | $16EFF4     |
-|   $8F   | 5-E 3rd   Room                          | $12F3EF     | $12F80B     |
-|   $90   | 6-1 3rd   Room                          | $11ED0B     | $11F2F9     |
-|   $91   | 6-2 3rd   Room                          | $15EE89     | $15F137     |
-|   $92   | 6-3   Bonus Room                        | $12FC74     | $12FF39     |
-|   $93   | 6-4 4th   Room                          | $10F8DF     | $10FDA3     |
-|   $94   | 6-5   Bonus Room                        | $16FC58     | $16FF96     |
-|   $95   | 6-6 3rd   Room                          | $228B51     | $22906A     |
-|   $96   | 6-7 3rd   Goal                          | $14F9E1     | $14FDF7     |
-|   $97   | 6-8 2nd   Room                          | $15F2E7     | $15FDC3     |
-|   $98   | 6-E 3rd   Room                          | $11F92E     | $11FC93     |
-|   $99   | 1-4   Bonus Room                        | $14861B     | $1487C3     |
-|   $9A   | 1-6 2nd   Room                          | $11CF8C     | $11D3B4     |
-|   $9B   | 1-8   Salvo The Slime's Castle          | $15839D     | $1586E6     |
-|   $9C   | 2-1   Bonus Room                        | $12D623     | $12DA1A     |
-|   $9D   | 2-4 2nd   Room                          | $159917     | $159E43     |
-|   $9E   | 2-5   Bonus Room                        | $15A7E4     | $15AD50     |
-|   $9F   | 2-6 4th   Room                          | $15B7EC     | $15BA30     |
-|   $A0   | 2-7 2nd   Room                          | $14A318     | $14A5A5     |
-|   $A1   | 2-8 3rd   Room                          | $00EFFE     | $00F6B3     |
-|   $A2   | 3-1   Bonus Room                        | $14ACFD     | $14AE76     |
-|   $A3   | 3-4 5th   Room                          | $11DB2E     | $11DFA3     |
-|   $A4   | 3-5   Bonus Room                        | $15C0FA     | $15C2C9     |
-|   $A5   | 3-6   Bonus Room                        | $169E04     | $169F74     |
-|   $A6   | 3-7   Bonus Room                        | $16A5DE     | $16A916     |
-|   $A7   | 3-8   Bonus Room                        | $14C528     | $14C6CD     |
-|   $A8   | 4-1   Bonus Room                        | $14D10A     | $14D45F     |
-|   $A9   | 4-2   Bonus Room                        | $14DD7D     | $14E015     |
-|   $AA   | 4-4 3rd   Room                          | $12E3E1     | $12EA2A     |
-|   $AB   | 4-6   Bonus Room                        | $16B272     | $16B559     |
-|   $AC   | 4-8   Bonus Room                        | $16BFAA     | $16C172     |
-|   $AD   | 5-1   Bonus Room                        | $15D6BD     | $15D8D6     |
-|   $AE   | 5-2   Bonus Room                        | $14EEAB     | $14F127     |
-|   $AF   | 5-3 4th   Room                          | $15DFDF     | $15E83C     |
-|   $B0   | 5-4 3rd   Room                          | $16CB5D     | $16CDA8     |
-|   $B1   | 5-7   Bonus Room                        | $16DCF4     | $16DF61     |
-|   $B2   | 5-8   Bonus Room                        | $19FC7A     | $19FE9A     |
-|   $B3   | 5-8 4th   Room                          | $16E842     | $16F017     |
-|   $B4   | 5-E 4th   Room                          | $12F4D1     | $12F81F     |
-|   $B5   | 6-1   Bonus Room                        | $11F048     | $11F373     |
-|   $B6   | 6-4 2nd   Room                          | $10F9D3     | $10FE9E     |
-|   $B7   | 6-7   Bonus Room                        | $14FBC0     | $14FE86     |
-|   $B8   | 6-8   Door 1                            | $15F3A1     | $15FDCE     |
-|   $B9   | 6-E 4th   Room                          | $11FAA9     | $11FD6A     |
-|   $BA   | 2-1   Bonus Room                        | $12D89C     | $12DA55     |
-|   $BB   | 2-4   Bonus Room                        | $159BF5     | $159EBD     |
-|   $BC   | 2-5   Bonus Room                        | $15AA78     | $15AD64     |
-|   $BD   | 2-6 3rd   Room                          | $15B881     | $15BA4A     |
-|   $BE   | 2-8 4th   Room                          | $00F2C3     | $00F71E     |
-|   $BF   | Boss:   Prince Froggy                   | $11DC0F     | $11DFBA     |
-|   $C0   | 3-7   Bonus Room                        | $16A6D9     | $16A963     |
-|   $C1   | 4-4 4th   Room                          | $12E7C7     | $12EB37     |
-|   $C2   | 5-1   Bonus Room                        | $15D6DF     | $15D8E7     |
-|   $C3   | 5-3 5th   Room                          | $15E2C8     | $15E886     |
-|   $C4   | Boss:   Raphael the Raven               | $16EBC4     | $16F091     |
-|   $C5   | 6-4 5th   Room                          | $10FB77     | $10FF39     |
-|   $C6   | 6-8   Door 2                            | $15F51C     | $15FE39     |
-|   $C7   | 2-4 3rd   Room                          | $159C5F     | $159ED1     |
-|   $C8   | 2-8 5th   Room                          | $00F40A     | $00F750     |
-|   $C9   | Boss:   Prince Froggy (Stomach)         | $11DC87     | $11DFBF     |
-|   $CA   | 5-3 6th   Room                          | $15E43D     | $15E8A6     |
-|   $CB   | Boss:   Raphael the Raven (Moon)        | $16EC2C     | $16F097     |
-|   $CC   | Boss:   Tap-Tap the Red Nose            | $10FBF2     | $10FF8F     |
-|   $CD   | 6-8   Door 3                            | $15F83A     | $15FEF3     |
-|   $CE   | 2-4 4th   Room                          | $159CFA     | $159F06     |
-|   $CF   | Boss:   Roger the Potted Ghost          | $00F4EF     | $00F773     |
-|   $D0   | Boss:   Prince Froggy (Defeated)        | $11DC0F     | $11DFC4     |
-|   $D1   | 5-3 7th   Room                          | $15E663     | $15E8DE     |
-|   $D2   | 5-8   Bonus Room                        | $16EC55     | $16F099     |
-|   $D3   | 6-8   Door 4                            | $15F8F7     | $15FF28     |
-|   $D4   | 2-8   Bonus Room                        | $00F50A     | $00F77B     |
-|   $D5   | 3-4 4th   Room                          | $11DC9C     | $11DFC9     |
-|   $D6   | 6-8   Door 3 Tap-Tap Chase              | $15F9B2     | $15FF69     |
-|   $D7   | 3-4   Bonus Room                        | $11DDF6     | $11DFF2     |
-|   $D8   | 6-8   Door 2, 2nd Room                  | $15F6BC     | $15FE9E     |
-|   $D9   | 6-8   Door 2, 3rd Room                  | $15F7F4     | $15FEE8     |
-|   $DA   | Watermelon   Seed Spitting Contest (-1) | $15FCEA     | $15FFD5     |
-|   $DB   | Watermelon   Seed Spitting Contest (-1) | $15FCEA     | $15FFD5     |
-|   $DC   | Unused   Level                          | $15FBA2     | $15FF7D     |
-|   $DD   | Boss:   Baby Bowser                     | $15FCBE     | $15FFD0     |
+|   $00   | 1-1   Make Eggs, Throw Eggs             | [$1681C7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-00-obj.bin)|[$168583](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-00-spr.bin)|
+|   $01   | 1-2   Watch Out Below!                  | [$19E0A2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-01-obj.bin)|[$19E976](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-01-spr.bin)|
+|   $02   | 1-3 The   Cave Of Chomp Rock            | [$168671](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-02-obj.bin)|[$1690B5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-02-spr.bin)|
+|   $03   | 1-4   Burt The Bashful's Fort           | [$148000](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-03-obj.bin)|[$14869D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-03-spr.bin)|
+|   $04   | 1-5   Hop! Hop! Donut Lifts!            | [$10F262](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-04-obj.bin)|[$10F4FA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-04-spr.bin)|
+|   $05   | 1-6   Shy-Guys On Stilts                | [$11CA15](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-05-obj.bin)|[$11D2BB](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-05-spr.bin)|
+|   $06   | 1-7   Touch Fuzzy, Get Dizzy            | [$12C709](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-06-obj.bin)|[$12CF07](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-06-spr.bin)|
+|   $07   | 1-8 3rd   Room                          | [$158000](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-07-obj.bin)|[$15866B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-07-spr.bin)|
+|   $08   | 1-E   Poochy Ain't Stupid               | [$1691D5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-08-obj.bin)|[$1694A5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-08-spr.bin)|
+|   $09   | 2-1   Visit Koopa And Para-Koopa        | [$12D00A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-09-obj.bin)|[$12D8E2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-09-spr.bin)|
+|   $0A   | 2-2 The   Baseball Boys                 | [$1487D4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0A-obj.bin)|[$1493BF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0A-spr.bin)|
+|   $0B   | 2-3   What's Gusty Taste Like?          | [$15876C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0B-obj.bin)|[$159245](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0B-spr.bin)|
+|   $0C   | 2-4   Bigger Boo's Fort                 | [$1593F5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0C-obj.bin)|[$159D95](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0C-spr.bin)|
+|   $0D   | 2-5   Watch Out For Lakitu              | [$159F1A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0D-obj.bin)|[$15AB8E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0D-spr.bin)|
+|   $0E   | 2-6 The   Cave Of The Mystery Maze      | [$15AD93](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0E-obj.bin)|[$15B8F5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0E-spr.bin)|
+|   $0F   | 2-7   Lakitu's Wall                     | [$14960E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0F-obj.bin)|[$14A39B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-0F-spr.bin)|
+|   $10   | 2-8 The   Potted Ghost's Castle         | [$00EBD4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-10-obj.bin)|[$00F614](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-10-spr.bin)|
+|   $11   | 2-E Hit   That Switch!!                 | [$12DA6C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-11-obj.bin)|[$12DD4A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-11-spr.bin)|
+|   $12   | 3-1   Welcome To Monkey World!          | [$14A5BC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-12-obj.bin)|[$14AD4A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-12-spr.bin)|
+|   $13   | 3-2   Jungle Rhythm...                  | [$14AEA8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-13-obj.bin)|[$14B123](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-13-spr.bin)|
+|   $14   | 3-3   Nep-Enuts' Domain                 | [$14B23B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-14-obj.bin)|[$14BAE3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-14-spr.bin)|
+|   $15   | 3-4   Prince Froggy's Fort              | [$11D3EF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-15-obj.bin)|[$11DE77](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-15-spr.bin)|
+|   $16   | 3-5   Jammin' Through The Trees         | [$15BA64](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-16-obj.bin)|[$15C19A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-16-spr.bin)|
+|   $17   | 3-6 The   Cave Of Harry Hedgehog        | [$16953D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-17-obj.bin)|[$169E75](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-17-spr.bin)|
+|   $18   | 3-7   Monkeys' Favorite Lake            | [$169F7F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-18-obj.bin)|[$16A7C0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-18-spr.bin)|
+|   $19   | 3-8   Naval Piranha's Castle            | [$14BD23](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-19-obj.bin)|[$14C6C6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-19-spr.bin)|
+|   $1A   | 3-E   More Monkey Madness               | [$15C307](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1A-obj.bin)|[$15C4E2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1A-spr.bin)|
+|   $1B   | 4-1 GO!   GO! MARIO!!                   | [$14C711](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1B-obj.bin)|[$14D2C1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1B-spr.bin)|
+|   $1C   | 4-2 The   Cave Of The Lakitus           | [$14D488](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1C-obj.bin)|[$14DE8F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1C-spr.bin)|
+|   $1D   | 4-3   Don't Look Back!                  | [$15C59E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1D-obj.bin)|[$15CA77](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1D-spr.bin)|
+|   $1E   | 4-4   Marching Milde's Fort             | [$12DDE1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1E-obj.bin)|[$12E8A7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1E-spr.bin)|
+|   $1F   | 4-5   Chomp Rock Zone                   | [$14E035](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1F-obj.bin)|[$14E794](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-1F-spr.bin)|
+|   $20   | 4-6   Lake Shore Paradise               | [$16A998](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-20-obj.bin)|[$16B3C1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-20-spr.bin)|
+|   $21   | 4-7   Ride Like The Wind                | [$11E01E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-21-obj.bin)|[$11E767](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-21-spr.bin)|
+|   $22   | 4-8   Hookbill The Koopa's Castle       | [$16B582](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-22-obj.bin)|[$16C01C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-22-spr.bin)|
+|   $23   | 4-E 2nd   Room                          | [$19EACA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-23-obj.bin)|[$19F3D9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-23-spr.bin)|
+|   $24   | 5-1   BLIZZARD!!!                       | [$15CC16](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-24-obj.bin)|[$15D759](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-24-spr.bin)|
+|   $25   | 5-2   Ride The Ski Lifts                | [$14E920](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-25-obj.bin)|[$14EFF2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-25-spr.bin)|
+|   $26   | 5-3   Danger - Icy Conditions Ahead     | [$15D90D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-26-obj.bin)|[$15E689](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-26-spr.bin)|
+|   $27   | 5-4   Sluggy The Unshaven's Fort        | [$16C17D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-27-obj.bin)|[$16CBDA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-27-spr.bin)|
+|   $28   | 5-5   Goonie Rides!                     | [$16CDF5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-28-obj.bin)|[$16DD21](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-28-spr.bin)|
+|   $29   | 5-6   Welcome To Cloud World            | [$12EB8A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-29-obj.bin)|[$12EEC2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-29-spr.bin)|
+|   $2A   | 5-7   Shifting Platforms Ahead          | [$19F4D9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2A-obj.bin)|[$19FD2F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2A-spr.bin)|
+|   $2B   | 5-8   Raphael The Raven's Castle        | [$16DF78](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2B-obj.bin)|[$16EF27](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2B-spr.bin)|
+|   $2C   | 5-E   Kamek's Revenge                   | [$12F04E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2C-obj.bin)|[$12F77D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2C-spr.bin)|
+|   $2D   | 6-1   Scary Skeleton Goonies!           | [$11E8B1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2D-obj.bin)|[$11F1E1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2D-spr.bin)|
+|   $2E   | 6-2 The   Cave Of The Bandits           | [$15E8E3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2E-obj.bin)|[$15F013](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2E-spr.bin)|
+|   $2F   | 6-3   Beware The Spinning Logs          | [$12F8B1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2F-obj.bin)|[$12FE33](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-2F-spr.bin)|
+|   $30   | 6-4   Tap-Tap The Red Nose's Fort       | [$10F595](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-30-obj.bin)|[$10FCE5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-30-spr.bin)|
+|   $31   | 6-5 The   Very Loooooong Cave           | [$16F0FE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-31-obj.bin)|[$16FEC6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-31-spr.bin)|
+|   $32   | 6-6 The   Deep, Underground Maze        | [$228000](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-32-obj.bin)|[$228EEC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-32-spr.bin)|
+|   $33   | 6-7   KEEP MOVING!!!!                   | [$14F13E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-33-obj.bin)|[$14FCB8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-33-spr.bin)|
+|   $34   | 6-8   King Bowser's Castle              | [$15F196](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-34-obj.bin)|[$15FD47](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-34-spr.bin)|
+|   $35   | 6-E   Castles - Masterpiece Set         | [$11F3DE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-35-obj.bin)|[$11FB9F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-35-spr.bin)|
+|   $36   | Shy Guy   Pipe                          | [$14FEC4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-36-obj.bin)|[$14FF83](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-36-spr.bin)|
+|   $37   | Lantern   Ghost Pipe                    | [$14FF1F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-37-obj.bin)|[$14FF91](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-37-spr.bin)|
+|   $38   | Intro   Scene                           | [$168000](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-38-obj.bin)|[$16855E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-38-spr.bin)|
+|   $39   | Welcome   To Yoshi's Island             | [$168042](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-39-obj.bin)|[$168560](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-39-spr.bin)|
+|   $3A   | 1-1   Bonus Cave Room                   | [$1684C5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3A-obj.bin)|[$168642](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3A-spr.bin)|
+|   $3B   | 1-2 2nd   Room                          | [$19E25E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3B-obj.bin)|[$19EA17](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3B-spr.bin)|
+|   $3C   | 1-3   Cave Part                         | [$16873E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3C-obj.bin)|[$1690D5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3C-spr.bin)|
+|   $3D   | Boss:   Burt the Bashful                | [$1484B6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3D-obj.bin)|[$14878F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3D-spr.bin)|
+|   $3E   | 1-6 3rd   Room                          | [$11CC89](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3E-obj.bin)|[$11D34D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3E-spr.bin)|
+|   $3F   | 1-7   Bonus Room                        | [$12CE48](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3F-obj.bin)|[$12CFBD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-3F-spr.bin)|
+|   $40   | 1-8 2nd   Room                          | [$158250](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-40-obj.bin)|[$1586C7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-40-spr.bin)|
+|   $41   | 2-1 3rd   Room                          | [$12D150](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-41-obj.bin)|[$12D91D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-41-spr.bin)|
+|   $42   | 2-2 2nd   Room                          | [$148D0D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-42-obj.bin)|[$1494B7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-42-spr.bin)|
+|   $43   | 2-3 2nd   Room                          | [$1589F7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-43-obj.bin)|[$1592B0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-43-spr.bin)|
+|   $44   | 2-4 2nd   Room                          | [$159527](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-44-obj.bin)|[$159DC4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-44-spr.bin)|
+|   $45   | 2-5 2nd   Room                          | [$15A301](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-45-obj.bin)|[$15AC4A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-45-spr.bin)|
+|   $46   | 2-6 2nd   Room                          | [$15AFDD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-46-obj.bin)|[$15B981](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-46-spr.bin)|
+|   $47   | 2-7   Bonus Room                        | [$149D38](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-47-obj.bin)|[$14A4C3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-47-spr.bin)|
+|   $48   | 2-8 2nd   Room                          | [$00ECA1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-48-obj.bin)|[$00F625](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-48-spr.bin)|
+|   $49   | 2-E   Bonus Room                        | [$12DC3F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-49-obj.bin)|[$12DDCA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-49-spr.bin)|
+|   $4A   | 3-1 2nd   Room                          | [$14A716](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4A-obj.bin)|[$14AD7C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4A-spr.bin)|
+|   $4B   | 3-2   Bonus Room                        | [$14B0CA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4B-obj.bin)|[$14B233](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4B-spr.bin)|
+|   $4C   | 3-3 2nd   Room                          | [$14B56B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4C-obj.bin)|[$14BB57](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4C-spr.bin)|
+|   $4D   | 3-4 2nd   Room                          | [$11D547](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4D-obj.bin)|[$11DEB5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4D-spr.bin)|
+|   $4E   | 3-5 2nd   Room                          | [$15BBE8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4E-obj.bin)|[$15C1F0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4E-spr.bin)|
+|   $4F   | 3-6 2nd   Room                          | [$1695D4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4F-obj.bin)|[$169E92](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-4F-spr.bin)|
+|   $50   | 3-7 2nd   Room                          | [$16A148](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-50-obj.bin)|[$16A80A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-50-spr.bin)|
+|   $51   | 3-8 2nd   Room                          | [$14BD91](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-51-obj.bin)|[$14C5D9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-51-spr.bin)|
+|   $52   | 4-1 2nd   Room                          | [$14CA56](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-52-obj.bin)|[$14D377](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-52-spr.bin)|
+|   $53   | 4-2 2nd   Room                          | [$14D4CA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-53-obj.bin)|[$14DEA0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-53-spr.bin)|
+|   $54   | 4-3 2nd   Room                          | [$15C7F8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-54-obj.bin)|[$15CB51](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-54-spr.bin)|
+|   $55   | 4-4 2nd   Room                          | [$12DF5D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-55-obj.bin)|[$12E915](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-55-spr.bin)|
+|   $56   | 4-5 2nd   Room                          | [$14E5E9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-56-obj.bin)|[$14E88F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-56-spr.bin)|
+|   $57   | 4-6 2nd   Room                          | [$16AD52](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-57-obj.bin)|[$16B480](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-57-spr.bin)|
+|   $58   | 4-7 2nd   Room                          | [$11E511](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-58-obj.bin)|[$11E802](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-58-spr.bin)|
+|   $59   | 4-8 2nd   Room                          | [$16BAE9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-59-obj.bin)|[$16C0BD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-59-spr.bin)|
+|   $5A   | 4-E The   Impossible? Maze              | [$19F046](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5A-obj.bin)|[$19F43B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5A-spr.bin)|
+|   $5B   | 5-1 2nd   Room                          | [$15D16B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5B-obj.bin)|[$15D7D6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5B-spr.bin)|
+|   $5C   | 5-2 2nd   Room                          | [$14EA82](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5C-obj.bin)|[$14F030](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5C-spr.bin)|
+|   $5D   | 5-3 2nd   Room                          | [$15DAEC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5D-obj.bin)|[$15E6FA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5D-spr.bin)|
+|   $5E   | 5-4 2nd   Room                          | [$16C6CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5E-obj.bin)|[$16CCD5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5E-spr.bin)|
+|   $5F   | 5-5 2nd   Room                          | [$16D3C7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5F-obj.bin)|[$16DDA7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-5F-spr.bin)|
+|   $60   | 5-6 2nd   Room                          | [$12ED05](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-60-obj.bin)|[$12EF99](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-60-spr.bin)|
+|   $61   | 5-7 2nd   Room                          | [$19F9FC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-61-obj.bin)|[$19FE27](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-61-spr.bin)|
+|   $62   | 5-8 2nd   Room                          | [$16E0B6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-62-obj.bin)|[$16EF62](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-62-spr.bin)|
+|   $63   | 5-E 2nd   Room                          | [$12F1CB](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-63-obj.bin)|[$12F7E8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-63-spr.bin)|
+|   $64   | 6-1 2nd   Room                          | [$11EA84](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-64-obj.bin)|[$11F288](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-64-spr.bin)|
+|   $65   | 6-2 2nd   Room                          | [$15EB1B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-65-obj.bin)|[$15F096](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-65-spr.bin)|
+|   $66   | 6-3 2nd   Room                          | [$12FAD5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-66-obj.bin)|[$12FEC2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-66-spr.bin)|
+|   $67   | 6-4 3rd   Room                          | [$10F6EF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-67-obj.bin)|[$10FD92](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-67-spr.bin)|
+|   $68   | 6-5 2nd   Goal                          | [$16F93D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-68-obj.bin)|[$16FF4C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-68-spr.bin)|
+|   $69   | 6-6 2nd   Room                          | [$228691](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-69-obj.bin)|[$228FDB](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-69-spr.bin)|
+|   $6A   | 6-7 2nd   Room                          | [$14F40E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6A-obj.bin)|[$14FD17](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6A-spr.bin)|
+|   $6B   | 6-8 3rd   Room                          | [$15F222](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6B-obj.bin)|[$15FDA0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6B-spr.bin)|
+|   $6C   | 6-E 2nd   Room                          | [$11F774](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6C-obj.bin)|[$11FC22](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6C-spr.bin)|
+|   $6D   | 1-3   Bonus Room                        | [$168F5C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6D-obj.bin)|[$1691B5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6D-spr.bin)|
+|   $6E   | 1-4 2nd   Room                          | [$14856D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6E-obj.bin)|[$14879A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6E-spr.bin)|
+|   $6F   | 1-6   Bonus Room                        | [$11CE64](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6F-obj.bin)|[$11D39A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-6F-spr.bin)|
+|   $70   | Boss:   Salvo the Slime                 | [$1582E6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-70-obj.bin)|[$1586DE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-70-spr.bin)|
+|   $71   | 2-1 2nd   Room                          | [$12D53C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-71-obj.bin)|[$12D9E8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-71-spr.bin)|
+|   $72   | 2-2 3rd   Room                          | [$148FF0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-72-obj.bin)|[$14951C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-72-spr.bin)|
+|   $73   | 2-3   Bonus Room                        | [$159182](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-73-obj.bin)|[$1593C9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-73-spr.bin)|
+|   $74   | Boss:   Bigger Boo                      | [$1598BE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-74-obj.bin)|[$159E3E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-74-spr.bin)|
+|   $75   | 2-5   Bonus Room                        | [$15A51B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-75-obj.bin)|[$15ACD3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-75-spr.bin)|
+|   $76   | 2-6 5th   Room                          | [$15B666](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-76-obj.bin)|[$15BA16](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-76-spr.bin)|
+|   $77   | 2-7 3rd   Room                          | [$149F1F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-77-obj.bin)|[$14A52E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-77-spr.bin)|
+|   $78   | 2-8 3rd   Room                          | [$00EE40](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-78-obj.bin)|[$00F678](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-78-spr.bin)|
+|   $79   | 3-1 3rd   Room                          | [$14AB69](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-79-obj.bin)|[$14AE44](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-79-spr.bin)|
+|   $7A   | 3-3 3rd   Room                          | [$14B9A1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7A-obj.bin)|[$14BC5E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7A-spr.bin)|
+|   $7B   | 3-4 3rd   Room                          | [$11D8B1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7B-obj.bin)|[$11DF32](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7B-spr.bin)|
+|   $7C   | 3-5 3rd   Room                          | [$15BEA6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7C-obj.bin)|[$15C258](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7C-spr.bin)|
+|   $7D   | 3-6 3rd   Room                          | [$169D23](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7D-obj.bin)|[$169F63](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7D-spr.bin)|
+|   $7E   | 3-7 3rd   Room                          | [$16A400](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7E-obj.bin)|[$16A8A2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7E-spr.bin)|
+|   $7F   | Boss:   Naval Piranha                   | [$14C445](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7F-obj.bin)|[$14C6C8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-7F-spr.bin)|
+|   $80   | 4-1 3rd   Room                          | [$14CD2E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-80-obj.bin)|[$14D3B8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-80-spr.bin)|
+|   $81   | 4-2 3rd   Room                          | [$14D9A0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-81-obj.bin)|[$14DF5C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-81-spr.bin)|
+|   $82   | Boss:   Marching Milde                  | [$12E347](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-82-obj.bin)|[$12EA22](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-82-spr.bin)|
+|   $83   | 4-5   Bonus Room                        | [$14E743](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-83-obj.bin)|[$14E909](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-83-spr.bin)|
+|   $84   | 4-6 3rd   Room                          | [$16AF66](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-84-obj.bin)|[$16B4F1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-84-spr.bin)|
+|   $85   | 4-7   Bonus Room                        | [$11E6F7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-85-obj.bin)|[$11E876](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-85-spr.bin)|
+|   $86   | Boss:   Hookbill the Koopa              | [$16BE15](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-86-obj.bin)|[$16C167](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-86-spr.bin)|
+|   $87   | 5-1 3rd   Room                          | [$15D4BA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-87-obj.bin)|[$15D868](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-87-spr.bin)|
+|   $88   | 5-2 3rd   Room                          | [$14EBEC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-88-obj.bin)|[$14F095](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-88-spr.bin)|
+|   $89   | 5-3 3rd   Room                          | [$15DD93](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-89-obj.bin)|[$15E7A4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-89-spr.bin)|
+|   $8A   | Boss:   Sluggy the Unshaven             | [$16CAA6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8A-obj.bin)|[$16CD9D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8A-spr.bin)|
+|   $8B   | 5-5 3rd   Room                          | [$16D8B4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8B-obj.bin)|[$16DEAE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8B-spr.bin)|
+|   $8C   | 5-6   Bonus Room                        | [$12EE6E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8C-obj.bin)|[$12F043](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8C-spr.bin)|
+|   $8D   | 5-7 3rd   Room                          | [$19FA82](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8D-obj.bin)|[$19FE3B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8D-spr.bin)|
+|   $8E   | 5-8 3rd   Room                          | [$16E763](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8E-obj.bin)|[$16EFF4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8E-spr.bin)|
+|   $8F   | 5-E 3rd   Room                          | [$12F3EF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8F-obj.bin)|[$12F80B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-8F-spr.bin)|
+|   $90   | 6-1 3rd   Room                          | [$11ED0B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-90-obj.bin)|[$11F2F9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-90-spr.bin)|
+|   $91   | 6-2 3rd   Room                          | [$15EE89](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-91-obj.bin)|[$15F137](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-91-spr.bin)|
+|   $92   | 6-3   Bonus Room                        | [$12FC74](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-92-obj.bin)|[$12FF39](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-92-spr.bin)|
+|   $93   | 6-4 4th   Room                          | [$10F8DF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-93-obj.bin)|[$10FDA3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-93-spr.bin)|
+|   $94   | 6-5   Bonus Room                        | [$16FC58](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-94-obj.bin)|[$16FF96](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-94-spr.bin)|
+|   $95   | 6-6 3rd   Room                          | [$228B51](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-95-obj.bin)|[$22906A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-95-spr.bin)|
+|   $96   | 6-7 3rd   Goal                          | [$14F9E1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-96-obj.bin)|[$14FDF7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-96-spr.bin)|
+|   $97   | 6-8 2nd   Room                          | [$15F2E7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-97-obj.bin)|[$15FDC3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-97-spr.bin)|
+|   $98   | 6-E 3rd   Room                          | [$11F92E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-98-obj.bin)|[$11FC93](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-98-spr.bin)|
+|   $99   | 1-4   Bonus Room                        | [$14861B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-99-obj.bin)|[$1487C3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-99-spr.bin)|
+|   $9A   | 1-6 2nd   Room                          | [$11CF8C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9A-obj.bin)|[$11D3B4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9A-spr.bin)|
+|   $9B   | 1-8   Salvo The Slime's Castle          | [$15839D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9B-obj.bin)|[$1586E6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9B-spr.bin)|
+|   $9C   | 2-1   Bonus Room                        | [$12D623](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9C-obj.bin)|[$12DA1A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9C-spr.bin)|
+|   $9D   | 2-4 2nd   Room                          | [$159917](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9D-obj.bin)|[$159E43](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9D-spr.bin)|
+|   $9E   | 2-5   Bonus Room                        | [$15A7E4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9E-obj.bin)|[$15AD50](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9E-spr.bin)|
+|   $9F   | 2-6 4th   Room                          | [$15B7EC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9F-obj.bin)|[$15BA30](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-9F-spr.bin)|
+|   $A0   | 2-7 2nd   Room                          | [$14A318](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A0-obj.bin)|[$14A5A5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A0-spr.bin)|
+|   $A1   | 2-8 3rd   Room                          | [$00EFFE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A1-obj.bin)|[$00F6B3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A1-spr.bin)|
+|   $A2   | 3-1   Bonus Room                        | [$14ACFD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A2-obj.bin)|[$14AE76](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A2-spr.bin)|
+|   $A3   | 3-4 5th   Room                          | [$11DB2E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A3-obj.bin)|[$11DFA3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A3-spr.bin)|
+|   $A4   | 3-5   Bonus Room                        | [$15C0FA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A4-obj.bin)|[$15C2C9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A4-spr.bin)|
+|   $A5   | 3-6   Bonus Room                        | [$169E04](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A5-obj.bin)|[$169F74](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A5-spr.bin)|
+|   $A6   | 3-7   Bonus Room                        | [$16A5DE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A6-obj.bin)|[$16A916](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A6-spr.bin)|
+|   $A7   | 3-8   Bonus Room                        | [$14C528](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A7-obj.bin)|[$14C6CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A7-spr.bin)|
+|   $A8   | 4-1   Bonus Room                        | [$14D10A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A8-obj.bin)|[$14D45F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A8-spr.bin)|
+|   $A9   | 4-2   Bonus Room                        | [$14DD7D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A9-obj.bin)|[$14E015](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-A9-spr.bin)|
+|   $AA   | 4-4 3rd   Room                          | [$12E3E1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AA-obj.bin)|[$12EA2A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AA-spr.bin)|
+|   $AB   | 4-6   Bonus Room                        | [$16B272](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AB-obj.bin)|[$16B559](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AB-spr.bin)|
+|   $AC   | 4-8   Bonus Room                        | [$16BFAA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AC-obj.bin)|[$16C172](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AC-spr.bin)|
+|   $AD   | 5-1   Bonus Room                        | [$15D6BD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AD-obj.bin)|[$15D8D6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AD-spr.bin)|
+|   $AE   | 5-2   Bonus Room                        | [$14EEAB](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AE-obj.bin)|[$14F127](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AE-spr.bin)|
+|   $AF   | 5-3 4th   Room                          | [$15DFDF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AF-obj.bin)|[$15E83C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-AF-spr.bin)|
+|   $B0   | 5-4 3rd   Room                          | [$16CB5D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B0-obj.bin)|[$16CDA8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B0-spr.bin)|
+|   $B1   | 5-7   Bonus Room                        | [$16DCF4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B1-obj.bin)|[$16DF61](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B1-spr.bin)|
+|   $B2   | 5-8   Bonus Room                        | [$19FC7A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B2-obj.bin)|[$19FE9A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B2-spr.bin)|
+|   $B3   | 5-8 4th   Room                          | [$16E842](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B3-obj.bin)|[$16F017](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B3-spr.bin)|
+|   $B4   | 5-E 4th   Room                          | [$12F4D1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B4-obj.bin)|[$12F81F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B4-spr.bin)|
+|   $B5   | 6-1   Bonus Room                        | [$11F048](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B5-obj.bin)|[$11F373](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B5-spr.bin)|
+|   $B6   | 6-4 2nd   Room                          | [$10F9D3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B6-obj.bin)|[$10FE9E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B6-spr.bin)|
+|   $B7   | 6-7   Bonus Room                        | [$14FBC0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B7-obj.bin)|[$14FE86](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B7-spr.bin)|
+|   $B8   | 6-8   Door 1                            | [$15F3A1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B8-obj.bin)|[$15FDCE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B8-spr.bin)|
+|   $B9   | 6-E 4th   Room                          | [$11FAA9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B9-obj.bin)|[$11FD6A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-B9-spr.bin)|
+|   $BA   | 2-1   Bonus Room                        | [$12D89C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BA-obj.bin)|[$12DA55](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BA-spr.bin)|
+|   $BB   | 2-4   Bonus Room                        | [$159BF5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BB-obj.bin)|[$159EBD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BB-spr.bin)|
+|   $BC   | 2-5   Bonus Room                        | [$15AA78](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BC-obj.bin)|[$15AD64](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BC-spr.bin)|
+|   $BD   | 2-6 3rd   Room                          | [$15B881](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BD-obj.bin)|[$15BA4A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BD-spr.bin)|
+|   $BE   | 2-8 4th   Room                          | [$00F2C3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BE-obj.bin)|[$00F71E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BE-spr.bin)|
+|   $BF   | Boss:   Prince Froggy                   | [$11DC0F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BF-obj.bin)|[$11DFBA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-BF-spr.bin)|
+|   $C0   | 3-7   Bonus Room                        | [$16A6D9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C0-obj.bin)|[$16A963](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C0-spr.bin)|
+|   $C1   | 4-4 4th   Room                          | [$12E7C7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C1-obj.bin)|[$12EB37](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C1-spr.bin)|
+|   $C2   | 5-1   Bonus Room                        | [$15D6DF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C2-obj.bin)|[$15D8E7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C2-spr.bin)|
+|   $C3   | 5-3 5th   Room                          | [$15E2C8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C3-obj.bin)|[$15E886](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C3-spr.bin)|
+|   $C4   | Boss:   Raphael the Raven               | [$16EBC4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C4-obj.bin)|[$16F091](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C4-spr.bin)|
+|   $C5   | 6-4 5th   Room                          | [$10FB77](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C5-obj.bin)|[$10FF39](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C5-spr.bin)|
+|   $C6   | 6-8   Door 2                            | [$15F51C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C6-obj.bin)|[$15FE39](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C6-spr.bin)|
+|   $C7   | 2-4 3rd   Room                          | [$159C5F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C7-obj.bin)|[$159ED1](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C7-spr.bin)|
+|   $C8   | 2-8 5th   Room                          | [$00F40A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C8-obj.bin)|[$00F750](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C8-spr.bin)|
+|   $C9   | Boss:   Prince Froggy (Stomach)         | [$11DC87](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C9-obj.bin)|[$11DFBF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-C9-spr.bin)|
+|   $CA   | 5-3 6th   Room                          | [$15E43D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CA-obj.bin)|[$15E8A6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CA-spr.bin)|
+|   $CB   | Boss:   Raphael the Raven (Moon)        | [$16EC2C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CB-obj.bin)|[$16F097](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CB-spr.bin)|
+|   $CC   | Boss:   Tap-Tap the Red Nose            | [$10FBF2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CC-obj.bin)|[$10FF8F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CC-spr.bin)|
+|   $CD   | 6-8   Door 3                            | [$15F83A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CD-obj.bin)|[$15FEF3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CD-spr.bin)|
+|   $CE   | 2-4 4th   Room                          | [$159CFA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CE-obj.bin)|[$159F06](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CE-spr.bin)|
+|   $CF   | Boss:   Roger the Potted Ghost          | [$00F4EF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CF-obj.bin)|[$00F773](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-CF-spr.bin)|
+|   $D0   | Boss:   Prince Froggy (Defeated)        | [$11DC0F](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D0-obj.bin)|[$11DFC4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D0-spr.bin)|
+|   $D1   | 5-3 7th   Room                          | [$15E663](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D1-obj.bin)|[$15E8DE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D1-spr.bin)|
+|   $D2   | 5-8   Bonus Room                        | [$16EC55](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D2-obj.bin)|[$16F099](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D2-spr.bin)|
+|   $D3   | 6-8   Door 4                            | [$15F8F7](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D3-obj.bin)|[$15FF28](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D3-spr.bin)|
+|   $D4   | 2-8   Bonus Room                        | [$00F50A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D4-obj.bin)|[$00F77B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D4-spr.bin)|
+|   $D5   | 3-4 4th   Room                          | [$11DC9C](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D5-obj.bin)|[$11DFC9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D5-spr.bin)|
+|   $D6   | 6-8   Door 3 Tap-Tap Chase              | [$15F9B2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D6-obj.bin)|[$15FF69](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D6-spr.bin)|
+|   $D7   | 3-4   Bonus Room                        | [$11DDF6](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D7-obj.bin)|[$11DFF2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D7-spr.bin)|
+|   $D8   | 6-8   Door 2, 2nd Room                  | [$15F6BC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D8-obj.bin)|[$15FE9E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D8-spr.bin)|
+|   $D9   | 6-8   Door 2, 3rd Room                  | [$15F7F4](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D9-obj.bin)|[$15FEE8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-D9-spr.bin)|
+|   $DA   | Watermelon   Seed Spitting Contest (-1) | [$15FCEA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DA-obj.bin)|[$15FFD5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DA-spr.bin)|
+|   $DB   | Watermelon   Seed Spitting Contest (-1) | [$15FCEA](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DB-obj.bin)|[$15FFD5](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DB-spr.bin)|
+|   $DC   | Unused   Level                          | [$15FBA2](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DC-obj.bin)|[$15FF7D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DC-spr.bin)|
+|   $DD   | Boss:   Baby Bowser                     | [$15FCBE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DD-obj.bin)|[$15FFD0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/level/level-DD-spr.bin)|
