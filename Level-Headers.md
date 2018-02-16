@@ -1,3 +1,5 @@
+The level header contains information that is used to set up the level's graphics, music, items, and scrolling. It uses a [bitpacked format in the level data](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Level-Data-Format#header), but each configuration is stored separatedly in RAM, word by word starting on [$7E0134](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map).
+
 | Level | BG Color | BG1 Tileset | BG1 Palette | BG2 Tileset | BG2 Palette | BG3 Tileset | BG3 Palette | Sprite Tileset | Sprite Palette | Level Mode | Animation Tileset | Animation Palette | BG Scrolling Rate | Music | Item Memory | Unused |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $00 | $1A | $0C | $09 | $1D | $1B | $1B | $13 | $62 | $00 | $05 | $0B | $00 | $06 | $00 | $00 | $00 |
