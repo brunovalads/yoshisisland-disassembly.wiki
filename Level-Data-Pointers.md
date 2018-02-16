@@ -1,4 +1,4 @@
-Click on the pointers to see the level data (might need to open the .bin files in a text editor to see the bytes correctly).
+Click on the pointers to see the level data (might need to open the .bin files in a text editor to see the bytes correctly). Check [Level Data Format](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Level-Data-Format) to see how object and sprite datas are formatted.
 
 Note: Golden Egg re-points levels to freespace when you save them. These are the pointers in a clean ROM.
 
