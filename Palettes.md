@@ -1,7 +1,7 @@
-Palette (or CGRAM) data is stored in ROM at $3FA000-$3FFFFF. The CGRAM mirror table is in SRAM at $702000-$7021FF.
+Palette (or CGRAM) data is stored in ROM at [$3FA000-$3FFFFF](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank3F.asm). The CGRAM mirror table is in SRAM at [$702000-$7021FF](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/SRAM-Map).
 
 # Loading
-The routine at $00BA7A handles copying from ROM to CGRAM mirror table. The scene palette tables starting at $00B78A (one per scene) contain information about which parts of ROM, sizes, and destinations in CGRAM. Each entry in these tables is 2 words:
+The routine at [$00BA7A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) handles copying from ROM to CGRAM mirror table. The scene palette tables starting at [$00B78A](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) (one per scene) contain information about which parts of ROM, sizes, and destinations in CGRAM. Each entry in these tables is 2 words:
 ```
  RRRRRRRR RRRRRRRR dddddddd LLLLssss
  R = ROM (source) offset from $3FA000: if R is negative, lop off sign bit and use as index into $7E0010 (dynamic loading)
