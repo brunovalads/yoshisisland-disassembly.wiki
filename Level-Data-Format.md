@@ -12,7 +12,7 @@ The object data pointer contains the following (each section detailed below):
 Sprite data has a separate pointer which contains 3-byte entries and ends with $FFFF.
 
 # Header
-The level header contains information that is used to set up the level's graphics, music, items, and scrolling. It uses a bitpacked format that can be summarized as follows:
+The [level header](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Level-Headers) contains information that is used to set up the level's graphics, music, items, and scrolling. It uses a bitpacked format that can be summarized as follows:
 
 ```
   ccccc111 1ppppp22 222ppppp p333333p pppppsss sssspppp dddddaaa aaappppp rrrrrmmm miiuuuuu
@@ -28,7 +28,7 @@ The level header contains information that is used to set up the level's graphic
   u = unused
 ```
 
-| Type              | Packed Length (bits) | RAM Address Destination |
+| Type              | Packed Length (bits) | [RAM Address](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/WRAM-Map) Destination |
 | ----------------- | -------------------- | ----------------------- |
 | BG Color          | 5                    | $7E0134                 |
 | BG 1 Tileset      | 4                    | $7E0136                 |
@@ -48,7 +48,7 @@ The level header contains information that is used to set up the level's graphic
 | Unused            | 5                    | $7E0152                 |
 
 # Object Data
-Objects can be 3 types: 4-byte, 4-byte extended, or 5-byte. The first byte of the object governs which type it shall be. $00 indicates extended, otherwise the first byte is the ID which governs whether to read in just length or width &amp; height (4 vs. 5). The $1284EC table is what governs 4 vs. 5; the ID is used to index into it, and if the first 2 bits of the byte that's retrieved from the table are equal to 00 or 01 (binary), then it is 4-byte; otherwise, 5.
+Objects can be 3 types: 4-byte, 4-byte extended, or 5-byte. The first byte of the object governs which type it shall be. $00 indicates extended, otherwise the first byte is the ID which governs whether to read in just length or width &amp; height (4 vs. 5). The [$1284EC](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank12.asm) table is what governs 4 vs. 5; the ID is used to index into it, and if the first 2 bits of the byte that's retrieved from the table are equal to 00 or 01 (binary), then it is 4-byte; otherwise, 5.
 
 ```
 5-Byte Objects:
