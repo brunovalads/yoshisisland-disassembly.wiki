@@ -1,5 +1,7 @@
 MAP16 pages are groups of tiles that share similar functionality. Because the [[tile index|MAP16 Objects#MAP16 Index]] is one byte, there are 1-256 tiles per page.
 
+**Note: This list is a work in progress!**
+
 | Page # | Description                             |
 |:------:|-----------------------------------------|
 | $00    |  |
