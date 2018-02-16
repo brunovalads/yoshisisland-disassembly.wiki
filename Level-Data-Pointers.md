@@ -1,4 +1,4 @@
-Click on the pointers to see the level data (might need to open the .bin files in a text editor to see the bytes correctly). Check [Level Data Format](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Level-Data-Format) to see how object and sprite datas are formatted.
+The level data pointers are stored in the pointer table located in [$17F7C3](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank17.asm), following the pattern `level00_object_ptr, level00_sprite_ptr, level01_object_ptr, level01_sprite_ptr, etc`. Click on the pointers to see the level data (might need to open the .bin files in a text editor to see the bytes correctly). Check [Level Data Format](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Level-Data-Format) to see how object and sprite datas are formatted.
 
 Note: Golden Egg re-points levels to freespace when you save them. These are the pointers in a clean ROM.
 
