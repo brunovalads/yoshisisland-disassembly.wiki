@@ -16,10 +16,10 @@ A level's particular graphics (tilesets & spriteset) are loaded into graphics sl
 | $FB       | Sprite tiles |
 | $FC       | Sprite tiles |
 
-This implies that BG1 tilesets are sets of 3 compressed files, BG2 tilesets are 2 files, BG3 tilesets 2 files, and spritesets 6 files. The specific tileset/spriteset # comes from the [[level header|Level Data Format#header]] and what gets loaded into these slots is the [[compressed file index|Compressed-Data]]. There are tables linking tileset/spriteset #'s to the compressed file indices that are loaded in.
+This implies that [[BG1 tilesets|Level Graphics#bg1-tileset]] are sets of 3 compressed files, [[BG2 tilesets|Level Graphics#bg2-tileset]] are 2 files, [[BG3 tilesets|Level Graphics#bg3-tileset]] 2 files, and [[spritesets|Level Graphics#spriteset]] 6 files. The specific tileset/spriteset # comes from the [[level header|Level Data Format#header]] and what gets loaded into these slots is the [[compressed file index|Compressed-Data]]. There are tables linking tileset/spriteset #'s to the compressed file indices that are loaded in.
 
 # BG1 Tileset
-The BG1 tileset table begins at $00AF39 and holds 16 entries. There is a completely separate table just for world 6 at $00AF69, but the only tileset # that differs is $01. All BG1 tileset graphics are LC_LZ1 compressed.
+The BG1 tileset table begins at [$00AF39](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) and holds 16 entries. There is a completely separate table just for world 6 at $00AF69, but the only tileset # that differs is $01. All BG1 tileset graphics are LC_LZ1 compressed.
 
 | Tileset #     | File slot $F0 | File slot $F1 | File slot $F2 |
 | ------------- | ------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@ The BG1 tileset table begins at $00AF39 and holds 16 entries. There is a complet
 | $0F           | $3E           | $3F           | $47           |
 
 # BG2 Tileset
-The BG2 tileset table begins at $00AF99 and holds 32 entries. All BG2 tileset graphics are LC_LZ16 compressed.
+The BG2 tileset table begins at [$00AF99](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) and holds 32 entries. All BG2 tileset graphics are LC_LZ16 compressed.
 
 | Tileset # | File slot $F3 | File slot $F4 |
 | --------- | ------------- | ------------- |
@@ -80,7 +80,7 @@ The BG2 tileset table begins at $00AF99 and holds 32 entries. All BG2 tileset gr
 | $1F       | $A7           | $A8           |
 
 # BG3 Tileset
-The BG3 tileset table is at $00AFD9, and holds 48 entries. All BG3 tileset graphics are LC_LZ1 compressed.
+The BG3 tileset table is at [$00AFD9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm), and holds 48 entries. All BG3 tileset graphics are LC_LZ1 compressed.
 
 | Tileset # | File slot $F5 | File slot $F6 |
 | --------- | ------------- | ------------- |
@@ -134,7 +134,7 @@ The BG3 tileset table is at $00AFD9, and holds 48 entries. All BG3 tileset graph
 | $2F       | $59           | $58           |
 
 # Spriteset
-The spriteset table is at $00B039, and holds 128 entries. All spriteset graphics are LC_LZ16 compressed.
+The spriteset table is at [$00B039](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm), and holds 128 entries. All spriteset graphics are LC_LZ16 compressed.
 
 | Spriteset # | File slot $F7 | File slot $F8 | File slot $F9 | File slot $FA | File slot $FB | File slot $FC |
 | ----------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
