@@ -299,3 +299,5 @@ BG2 Palette: 1F
 Palette for when the lights come on still unknown (probably only triggereable with Baby Bowser)
 
 [Back to top](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/BG2-Strings-for-GoldenEgg#layer-2-background-settings)
+
+_Based on Mattrizzle's sheet_
