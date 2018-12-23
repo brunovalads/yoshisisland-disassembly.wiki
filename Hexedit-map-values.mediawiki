@@ -405,13 +405,13 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Table&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Table
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite and Tileset compression pointers&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite and Tileset compression pointers
 |- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0781B7&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0781B7
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0781B8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0781B8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Number&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Number
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Affects what an Egg Plant on an even X-coordinate shoots (default is eggs)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Affects what an Egg Plant on an even X-coordinate shoots (default is eggs)
 |- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0782F8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0782F8
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$0782F9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$0782F9
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Number&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Number
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Affects what an Egg Plant on an odd X-coordinate shoots (default is cacti)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Affects what an Egg Plant on an odd X-coordinate shoots (default is cacti)
 |- style=&quot;height:21px;&quot;
@@ -1136,42 +1136,42 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Tilemap of the title screen island (evil)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Tilemap of the title screen island (evil)
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA040&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA040
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Green Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Green Yoshi.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA05E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA05E
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Pink Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Pink Yoshi.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA07C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA07C
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Yellow Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Yellow Yoshi.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA09A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA09A
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Light Blue Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Light Blue Yoshi.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA0B8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA0B8
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Purple Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Purple Yoshi.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA0D6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA0D6
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Brown Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Brown Yoshi.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA0F4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA0F4
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Red Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Red Yoshi.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FA112&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FA112
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|15 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;15 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|30 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Dark Blue Yoshi.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Dark Blue Yoshi.
 |- style=&quot;height:21px;&quot;
@@ -1376,42 +1376,42 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of Baby Bowser&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of Baby Bowser
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FED4A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FED4A
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Brown Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Brown Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FED6A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FED6A
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Pink Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Pink Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FED8A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FED8A
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Yellow Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Yellow Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FEDAA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FEDAA
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Light Blue Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Light Blue Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FEDCA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FEDCA
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Purple Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Purple Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FEDEA&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FEDEA
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Green Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Green Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FEE0A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FEE0A
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Red Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Red Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FEE2A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FEE2A
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|16 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;16 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|32 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Palette of the Dark Blue Yoshi in the intro cutscene&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Palette of the Dark Blue Yoshi in the intro cutscene
 |- style=&quot;height:21px;&quot;
