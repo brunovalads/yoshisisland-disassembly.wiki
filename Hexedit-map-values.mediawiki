@@ -1200,6 +1200,11 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[3F 7F] Determines the shown color of World 3, no matter where you are. It also determines the color of the erase menu.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[3F 7F] Determines the shown color of World 3, no matter where you are. It also determines the color of the erase menu.
 |- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDAF8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDAF8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 1
+|- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDB16&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDB16
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
@@ -1209,6 +1214,11 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[DD 5A] Determines the shown color of World 6, while you are on World 1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[DD 5A] Determines the shown color of World 6, while you are on World 1
+|- style=&quot;height:21px;&quot;
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDB74&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDB74
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 2
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDB92&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDB92
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
@@ -1220,10 +1230,10 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[DD 5A] Determines the shown color of World 6, while you are on World 2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[DD 5A] Determines the shown color of World 6, while you are on World 2
 |- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDBF8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDBF8
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDBF0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDBF0
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 1&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 1
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 3
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDC0E&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDC0E
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
@@ -1235,10 +1245,10 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[DD 5A] Determines the shown color of World 6, while you are on World 3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[DD 5A] Determines the shown color of World 6, while you are on World 3
 |- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDC74&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDC74
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDC6C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDC6C
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 2&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 2
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 4
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDC8A&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDC8A
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
@@ -1250,10 +1260,10 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[DD 5A] Determines the shown color of World 6, while you are on World 4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[DD 5A] Determines the shown color of World 6, while you are on World 4
 |- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDCF0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDCF0
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDCE8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDCE8
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 3
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 5
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDD06&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDD06
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
@@ -1265,10 +1275,10 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[DD 5A] Determines the shown color of World 6, while you are on World 5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[DD 5A] Determines the shown color of World 6, while you are on World 5
 |- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDD6C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDD6C
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDD64&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDD64
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 4
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 6
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDD82&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDD82
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
@@ -1289,16 +1299,6 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Palette
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Map Sprite Palette 07 (Yellow/Red Yoshis)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Map Sprite Palette 07 (Yellow/Red Yoshis)
-|- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDDE8&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDDE8
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 5&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 5
-|- style=&quot;height:21px;&quot;
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDE64&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDE64
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;2 bytes&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Object Palette&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Object Palette
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[1B 73] Determines the shown color of World 4, while you are on World 6&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[1B 73] Determines the shown color of World 4, while you are on World 6
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$3FDF4C&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$3FDF4C
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
