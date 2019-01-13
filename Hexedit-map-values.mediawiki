@@ -96,22 +96,22 @@
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;[08] the level number where you never obtain a bonus challenge on the goal roulette. (originally Extra 1)&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|[08] the level number where you never obtain a bonus challenge on the goal roulette. (originally Extra 1)
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$02B4E0&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$02B4E0
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Number&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Number
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Affects what a monkey on the ground with a melon shoots.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Affects what a monkey on the ground with a melon shoots.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$02B9C4&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$02B9C4
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Number&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Number
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Affects what a monkey with a torpedo throws.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Affects what a monkey with a torpedo throws.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$02B9C9&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$02B9C9
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Number&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Number
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Affects what a monkey with a cactus throws.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Affects what a monkey with a cactus throws.
 |- style=&quot;height:21px;&quot;
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;$02BCB3&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|$02BCB3
-| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|1 byte
+| data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;1 byte&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|2 bytes
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Sprite Number&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Sprite Number
 | data-sheets-numberformat=&quot;[null,1]&quot; data-sheets-value=&quot;[null,2,&quot;Affects what a monkey on a vine with a melon shoots.&quot;]&quot; style=&quot;padding:2px3px2px3px;vertical-align:bottom;&quot;|Affects what a monkey on a vine with a melon shoots.
 |- style=&quot;height:21px;&quot;
