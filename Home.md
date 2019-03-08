@@ -4,6 +4,7 @@ Welcome! This wiki contains technical information about Super Mario World 2: Yos
   * [[Sprite IDs|Sprite IDs]]
   * [[Ambient sprite IDs|Ambient Sprite IDs]]
   * [[Sprite AI|Sprite AI]]
+  * [[Boss Closer|Boss Closer]]
   * [[Baby Bowser|Baby Bowser]]
   * [[Hookbill the Koopa|Hookbill the Koopa]]
   * [[Prince Froggy|Prince Froggy]]
