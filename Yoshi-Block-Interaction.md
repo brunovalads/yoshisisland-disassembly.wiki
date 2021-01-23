@@ -1,7 +1,7 @@
 # Block interaction
 Block interaction in Yoshi's Island is done with interaction point. That means, instead of using hitboxes to interaect with blocks, a single pixel is checked which gets the tile number and the resulting interaction.
 
-Interaction is, alongside the rest of Yoshi's physics, mostly (but not completely) handled by Super FX. "Not completely" because Yoshi's physics code are handled by a special GSU Init call at $00DECF which either resumes the S-CPU code if r0 is zero, executes a S-CPU code from a list at $00DF28 and return to GSU code for other positive values of r0, indexed by a positive value of r0 or loads from the Map16 table in case r0 is negative.
+Interaction is, alongside the rest of Yoshi's physics, mostly (but not completely) handled by Super FX. "Not completely" because Yoshi's physics code are handled by a special GSU Init call at $00DECF which either resumes the S-CPU code if r0 is zero, executes a S-CPU code from a list at $00DF28, indexed by a positive value of r0, and return to GSU code or loads from the Map16 table and return to GSU code in case r0 is negative.
 This is done so to handle codes such changing a Map16 tile which can't be easily done on GSU side.
 
 # Initialisation
@@ -9,6 +9,7 @@ Let's start with the normal interaction routine located at $0BCF64. It first nee
 * $0AEB0E is the table of default interaction points
 * $0AEB20 is the table of interaction points for ducking
 * $0AEB32 is the table of interaction points for swimming
+
 It also loads Yoshi's X and Y position to r9 and r10, respectively, and clears $70007A (ground type), $7000FE (interaction of water), $700100 (interaction of cross section) and $7000B6 (angle of ground). It also sets r2 to zero which gets stored to $7000FC at the end (so it acts as a temporary terrain collision flag).
 
 Now it handles the individual interaction points. The following interaction points exist in Yoshi's Island:
@@ -25,7 +26,7 @@ Now it handles the individual interaction points. The following interaction poin
 In total, Yoshi uses nine interaction points, two in each direction except for the bottom ones which use three each. Furthermore, interaction, is split to horizontal and vertical interaction and the latter in head and feet interaction.
 
 # Get Map16 Page Info
-This is the most important routine since that loads the block in the first place. What it does is to load the two (signed) bytes of get the interaction point offsets, get the block on the current offset and its page info.
+This is the most important routine since that loads the block in the first place. What it does is to load the two (signed) bytes of the interaction point offsets, get the block on the current offset and its page info.
 
 The routine takes the following registers as the input:
 * r9: Player X position
@@ -43,7 +44,7 @@ The routine's output are:
 
 What is the page info? Yoshi's Island determines its block acts like on the page number i.e. the Map16 number high byte with the low byte for some fine tuning. The page info table is located at $0ABB12 and contains three bytes: The block interaction type (which is bitwise), the block special interaction (which are multiples of $08 — it's to prepare jump pointers for special interaction) and the slope type.
 
-Those are the following interaction types:
+These are the following interaction types:
 * Bit 0: Is ledge/platform
 * Bit 1: Is solid
 * Bit 2: Is slope
@@ -82,12 +83,13 @@ There are 19 different frames for the push animation and he needs to be on a wal
 # Vertical Interaction
 Vertical interaction is slightly different from horizontal interaction. For one, there are notable differences between top and bottom interaction (after all, you accelerate downwards), for the other, it also handles slope interaction.
 
-Let's start with the basics: The routine is located at $0BD3EE and takes r3 as the input for the direction. Positive values mean head interaction, negative values mean feet interaction. It multiplies r2 by two and it also sets $700010, one of the return values, to zero. It next gets the current interaction point and get the tile at that interaction point. Now it gets interesting: Store the interaction point's Y position modulo 16 (essencially the Y position within a block or difference between the interaction point and the ground) to r1 and r12.
+Let's start with the basics: The routine is located at $0BD3EE and takes r3 as the input for the direction. Positive values mean head interaction, negative values mean feet interaction. It multiplies r2 by two and it also sets $700010, one of the return values, to zero. It next gets the current interaction point and get the tile at that interaction point. Now it gets interesting: Store the interaction point's Y position modulo 16 (essentially the Y position within a block or difference between the interaction point and the ground) to r1 and r12.
 
-Now we get to the slope interaction which we explain in a different section due to its complexity. As such, let's skip it for now and treat none of the blocks as slope. Let's check for the block's properties and check if it's a solid block (head interaction) but also if it's a platform (feet interaction). If so, mark the interaction point as blocked and negative the Y position within the block (so it's more the difference between the interaction point and the top of the block now). If the head is interacting, jump to the special interaction for the head at $0BD631.
-The ground interaction is a bit more complicated because platforms are passable from below and they can't too tolerant towards the player. For that, check if Yoshi moves downwards and also check if the interaction point is located at the top half of the block. If those fail, remove the interaction has been blocked flag and jump to special ground interaction.
+Now we get to the slope interaction which we explain in a different section due to its complexity. As such, let's skip it for now and treat none of the blocks as slopes. Let's check for the block's properties and check if it's a solid block (head interaction) but also if it's a platform (feet interaction). If so, mark the interaction point as blocked and negate the Y position within the block (so it's more the difference between the interaction point and the top of the block now).
+If the head is interacting, jump to the special interaction for the head at $0BD631.
+The ground interaction is a bit more complicated because platforms are passable from below and they can't too tolerant towards the player. For that, check if Yoshi moves downwards and also check if the interaction point is located at the top half of the block. If those fail, remove the interaction has been blocked flag and jump to special ground interaction at $0BCCBF.
 
-In case Yoshi doesn't touch a solid blocks or fails to stand on a platform, set r1 to be $20 and jump to the respective special interaction routine.
+In case Yoshi doesn't touch a solid block or fails to stand on a platform, set r1 to be $20 and jump to the respective special interaction routine.
 
 ## Slope Interaction
 A special case of vertical interaction is slope interaction. If you look at the flow of code, the game checks two blocks. Most notably, Yoshi's Island doesn't use slope assist tiles found in other games such as Super Mario World.
@@ -98,12 +100,13 @@ Now we handle slope offsets. For that, the table at $0ABD0E contains a list of v
 
 Similar to straight ground, there is a special interaction handling for feet interaction due to gravity and slope platforms: Get the angle's absolute value, divide it by 16, add it with 9 and r1 and check if the value is negative (once again, that's done so to check if Yoshi's feet are high enough). If that's the case, he isn't on the slope, otherwise check if he is falling or not in the air and go to special ground interaction if so (thus confirming he is on a slope). If not, shift Yoshi upwards if the current interaction point wasn't on a slope last frame and he moves to the same direction where the slope moves upwards (i.e. to the left when the slope goes upwards to the left).
 
-Lastly, the regular ground interaction runs when the interaction point's first take doesn't detected a slope and the second one does but fails to be on the slope.
+Lastly, the regular ground interaction runs when the interaction point's first take doesn't detected a slope and the second one does but it otherwise fails to handle the slope.
 
 ## Post interaction points (head)
 Because of notable differences (again, gravity), I split the post interaction points for head and feet in separate sections.
 
 After the interaction points run, check if any of the interaction point has been blocked and Yoshi moves upwards. Clear out his speed, reset his flutter chain, play the head bop sound and set the animation timer for the head pop animation. This is usually over except for pipes which, once again, have got a special case.
+
 Unlike sideways pipes, which have got their own special interaction routine, the special interaction for pipes is handled past the interaction points. As such, the right interaction point handles pipes since that is processed the last. Beyond requiring the player to have Mario on Yoshi's back, only run the code if the special interaction type is $A0.
 Now get the pipe type: The pipe table at $0AEBBC contains the different types of pipes and check if the pipe can be entered from below. Get the position within the block but add 16 to it if it's the right side. That value is stored to $70010E to get the distance between the pipe and Yoshi. You can't enter the pipe from any position so the position within the pipe must be between 0x0A and 0x1A. Lastly, check if the player presses up and Yoshi don't have his tongue out and let's then go into the pipe! Entering the pipe also prevents to play the head bop sound and run the head bop animation.
 
@@ -126,7 +129,7 @@ Now we handle the entrance. No, not a vertical pipe (that's handled in the speci
 
 # Post interaction
 There still are some things to be done: First of all, store Yoshi's blocked state and Yoshi's position in r9 and r10 to SRAM ($70008C, $700090 and $7000FC) and check if he has touched a block which hurts him (e.g. a spiky stake). If so, handle the SNES code at $00E0E6
-To finish terrain interaction, handle cross sections. For that, check if all of Yoshi's interaction points (except his feet) is within a cross section (this includes blocked interaction points to handle walls and ceilings). If he is already in a cross section, check if any of Yoshi's interaction are located outside of a cross section. If those are true, go to the SNES code $00E0D7.
+To finish terrain interaction, handle cross sections. For that, check if all of Yoshi's interaction points (except his feet) is within a cross section (this includes blocked interaction points to handle walls and ceilings). If he is already in a cross section, check if any of Yoshi's interaction point (except, again, his feet) are located outside of a cross section. If those are true, go to the SNES code $00E0D7.
 
 # Water/Cross Section Interaction
 After each interaction point (but before any special interaction) runs, $0BD4EC is called. That one checks if a block has the water or cross section flag enabled and mark the interaction point as in water / in cross section accordingly. There is, however, also a special case for water which checks if the interaction point is below $7001BC which is the water height for the current level (think of layer 3 water).
