@@ -32,7 +32,7 @@
 | $1D4 | Puff from stairs being made by Winged clouds, sprites turning into coins during Goal, transformation bubble reappearing                                              |    $0090F5   |
 | $1D5 | Explosion from Bullet Bill Blaster (sprite $07A)                                                                                                                     |    $00912C   |
 | $1D6 | Flames from Lava bubbles (sprite $080), Flamer guy (sprite $0EC)                                                                                                     |    $009153   |
-| $1D7 |                                                                                                                                                                      |    $009518   |
+| $1D7 | Sweat drops from Bandits (sprite $020)                                                                                                                                                                     |    $009518   |
 | $1D8 | Puff from ground (pushing crates or flower pots, Baby-Boswer sliding in floor after being hit)                                                                       |    $00917A   |
 | $1D9 |                                                                                                                                                                      |    $00919F   |
 | $1DA |                                                                                                                                                                      |    $0091C6   |
