@@ -469,7 +469,7 @@
 |  1D2 |  Special auto-scroll 7 |  $03D83D |  $03D8D7 |
 |  1D3 |  Special auto-scroll 8 |  $03D83D |  $03D8D7 |
 |  1D4 |  Slow auto-scroll |  $03D83D |  $03D8D7 |
-|  1D5 |  unknown |  $03E3B1 |  $03A79B |
+|  1D5 |  Broken auto-scroll |  $03E3B1 |  $03A79B |
 |  1D6 |  Lock horizontal scroll |  $03E2B5 |  $03A79B |
 |  1D7 |  Gusty generator |  $03D9CA |  $03D9E6 |
 |  1D8 |  Gusty generator stopper |  $03DA58 |  $03A79B |
