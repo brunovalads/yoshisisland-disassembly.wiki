@@ -103,7 +103,7 @@
 | $21B | Lava spit out by Hot Lips (sprite $1AA)                                                                                                                                                                     |    $009B54   |
 | $21C |                                                                                                                                                                      |    $00A758   |
 | $21D |                                                                                                                                                                      |    $00A775   |
-| $21E |                                                                                                                                                                      |    $009518   |
+| $21E | Lava splash when lava spit out hits Yoshi                                                                                                                                                                    |    $009518   |
 | $21F |                                                                                                                                                                      |    $00A78C   |
 | $220 | Kamek's magic sparkles                                                                                                                                               |    $00A7A3   |
 | $221 | Puff of smoke from Prince Froggy's Stomach Acid (sprite $13B)                                                                                                        |    $00A7F6   |
