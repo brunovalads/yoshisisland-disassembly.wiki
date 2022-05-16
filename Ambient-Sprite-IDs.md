@@ -100,7 +100,7 @@
 | $218 | Egg explosion when hitting Big Bowser (sprite $134)                                                                                                                                                                     |    $00A834   |
 | $219 | Skull particles from bopping a Little Skull Mouser (sprite $1A3)                                                                                                     |    $00A6A8   |
 | $21A |                                                                                                                                                                      |    $00A725   |
-| $21B |                                                                                                                                                                      |    $009B54   |
+| $21B | Lava spit out by Hot Lips (sprite $1AA)                                                                                                                                                                     |    $009B54   |
 | $21C |                                                                                                                                                                      |    $00A758   |
 | $21D |                                                                                                                                                                      |    $00A775   |
 | $21E |                                                                                                                                                                      |    $009518   |
