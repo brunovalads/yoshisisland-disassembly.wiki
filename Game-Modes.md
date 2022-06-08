@@ -46,10 +46,10 @@
 | [$109AE8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank10.asm) | $2A |  Prepare/load bonus game |
 | [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $2B |  Fade in to bonus game or prepare/load bonus game ?? |
 | [$10A13B](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank10.asm) | $2C |  In bonus game |
-| [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $2D |  Fade in Throwing balloons minigame |
-| [$118000](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank11.asm) | $2E | ?? |
-| [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $2F |  Fade in ? |
-| [$1181D9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank11.asm) | $30 |  |
+| [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $2D |  Fade out to Mini Battle |
+| [$118000](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank11.asm) | $2E |  Prepare Mini Battle |
+| [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $2F |  Fade in to Mini Battle |
+| [$1181D9](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank11.asm) | $30 |  Mini Battle |
 | [$01E26D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm) | $31 |  Loading/fade to score screen from boss cutscene |
 | [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $32 |  Fade in ? |
 | [$01E52D](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank01.asm) | $33 | ?? |
