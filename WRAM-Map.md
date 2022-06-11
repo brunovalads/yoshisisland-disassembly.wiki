@@ -300,8 +300,8 @@ The Super Nintendo Entertainment System has 128kb of system RAM (aka WRAM) that 
 | $7E1102 | 2 bytes     | Misc.           | Flip Cards: Lives to be added if you win any <br> Throwing Balloons: Balloon Super FX rotation (unused) (2 bytes) <br> Popping Balloons: Related to the solidity of the right moving platform <br> Watermelon Seed Spitting Contest: Bandit HP (2 bytes) |
 | $7E1104 | 2 bytes     | Misc.           | Flip Cards: Item slot #0 <br> Drawing Lots: Item slot #0 <br> Popping Balloons: Flag for "taking damage" (2 bytes) <br> Watermelon Seed Spitting Contest: Type of melon Bandit has: 07 = green melon,  09 = red melon |
 | $7E1105 | 1 byte      | Misc.           | Flip Cards: Item slot #1 <br> Drawing Lots: Item slot #1 |
-| $7E1106 | 2 bytes     | Misc.           | Flip Cards: Item slot #2 <br> Drawing Lots: Item slot #2 <br> Popping Balloons: X offset for Yoshi relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Bandit spits left count (2 bytes) |
-| $7E1107 | 1 byte      | Misc.           | Flip Cards: Item slot #3 <br> Drawing Lots: Item slot #3 |
+| $7E1106 | 2 bytes     | Misc.           | World Map: world transition "switch flag". Changes between #$00 and #$01 each time you change the world <br> Flip Cards: Item slot #2 <br> Drawing Lots: Item slot #2 <br> Popping Balloons: X offset for Yoshi relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Bandit spits left count (2 bytes) |
+| $7E1107 | 1 byte      | Misc.           | World Map: world transition state as seen from the level board. Scrolls start closing when it reaches #$54 <br> Flip Cards: Item slot #3 <br> Drawing Lots: Item slot #3 |
 | $7E1108 | 2 bytes     | Misc.           | Flip Cards: Item slot #4 <br> Drawing Lots: Item slot #4 <br> Popping Balloons: X offset for aimed balloon relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Number of seeds/flames remaining to be spat in succession by Bandit (2 bytes) |
 | $7E1109 | 2 bytes     | Misc.           | World Map: Cursor current coordinate (2 bytes) <br> Flip Cards: Item slot #5 <br> Drawing Lots: Item slot #5 |
 | $7E110A | 2 bytes     | Misc.           | Flip Cards: Item slot #6 <br> Popping Balloons: X offset for aimed platform relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Flag for Bandit spitting (2 bytes) |
@@ -359,10 +359,10 @@ The Super Nintendo Entertainment System has 128kb of system RAM (aka WRAM) that 
 | $7E113F | 1 byte      | Misc.           | Slot Machine: Tumbler #01 selected slot |
 | $7E1140 | 2 bytes     | Misc.           | Slot Machine: Tumbler #02 selected slot <br> Popping Balloons: Bandit Y position (2 bytes) |
 | $7E1141 | 1 byte      | Misc.           | Slot Machine: Current tumbler |
-| $7E1142 | 2 bytes     | Misc.           | Slot Machine: Tumbler #00 deceleration phase <br> Popping Balloons: Yoshi X position (2 bytes) |
+| $7E1142 | 2 bytes     | Misc.           | World Map: scrolls closing/opening state in transitions, goes up to #$001F (2 bytes) <br> Slot Machine: Tumbler #00 deceleration phase <br> Popping Balloons: Yoshi X position (2 bytes) |
 | $7E1143 | 1 byte      | Misc.           | Slot Machine: Tumbler #01 deceleration phase |
-| $7E1144 | 2 bytes     | Misc.           | Slot Machine: Tumbler #02 deceleration phase <br> Throwing Balloons: Yoshi animation timer <br> Popping Balloons: Yoshi Y position (2 bytes) |
-| $7E1145 | 1 byte      | Misc.           | Slot Machine: ?? Some frame counter after tumbler #00 is selected |
+| $7E1144 | 2 bytes     | Misc.           | World Map: left scroll position <br> Slot Machine: Tumbler #02 deceleration phase <br> Throwing Balloons: Yoshi animation timer <br> Popping Balloons: Yoshi Y position (2 bytes) |
+| $7E1145 | 1 byte      | Misc.           | World Map: right scroll position <br> Slot Machine: ?? Some frame counter after tumbler #00 is selected |
 | $7E1146 | 1 byte      | Misc.           | Slot Machine: ?? Some frame counter after tumbler #01 is selected <br> Throwing Balloons: Bandit animation timer |
 | $7E1147 | 1 byte      | Misc.           | Slot Machine: ?? Some frame counter after tumbler #02 is selected |
 | $7E1148 | 2 bytes     | Misc.           | Flip Cards: Shots done, you get the max prize if you reach 7 without getting Kamek <br> Scratch and Match: Lives to be added if you win any (2 bytes) <br> Match Cards: Amount of correct pairs (2 bytes) <br> Roulette: Lives to be added if you win any <br> Slot Machine: Lives to be added if you win any |
