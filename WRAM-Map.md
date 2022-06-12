@@ -289,23 +289,18 @@ The Super Nintendo Entertainment System has 128kb of system RAM (aka WRAM) that 
 | $7E10F6 | 1 byte      | Misc.           | Flip Cards: Target X position <br> Scratch and Match: Cursor X position <br> Drawing Lots: Cursor X position <br> Match Cards: Target X position <br> Roulette: Cursor/Target X position (unused) |
 | $7E10F7 | 1 byte      | Misc.           | Flip Cards: Target Y position <br> Scratch and Match: Cursor Y position <br> Drawing Lots: Cursor Y position <br> Match Cards: Target Y position <br> Roulette: Cursor/Target Y position (unused) |
 | $7E10F8 | 2 bytes     | Misc.           | Flip Cards: Target moving direction (00 = standing still, 01 = left, 02 = right, 03 = up, 04 = down) <br> Match Cards: Target moving direction <br> Watermelon Seed Spitting Contest: Bandit status pointer id? (2 bytes) <br> Gather Coins: Result: 01 = YOU WIN, 02 = YOU LOSE |
-| $7E10F9 | 1 byte      | Misc.           | Flip Cards: Item got (slot #0) |
-| $7E10FA | 2 bytes     | Misc.           | Flip Cards: Item got (slot #1) <br> Mini Battles: Flag for item taken (2 bytes) |
-| $7E10FB | 1 byte      | Misc.           | Flip Cards: Item got (slot #3) |
-| $7E10FC | 1 byte      | Misc.           | Flip Cards: Item got (slot #4) <br> Watermelon Seed Spitting Contest: Timer to start winning fanfare <br> Gather Coins: Timer to start winning fanfare |
-| $7E10FD | 1 byte      | Misc.           | Flip Cards: Item got (slot #5) |
-| $7E10FE | 2 bytes     | Misc.           | Flip Cards: Item got (slot #6) <br> Throwing Balloons: Balloon Super FX horizontal stretch (2 bytes) <br> Watermelon Seed Spitting Contest: Amount of available watermelons |
-| $7E10FF | 1 byte      | Misc.           | Flip Cards: Item got (slot #7) |
+| $7E10F9 | 7 bytes     | Misc.           | Flip Cards: Items got (7 bytes) |
+| $7E10FA | 2 bytes     | Misc.           | Mini Battles: Flag for item taken (2 bytes) |
+| $7E10FC | 1 byte      | Misc.           | Watermelon Seed Spitting Contest: Timer to start winning fanfare <br> Gather Coins: Timer to start winning fanfare |
+| $7E10FE | 2 bytes     | Misc.           | Throwing Balloons: Balloon Super FX horizontal stretch (2 bytes) <br> Watermelon Seed Spitting Contest: Amount of available watermelons |
 | $7E1100 | 2 bytes     | Misc.           | Flip Cards: How many items got, indexes to writing the next slot at $10F9 <br> Throwing Balloons: Balloon Super FX vertical stretch (2 bytes) <br> Popping Balloons: Related to the solidity of the left moving platform <br> Watermelon Seed Spitting Contest: Yoshi HP (2 bytes) |
 | $7E1102 | 2 bytes     | Misc.           | Flip Cards: Lives to be added if you win any <br> Throwing Balloons: Balloon Super FX rotation (unused) (2 bytes) <br> Popping Balloons: Related to the solidity of the right moving platform <br> Watermelon Seed Spitting Contest: Bandit HP (2 bytes) |
-| $7E1104 | 2 bytes     | Misc.           | Flip Cards: Item slot #0 <br> Drawing Lots: Item slot #0 <br> Popping Balloons: Flag for "taking damage" (2 bytes) <br> Watermelon Seed Spitting Contest: Type of melon Bandit has: 07 = green melon,  09 = red melon |
-| $7E1105 | 1 byte      | Misc.           | Flip Cards: Item slot #1 <br> Drawing Lots: Item slot #1 |
-| $7E1106 | 2 bytes     | Misc.           | World Map: world transition "switch flag". Changes between #$00 and #$01 each time you change the world <br> Flip Cards: Item slot #2 <br> Drawing Lots: Item slot #2 <br> Popping Balloons: X offset for Yoshi relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Bandit spits left count (2 bytes) |
-| $7E1107 | 1 byte      | Misc.           | World Map: world transition state as seen from the level board. Scrolls start closing when it reaches #$54 <br> Flip Cards: Item slot #3 <br> Drawing Lots: Item slot #3 |
-| $7E1108 | 2 bytes     | Misc.           | Flip Cards: Item slot #4 <br> Drawing Lots: Item slot #4 <br> Popping Balloons: X offset for aimed balloon relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Number of seeds/flames remaining to be spat in succession by Bandit (2 bytes) |
-| $7E1109 | 2 bytes     | Misc.           | World Map: Cursor current coordinate (2 bytes) <br> Flip Cards: Item slot #5 <br> Drawing Lots: Item slot #5 |
-| $7E110A | 2 bytes     | Misc.           | Flip Cards: Item slot #6 <br> Popping Balloons: X offset for aimed platform relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Flag for Bandit spitting (2 bytes) |
-| $7E110B | 1 byte      | Misc.           | Flip Cards: Item slot #7 |
+| $7E1104 | 8 bytes     | Misc.           | Flip Cards: Item slots (8 bytes) <br> Drawing Lots: Item slots (6 bytes) <br> Popping Balloons: Flag for "taking damage" (2 bytes) <br> Watermelon Seed Spitting Contest: Type of melon Bandit has: 07 = green melon,  09 = red melon |
+| $7E1106 | 2 bytes     | Misc.           | World Map: world transition "switch flag". Changes between #$00 and #$01 each time you change the world <br> Popping Balloons: X offset for Yoshi relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Bandit spits left count (2 bytes) |
+| $7E1107 | 1 byte      | Misc.           | World Map: world transition state as seen from the level board. Scrolls start closing when it reaches #$54 |
+| $7E1108 | 2 bytes     | Misc.           | Popping Balloons: X offset for aimed balloon relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Number of seeds/flames remaining to be spat in succession by Bandit (2 bytes) |
+| $7E1109 | 2 bytes     | Misc.           | World Map: Cursor current coordinate (2 bytes) |
+| $7E110A | 2 bytes     | Misc.           | Popping Balloons: X offset for aimed platform relative to Bandit (2 bytes) <br> Watermelon Seed Spitting Contest: Flag for Bandit spitting (2 bytes) |
 | $7E110C | 2 bytes     | Misc.           | World Map: Cursor next coordinate to be reached (2 bytes) <br> Popping Balloons: Y offset for Yoshi relative to Bandit (2 bytes) |
 | $7E110D | 1 byte      | Misc.           | Flip Cards: Target current column |
 | $7E110E | 2 bytes     | Misc.           | World Map: SuperFX rotation angle for level tile currently selected (2 bytes) <br> Flip Cards: Target current row <br> Popping Balloons: Y offset for aimed balloon relative to Bandit (2 bytes) |
@@ -314,22 +309,17 @@ The Super Nintendo Entertainment System has 128kb of system RAM (aka WRAM) that 
 | $7E1112 | 2 bytes     | Misc.           | World Map: Current level/option slot. Sets the level index ($7E021A) if you select one <br> Scratch and Match: Cursor local Y subposition? while scratching <br> Popping Balloons: X absolute offset for Yoshi relative to Bandit (2 bytes) |
 | $7E1113 | 1 byte      | Misc.           | World Map: Timer for each animation frame of the sparkle when the player select a level <br> Scratch and Match: Cursor local Y position while scratching |
 | $7E1114 | 2 bytes     | Misc.           | World Map: Current animation frame of the sparkle when the player select a level <br> Scratch and Match: Current slot <br> Drawing Lots: Current slot <br> Popping Balloons: X absolute offset for aimed balloon relative to Bandit (2 bytes) |
-| $7E1115 | 1 byte      | Misc.           | Scratch and Match: Item slot #0 (00 = Toadie, 03 = Baby Mario) <br> Drawing Lots: Item index #0 |
-| $7E1116 | 2 bytes     | Misc.           | Scratch and Match: Item slot #1 <br> Drawing Lots: Item index #1 <br> Popping Balloons: X absolute offset for aimed platform relative to Bandit (2 bytes) |
-| $7E1117 | 1 byte      | Misc.           | World Map: Current world hovered over * 2. Sets the world number ($7E0218) when the player select <br> Scratch and Match: Item slot #2 <br> Drawing Lots: Item index #2 |
-| $7E1118 | 2 bytes     | Misc.           | World Map: State of world map functions, like world transitions, score display, controller config, etc. Used as index to world map action pointers ($17C813) <br> Scratch and Match: Item slot #3 <br> Drawing Lots: Item index #3 <br> Popping Balloons: Y absolute offset for Yoshi relative to Bandit (2 bytes) |
-| $7E1119 | 1 byte      | Misc.           | Scratch and Match: Item slot #4 <br> Drawing Lots: Item index #4 |
-| $7E111A | 2 bytes     | Misc.           | Scratch and Match: Item slot #5 <br> Drawing Lots: Item index #5 <br> Popping Balloons: Y absolute offset for aimed balloon relative to Bandit (2 bytes) |
-| $7E111B | 1 byte      | Misc.           | Scratch and Match: Item slot #6 |
+| $7E1115 | 7 bytes     | Misc.           | Scratch and Match: Item slots (00 = Toadie, 03 = Baby Mario) (7 bytes) <br> Drawing Lots: Item indexes (6 bytes) |
+| $7E1116 | 2 bytes     | Misc.           | Popping Balloons: X absolute offset for aimed platform relative to Bandit (2 bytes) |
+| $7E1117 | 1 byte      | Misc.           | World Map: Current world hovered over * 2. Sets the world number ($7E0218) when the player select |
+| $7E1118 | 2 bytes     | Misc.           | World Map: State of world map functions, like world transitions, score display, controller config, etc. Used as index to world map action pointers ($17C813) <br> Popping Balloons: Y absolute offset for Yoshi relative to Bandit (2 bytes) |
+| $7E111A | 2 bytes     | Misc.           | Popping Balloons: Y absolute offset for aimed balloon relative to Bandit (2 bytes) |
 | $7E111C | 2 bytes     | Misc.           | World Map: Frame counter for how long the player is holding left or right. Once hits #$0F the cursor starts changing faster between levels <br> Scratch and Match: Current scratch phase <br> Drawing Lots: Card opening phase (2 bytes) <br> Popping Balloons: Y absolute offset for aimed platform relative to Bandit (2 bytes) |
 | $7E111D | 1 byte      | Misc.           | Scratch and Match: Number of boxes scratched |
-| $7E111E | 1 byte      | Misc.           | Scratch and Match: Scratched flag slot #0 <br> Popping Balloons: Aimed "Yoshi sprite slot"?? Always 00 |
-| $7E111F | 1 byte      | Misc.           | Scratch and Match: Scratched flag slot #1 <br> Popping Balloons: ?? (00) |
-| $7E1120 | 1 byte      | Misc.           | Scratch and Match: Scratched flag slot #2 <br> Popping Balloons: Aimed balloon sprite slot *4 |
-| $7E1121 | 1 byte      | Misc.           | Scratch and Match: Scratched flag slot #3 <br> Popping Balloons: ?? (FF) |
-| $7E1122 | 1 byte      | Misc.           | Scratch and Match: Scratched flag slot #4 <br> Popping Balloons: Aimed moving platform sprite slot *4 |
-| $7E1123 | 1 byte      | Misc.           | Scratch and Match: Scratched flag slot #5 |
-| $7E1124 | 2 bytes     | Misc.           | Scratch and Match: Scratched flag slot #6 <br> Popping Balloons: X offset for current Bandit aiming (2 bytes) |
+| $7E111E | 7 bytes     | Misc.           | Scratch and Match: Scratched flag slots (7 bytes) <br> Popping Balloons: Aimed "Yoshi sprite slot"?? Always 00 |
+| $7E1120 | 1 byte      | Misc.           | Popping Balloons: Aimed balloon sprite slot *4 |
+| $7E1122 | 1 byte      | Misc.           | Popping Balloons: Aimed moving platform sprite slot *4 |
+| $7E1124 | 2 bytes     | Misc.           | Popping Balloons: X offset for current Bandit aiming (2 bytes) |
 | $7E1125 | 2 bytes     | Misc.           | Current Yoshi formation in world map. Values follow world number ($7E0218) format (2 bytes) <br> Scratch and Match: Score, or amount of Baby Marios gotten |
 | $7E1126 | 2 bytes     | Misc.           | Slot Machine: Tumbler #00 item #00 <br> Popping Balloons: Y offset for current Bandit aiming (2 bytes) |
 | $7E1127 | 1 byte      | Misc.           | Slot Machine: Tumbler #00 item #01 |
@@ -377,20 +367,8 @@ The Super Nintendo Entertainment System has 128kb of system RAM (aka WRAM) that 
 | $7E1153 | 1 byte      | Misc.           | Slot Machine: Tumbler #02 separators "rotation" position |
 | $7E1154 | 1 byte      | Misc.           | Match Cards: Current slot. Also is used during the card show off, to go through all the cards <br> Throwing Balloons: Yoshi animation frame |
 | $7E1155 | 1 byte      | Misc.           | Match Cards: When moving the cursor up or down, it tells if the cursor should go to diagonal left (FF), straight (00), or diagonal right (01) |
-| $7E1156 | 2 bytes     | Misc.           | Match Cards: Item slot #0 <br> Throwing Balloons: Bandit animation frame (2 bytes) |
-| $7E1157 | 1 byte      | Misc.           | Match Cards: Item slot #1 |
-| $7E1158 | 1 byte      | Misc.           | Match Cards: Item slot #2 |
-| $7E1159 | 1 byte      | Misc.           | Match Cards: Item slot #3 |
-| $7E115A | 1 byte      | Misc.           | Match Cards: Item slot #4 |
-| $7E115B | 1 byte      | Misc.           | Match Cards: Item slot #5 |
-| $7E115C | 1 byte      | Misc.           | Match Cards: Item slot #6 <br> Throwing Balloons: Loser stars animation frame |
-| $7E115D | 1 byte      | Misc.           | Match Cards: Item slot #7 |
-| $7E115E | 1 byte      | Misc.           | Match Cards: Item slot #8 |
-| $7E115F | 1 byte      | Misc.           | Match Cards: Item slot #9 |
-| $7E1160 | 1 byte      | Misc.           | Match Cards: Item slot #10 |
-| $7E1161 | 1 byte      | Misc.           | Match Cards: Item slot #11 |
-| $7E1162 | 1 byte      | Misc.           | Match Cards: Item slot #12 |
-| $7E1163 | 1 byte      | Misc.           | Match Cards: Item slot #13 |
+| $7E1156 | 14 bytes    | Misc.           | Match Cards: Item slots (14 bytes) <br> Throwing Balloons: Bandit animation frame (2 bytes) |
+| $7E115C | 1 byte      | Misc.           | Throwing Balloons: Loser stars animation frame |
 | $7E1164 | 2 bytes     | Misc.           | Match Cards: Cards flipped in current attempt <br> Throwing Balloons: Balloon size, increases 1 unit per 4 frames, it pops when reaches #$01FF (2 bytes) |
 | $7E1165 | 1 byte      | Misc.           | Roulette: Roulette status (00 = not started, 01 = spinning, 02 = calculating, 03 = giving lives) |
 | $7E1166 | 1 byte      | Misc.           | Roulette: Current slot of the left roulette <br> Throwing Balloons: Timer for Bandit finishing its inputs |
