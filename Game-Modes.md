@@ -33,7 +33,7 @@
 | [$10E3CB](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank10.asm) | $1D |  Credits |
 | [$0083A8](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $1E |  Start+select level fade out |
 | [$0083F0](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $1F |  Level fade out to overworld |
-| [$17A58E](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank17.asm) | $20 |  Prepare overworld |
+| [$17A5AE](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank17.asm) | $20 |  Prepare overworld |
 | [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $21 |  Fade into overworld |
 | [$17B3CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank17.asm) | $22 |  Overworld |
 | [$0083CD](https://github.com/Raidenthequick/yoshisisland-disassembly/blob/master/disassembly/bank00.asm) | $23 |  Fade to overworld after beating a level (not 100%) |
