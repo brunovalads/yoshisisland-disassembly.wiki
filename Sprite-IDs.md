@@ -70,7 +70,7 @@
 |  043 |  Red Giant Shy Guy |  $02CF72 |  $02CFA6 |
 |  044 |  Green Giant Shy Guy |  $02CF72 |  $02CFA6 |
 |  045 |  [Prince Froggy](https://github.com/Raidenthequick/yoshisisland-disassembly/wiki/Prince-Froggy), throat / before fight / throat with uvula / after fight |  $02C7F4 |  $02C950 |
-|  046 |  Burt the Bushful |  $069760 |  $0699DC |
+|  046 |  Burt the Bashful |  $069760 |  $0699DC |
 |  047 |  Shy Guy for Rogger the Potted Ghost |  $0CE5E9 |  $0CE658 |
 |  048 |  Kamek, for scenes before boss fights |  $0CDB06 |  $0CDB6C |
 |  049 |  The head of fire of the Thunder Lakitu |  $04CA61 |  $04CA62 |
