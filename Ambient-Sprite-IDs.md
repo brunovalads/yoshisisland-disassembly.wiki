@@ -108,7 +108,7 @@
 | $220 | Kamek's magic sparkles                                                                                                                                               |    $00A7A3   |
 | $221 | Puff of smoke from Prince Froggy's Stomach Acid (sprite $13B)                                                                                                        |    $00A7F6   |
 | $222 |                                                                                                                                                                      |    $009530   |
-| $223 |                                                                                                                                                                      |    $009518   |
+| $223 | Shell shards from Hookbill (sprite $0AE)                                                                                                                                                                  |    $009518   |
 | $224 | Arrow from !-switch (sprite $09D)                                                                                                                                    |    $00A80D   |
 | $225 |                                                                                                                                                                      |    $009518   |
 | $226 | Red coin animation when get; coin animation from sprites turning into coins during Goal                                                                              |    $008D95   |
