@@ -25,7 +25,7 @@
 | $1CD | Sparkles from getting a flower, hitting winged cloud (identical to $208), GOAL! letters (sprite $00E) vanishing, unlocking doors                                     |    $008FD1   |
 | $1CE |                                                                                                                                                                      |    $009006   |
 | $1CF |                                                                                                                                                                      |    $009027   |
-| $1D0 |                                                                                                                                                                      |    $009098   |
+| $1D0 | Bubble pop                                                                                                                                                                     |    $009098   |
 | $1D1 | ??? Something invisible falling when Salvo the Slime finishes its transformation and drops from the ceiling                                                          |    $0090B9   |
 | $1D2 | Splash from stepping on Lemon drops (sprites $132)                                                                                                                   |    $0090C2   |
 | $1D3 | Bowser's aiming cursor                                                                                                                                               |    $00AD09   |
