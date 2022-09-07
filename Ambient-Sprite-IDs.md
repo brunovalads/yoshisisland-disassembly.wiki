@@ -83,7 +83,7 @@
 | $207 |                                                                                                                                                                      |    $009518   |
 | $208 | Bopping effect                                                                                                                                                       |    $009B87   |
 | $209 | Stars from stunned Blow Hard (sprite $0F8)                                                                                                                           |    $009BBB   |
-| $20A |                                                                                                                                                                      |    $009BE2   |
+| $20A | Puff from breaking green block (those green/yellow/red blocks)                                                                                                                                                                     |    $009BE2   |
 | $20B |                                                                                                                                                                      |    $009C1C   |
 | $20C | Puff from breaking breakable stone blocks                                                                                                                            |    $009E91   |
 | $20D | Thunder Lakitu's fireball growing                                                                                                                                    |    $009518   |
