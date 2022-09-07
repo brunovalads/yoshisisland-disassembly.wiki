@@ -14,7 +14,7 @@
 | $1C2 | Puff from transformation                                                                                                                                             |    $008DF7   |
 | $1C3 | Puff of dirt from destroying dirt, or from Falling chomp (sprite $0A8) eating the ground                                                                             |    $008E15   |
 | $1C4 |                                                                                                                                                                      |    $008E36   |
-| $1C5 |                                                                                                                                                                      |    $008E5D   |
+| $1C5 | Puff/sparkle from Train form entering track                                                                                                                                                                    |    $008E5D   |
 | $1C6 | Puff from Train form                                                                                                                                                                     |    $008E7D   |
 | $1C7 | Lava drops from Log floating in lava (sprite $000)                                                                                                                   |    $008EEE   |
 | $1C8 |                                                                                                                                                                      |    $008EFD   |
