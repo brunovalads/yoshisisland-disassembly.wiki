@@ -61,7 +61,7 @@
 | $1F1 |                                                                                                                                                                      |    $009530   |
 | $1F2 | Ice shards                                                                                                                                                           |    $009645   |
 | $1F3 | Wood planks from smashing crates                                                                                                                                     |    $0095CB   |
-| $1F4 |                                                                                                                                                                      |    $009530   |
+| $1F4 | Droplets from Georgette Jelly (sprite $111)                                                                                                                                                             |    $009530   |
 | $1F5 | Puff from Snifit (sprite $113) breathing before shoot                                                                                                                |    $00986C   |
 | $1F6 | Puff from Snifit (sprite $113) shoot                                                                                                                                 |    $00986C   |
 | $1F7 | Stilt from bopped Stilt Guy (sprite $0F2)                                                                                                                            |    $009518   |
