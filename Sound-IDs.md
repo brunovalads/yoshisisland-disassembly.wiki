@@ -30,7 +30,7 @@
 |  $1C  |  Stomp enemy; Starting roulette  |
 |  $1D  |  Poof  |
 |  $1E  |  Getting key  |
-|  $1F  |  Ricochet; Thump; Head bump; Claw stomping  |
+|  $1F  |  Ricochet; Thump; Head bump; Claw stomping; Seesaw tumbling  |
 |  $20  |  Throwing an egg; Burt the Bashful growing and flying away  |
 |  $21  |  Touch fuzzy w/ weird music effect  |
 |  $22  |  Changes music back to normal  |
