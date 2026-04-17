@@ -70,8 +70,8 @@
 | $1FA | Fire particles from Lava drop moving horizontally (sprite $12F)                                                                                                      |    $009575   |
 | $1FB | Fire particles from Lava drop moving vertically (sprite $130)                                                                                                        |    $009575   |
 | $1FC | Dots from Fang (sprites $13D and $13E) path                                                                                                                          |    $009518   |
-| $1FD |                                                                                                                                                                      |    $009547   |
-| $1FE |                                                                                                                                                                      |    $009415   |
+| $1FD | Sparkles of water from Flopsy Fish on air after jumping                                                                                                                                                                      |    $009547   |
+| $1FE | Splash of water from Flopsy Fish jumping                                                                                                                                                                     |    $009415   |
 | $1FF |                                                                                                                                                                      |    $009ADC   |
 | $200 | Arrow from Arrow clouds (sprites $149 - $151)                                                                                                                        |    $009B12   |
 | $201 | Water splash by passing though current water on ground or wall                                                                                                       |    $009530   |
