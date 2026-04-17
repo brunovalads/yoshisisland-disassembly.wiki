@@ -20,7 +20,7 @@
 | $1C8 |                                                                                                                                                                      |    $008EFD   |
 | $1C9 |                                                                                                                                                                      |    $008F0A   |
 | $1CA | Puff of snow from walking in fluffy snow                                                                                                                             |    $008F3A   |
-| $1CB |                                                                                                                                                                      |    $008F69   |
+| $1CB | Puff of snow after Ski Yoshi rolling                                                                                                                                                                     |    $008F69   |
 | $1CC | Snow from Dr. Freezegood (sprite $01C or $01D) being bopped                                                                                                          |    $008F9A   |
 | $1CD | Sparkles from getting a flower, hitting winged cloud (identical to $208), GOAL! letters (sprite $00E) vanishing, unlocking doors                                     |    $008FD1   |
 | $1CE |                                                                                                                                                                      |    $009006   |
