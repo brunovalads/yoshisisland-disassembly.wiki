@@ -33,3 +33,4 @@ Welcome! This wiki contains technical information about Super Mario World 2: Yos
   * [[Super FX Instruction Set|Super FX Instruction Set]]
   * [[Super FX Registers|Super FX Registers]]
   * [[BG2 Strings for GoldenEgg|BG2 Strings for GoldenEgg]]
+  * [[3D Letter Render Code|3D Letter Render Code]]
