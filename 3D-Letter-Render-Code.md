@@ -28,8 +28,8 @@ The entire subroutine uses some additional tables in order to decompress a 2D ve
 // The most straightforward struct: One byte for the x position and another for the y position
 // There is no byte for the z position because x and y are enough to calculate the faces' orientation
 struct vertex {
-    x: unsigned byte
-    y: unsigned byte
+    x: signed byte
+    y: signed byte
 }
 
 // Table for 3D submodels
@@ -66,7 +66,13 @@ The main code is handled at $08F165 which can be split into the following portio
 * $08F3EA: Plot the data. TBD
 
 ### Unpacking the model
-Since the letters are stored as a 2D vector image, a 3D model has to be dynamically generated. The first part in the calculation is to transform all the vertices using a 3D rotation with two angles and create two sets of points in question (one for the front and one for the back). The entire data is still stored as 2D points but that information is enough to calculate a projection of a 3D model.
+Since the letters are stored as a 2D vector image, a 3D model has to be dynamically generated. The first part in the calculation is to transform all the vertices using a 3D rotation with two angles and create two sets of points in question (one for the front and one for the back). The entire data is still stored as 2D points but that information is enough to calculate a projection of a 3D model. That format is stored simply as a size followed by that many x and y coordinates:
+```
+size: byte
+vertices: vertex[size]
+```
+
+The calculation uses a 3D transformation with a rotation around the X and Y axis (which are set in r2 and r3, respectively), there's no parameter for the Z axis.
 
 Right after all the points are calculated is where the actual models with its faces are defined. Each model consists of multiple submodels (this is, among others, to handle holes like that of the P) and each model consists of multiple faces which themselves contain multiple vertices.
 
@@ -97,7 +103,7 @@ db $04,$21,$04,$05,$03,$02
 
 ### Rendering
 
-After all the faces have been decompressed, the code also calculates a cross product of all the faces. The calculation uses the first three the first three vertices of each face.
+After all the faces have been decompressed, the code also calculates a cross product of all the faces. The calculation uses the first three vertices of each face, the rest is discarded (this does mean that for custom letters, you may want to arrange the faces' vertices in a specific order).
 
 Of these, three cross products are selected (whose data is located in the model) and checked for their polarity (sign). The polarity is then used for a 3-bit index indexing a 24-byte table right after it (this is where the model data ends). The 24-byte table determines the drawing order of each submodel.
 
