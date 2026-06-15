@@ -105,6 +105,6 @@ db $04,$21,$04,$05,$03,$02
 
 After all the faces have been decompressed, the code also calculates a cross product of all the faces. The calculation uses the first three vertices of each face, the rest is discarded (this does mean that for custom letters, you may want to arrange the faces' vertices in a specific order).
 
-Of these, three cross products are selected (whose data is located in the model) and checked for their polarity (sign). The polarity is then used for a 3-bit index indexing a 24-byte table right after it (this is where the model data ends). The 24-byte table determines the drawing order of each submodel.
+Of these, three cross products are selected (whose data is located in the model) and checked for their polarity (sign). The polarity is then used for a 3-bit index indexing another table right after it (this is where the model data ends). The table determines the drawing order of each submodel.
 
 TBC
