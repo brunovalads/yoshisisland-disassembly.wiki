@@ -107,4 +107,7 @@ After all the faces have been decompressed, the code also calculates a cross pro
 
 Of these, three cross products are selected (whose data is located in the model) and checked for their polarity (sign). The polarity is then used for a 3-bit index indexing another table right after it (this is where the model data ends). The table determines the drawing order of each submodel.
 
+The rendering process itself goes over multiple steps. Take the current submodel and loop through each face. Within a face, check its orientation (normal vector) and its colour. If the orientation is negative or the colour is 0, don't render the face.
+Otherwise, it gets the value within the face colour and use that for plotting. Now comes the calculation of the bounding box: At first the routine finds the left- and rightmost vertices of a face. Each vertex also gets buffered separately and the pointer of the leftmost vertex to this buffer also is preserved.
+
 TBC
