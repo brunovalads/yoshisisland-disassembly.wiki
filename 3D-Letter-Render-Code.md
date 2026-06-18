@@ -12,6 +12,8 @@ All the letters are prisms meaning they're two copies of a base shape connected 
 
 ### Memory map
 
+* $700000: Buffer for vertices of a single face in rendering
+* $700020: Colour index to palette
 * $702AF6: Position for each vertex with rotation applied
 * $702BBE: Submodel data, contains address, previously calculated faces and total amount of faces
 * $702C0E: Face data, contains number of vertices, palette and nod indices
@@ -28,8 +30,8 @@ The entire subroutine uses some additional tables in order to decompress a 2D ve
 // The most straightforward struct: One byte for the x position and another for the y position
 // There is no byte for the z position because x and y are enough to calculate the faces' orientation
 struct vertex {
-    x: signed byte
     y: signed byte
+    x: signed byte
 }
 
 // Table for 3D submodels
@@ -108,6 +110,8 @@ After all the faces have been decompressed, the code also calculates a cross pro
 Of these, three cross products are selected (whose data is located in the model) and checked for their polarity (sign). The polarity is then used for a 3-bit index indexing another table right after it (this is where the model data ends). The table determines the drawing order of each submodel.
 
 The rendering process itself goes over multiple steps. Take the current submodel and loop through each face. Within a face, check its orientation (normal vector) and its colour. If the orientation is negative or the colour is 0, don't render the face.
-Otherwise, it gets the value within the face colour and use that for plotting. Now comes the calculation of the bounding box: At first the routine finds the left- and rightmost vertices of a face. Each vertex also gets buffered separately and the pointer of the leftmost vertex to this buffer also is preserved.
+Otherwise, it gets the value within the face colour and use that for plotting. Now comes the calculation of the bounding box: At first the routine finds the top- and bottommost vertices of a face which make up the vertical boundary box. Each vertex also gets buffered separately and the pointer of the topmost vertex to this buffer also is preserved.
+Now the horizontal boundaries are calculated and the face itself is split at each vector's vertical position twice (one for the left and another for the right position). Anytime a new section is reached, the code gets the position of the next vertex, one clockwise and the other counterclockwise. Should two vertices have the same Y position, the next vertex is loaded. The difference between both points is then taken and the horizontal distance is divided by the vertical distance and is preserved for each direction which is used to calculate the position and width of the next row.
+Should the width be zero or negative, nothing gets rendered, otherwise plot the pixels.
 
-TBC
+Once the face has been, rendered, proceed with the next face until all of them are rendered and proceed to the next submodel in the list.
